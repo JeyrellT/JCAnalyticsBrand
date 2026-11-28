@@ -1798,5 +1798,106 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Standardized Work for People and Process', url: 'https://www.lean.org/the-lean-post/articles/how-standardized-work-integrates-people-with-process/' }
       ]
     }
+  },
+  {
+    id: 'idb-ai-personal-use-to-process-nov-2026',
+    topic: 'intelligence',
+    image: '/projects/caviq/reports-desktop.webp',
+    minutes: 5,
+    published: '2026-11-28',
+    en: {
+      slug: 'from-personal-ai-use-to-team-process',
+      title: 'Costa Rica uses AI, but its processes have not changed yet: what the IDB report says and how to close the gap without software',
+      summary: 'The Inter-American Development Bank\'s 2026 flagship report estimates that broad, high-impact AI adoption could raise Costa Rica\'s GDP by 5.6% over ten years, the highest potential among the Central American economies studied. With shallow adoption, the gain falls to a fraction of a point. The difference is not the tool: it is whether AI stays in each person\'s browser or becomes part of how the team works.',
+      takeaway: 'Personal AI use is not productivity until it changes a shared process. Ask your team where they already use AI, pick one use that touches a common process, write it as a one-page standard with a clear owner, and count before and after.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What the IDB report says',
+          paragraphs: [
+            'In mid-November 2026 the IDB presented "From Digitalization to Artificial Intelligence: Turning Promises into Productivity", the 2026 edition of its Development in the Americas series. For Latin America and the Caribbean, it estimates that broad AI adoption with large productivity effects could raise GDP by 5.1% after a decade, while limited, low-impact adoption would add only about 0.3%. Julián Cristia, IDB principal economist and co-author, described the low scenario as the result of shallow adoption.',
+            'For Costa Rica, coverage by El Financiero and Infobae (November 23) reports that the high scenario reaches 5.6% of GDP in ten years, above the other Central American economies in the study. The same reports cite IDB survey data: 42% of adults aged 18 to 64 had used generative AI in the previous three months, above the regional average of 35%. The report places the gap in moving from individual use of AI tools to real integration in the operations of firms and governments.',
+            'These are scenarios, not forecasts. We could not open the report or the news articles from our environment; the figures come from search excerpts of El Financiero, Infobae and the IDB press release, and they are consistent across those sources.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The lean reading: a good practice that stays with one person is not an improvement yet',
+          paragraphs: [
+            'High personal use and low impact is a familiar pattern in continuous improvement. One person finds a better way to do their part of the work, the rest of the team does not know, and the process as a whole stays the same. In many small offices today, three people use AI to draft the same kind of document, each in a different way, with different checks, and nobody can say whether the process got faster or just moved the errors somewhere else.',
+            'Lean has a name for the missing step: yokoten, often translated as horizontal deployment. The Lean Enterprise Institute describes it as identifying good practices where the work happens and then spreading them, and stresses that the value appears only when a practice is implemented in context and produces results. Jim Womack adds that someone must be responsible for gathering that knowledge and available to help others use it. Another LEI article warns against copying solutions blindly: first ask whether the problem is really the same.',
+            'Read that way, the IDB\'s high scenario is less about buying more tools and more about turning individual tricks into team standards, with an owner and a measurement.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: use cards and a one-page yokoten',
+          paragraphs: [
+            'Hand each person a few index cards and ask them to write one card for each place they already use AI at work: what task, roughly how much time it saves, and what they check before using the result. No judgement and no names required. Put the cards on a wall and group them by process (quotes, collections, reports, customer replies). Duplicates are the signal: several people solving the same problem separately.',
+            'Choose one group that touches a shared process, and before copying the best card ask the LEI question: is the problem the same for everyone? Then write a one-page standard: input, instruction, the check before anything goes out, who reviews, and who owns the practice and helps others. For two weeks before and two weeks after, keep a tally sheet with two columns: minutes per case and corrections needed. Without that count, you are in the low scenario and do not know it.',
+            'Synthetic example: a fictional accounting office in Cartago found that five of its eight people used AI to draft monthly client letters, each with a different prompt and only two checking figures against the ledger. They kept the best version, added a mandatory figure check and named an owner. The tally showed less time per letter and, more importantly, fewer letters sent back for corrected amounts.'
+          ]
+        }
+      ],
+      discussion: [
+        'Where does your team already use AI today, and does anyone have the full list?',
+        'Which of those uses touches a shared process rather than one person\'s task?',
+        'If AI disappeared tomorrow, which of your processes would actually change?'
+      ],
+      sources: [
+        { title: 'El Financiero — Inteligencia artificial podría elevar un 5,6% el PIB de Costa Rica en diez años, según el BID', url: 'https://www.elfinancierocr.com/tecnologia/inteligencia-artificial-podria-elevar-un-56-el-pib/7ODTI35UBZESVCMB5YBPTUTT34/story/' },
+        { title: 'Infobae — Costa Rica lidera Centroamérica en ganancia potencial por adopción de inteligencia artificial (Nov 23, 2026)', url: 'https://www.infobae.com/costa-rica/2026/11/23/costa-rica-lidera-centroamerica-en-ganancia-potencial-por-adopcion-de-inteligencia-artificial/' },
+        { title: 'IDB — Broad AI adoption could raise Latin America and the Caribbean\'s GDP by 5.1% in a decade (press release, Spanish)', url: 'https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada' },
+        { title: 'Lean Enterprise Institute — Yokoten: Capturing and Sharing Best Practices', url: 'https://www.lean.org/the-lean-post/articles/yokoten-capturing-and-sharing-best-practices/' },
+        { title: 'Lean Enterprise Institute — Share Best Thinking Rather than Best Practices', url: 'https://www.lean.org/the-lean-post/articles/share-best-thinking-rather-than-best-practices/' }
+      ]
+    },
+    es: {
+      slug: 'del-uso-personal-de-ia-al-proceso-del-equipo',
+      title: 'Costa Rica usa IA, pero sus procesos todavía no cambian: lo que dice el informe del BID y cómo cerrar la brecha sin software',
+      summary: 'El informe insignia 2026 del Banco Interamericano de Desarrollo estima que una adopción amplia y de alto impacto de la IA podría elevar el PIB de Costa Rica un 5,6 % en diez años, el mayor potencial entre las economías centroamericanas del estudio. Con una adopción superficial, la ganancia cae a una fracción de punto. La diferencia no está en la herramienta: está en si la IA se queda en el navegador de cada persona o pasa a ser parte de cómo trabaja el equipo.',
+      takeaway: 'El uso personal de IA no es productividad hasta que cambia un proceso compartido. Pregunte a su equipo dónde ya usa IA, elija un uso que toque un proceso común, escríbalo como estándar de una página con un responsable claro y cuente antes y después.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué dice el informe del BID',
+          paragraphs: [
+            'A mediados de noviembre de 2026, el BID presentó "De la digitalización a la inteligencia artificial: cómo transformar las promesas en productividad", la edición 2026 de su serie Desarrollo en las Américas. Para América Latina y el Caribe estima que una adopción amplia de la IA con grandes efectos en productividad podría elevar el PIB un 5,1 % al cabo de una década, mientras que una adopción limitada y de bajo impacto sumaría apenas alrededor de 0,3 %. Julián Cristia, economista principal del BID y coautor, describió el escenario bajo como el resultado de una adopción superficial.',
+            'Para Costa Rica, las notas de El Financiero e Infobae (23 de noviembre) reportan que el escenario alto llega a 5,6 % del PIB en diez años, por encima de las demás economías centroamericanas del estudio. Las mismas notas citan datos de encuesta del BID: el 42 % de los adultos de 18 a 64 años había usado IA generativa en los tres meses anteriores, por encima del promedio regional de 35 %. El informe ubica la brecha en pasar del uso individual de herramientas de IA a una integración real en las operaciones de empresas y gobiernos.',
+            'Son escenarios, no pronósticos. No pudimos abrir el informe ni las notas desde nuestro entorno; las cifras provienen de extractos de búsqueda de El Financiero, Infobae y el comunicado del BID, y coinciden entre esas fuentes.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: una buena práctica que se queda en una persona todavía no es una mejora',
+          paragraphs: [
+            'Mucho uso personal y poco impacto es un patrón conocido en mejora continua. Una persona encuentra una mejor forma de hacer su parte del trabajo, el resto del equipo no se entera y el proceso completo sigue igual. En muchas oficinas pequeñas hoy, tres personas usan IA para redactar el mismo tipo de documento, cada una a su manera y con revisiones distintas, y nadie puede decir si el proceso se hizo más rápido o solo movió los errores a otro lado.',
+            'Lean tiene nombre para el paso que falta: yokoten, que suele traducirse como despliegue horizontal. El Lean Enterprise Institute lo describe como identificar buenas prácticas donde ocurre el trabajo y luego difundirlas, y subraya que el valor aparece solo cuando la práctica se implementa en su contexto y da resultados. Jim Womack agrega que alguien debe encargarse de reunir ese conocimiento y estar disponible para ayudar a otros a usarlo. Otro artículo del LEI advierte contra copiar soluciones a ciegas: primero pregunte si el problema es realmente el mismo.',
+            'Leído así, el escenario alto del BID tiene menos que ver con comprar más herramientas y más con convertir trucos individuales en estándares del equipo, con un responsable y una medición.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: tarjetas de uso y un yokoten de una página',
+          paragraphs: [
+            'Entregue a cada persona unas cuantas tarjetas y pídale escribir una por cada lugar donde ya usa IA en el trabajo: qué tarea, cuánto tiempo le ahorra más o menos y qué revisa antes de usar el resultado. Sin juicios y sin nombres obligatorios. Pegue las tarjetas en una pared y agrúpelas por proceso (cotizaciones, cobros, reportes, respuestas a clientes). Los duplicados son la señal: varias personas resolviendo el mismo problema por separado.',
+            'Elija un grupo que toque un proceso compartido y, antes de copiar la mejor tarjeta, haga la pregunta del LEI: ¿el problema es el mismo para todos? Después escriba un estándar de una página: insumo, instrucción, la revisión antes de que algo salga, quién revisa y quién es dueño de la práctica y ayuda a los demás. Durante dos semanas antes y dos semanas después, lleve una hoja de conteo con dos columnas: minutos por caso y correcciones necesarias. Sin ese conteo, usted está en el escenario bajo y no lo sabe.',
+            'Ejemplo sintético: un despacho contable ficticio en Cartago encontró que cinco de sus ocho personas usaban IA para redactar las cartas mensuales a clientes, cada una con una instrucción distinta y solo dos verificando las cifras contra el libro. Se quedaron con la mejor versión, agregaron una verificación obligatoria de cifras y nombraron a una responsable. El conteo mostró menos tiempo por carta y, sobre todo, menos cartas devueltas para corregir montos.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Dónde usa IA hoy su equipo, y alguien tiene la lista completa?',
+        '¿Cuál de esos usos toca un proceso compartido y no solo la tarea de una persona?',
+        'Si la IA desapareciera mañana, ¿cuáles de sus procesos cambiarían de verdad?'
+      ],
+      sources: [
+        { title: 'El Financiero — Inteligencia artificial podría elevar un 5,6% el PIB de Costa Rica en diez años, según el BID', url: 'https://www.elfinancierocr.com/tecnologia/inteligencia-artificial-podria-elevar-un-56-el-pib/7ODTI35UBZESVCMB5YBPTUTT34/story/' },
+        { title: 'Infobae — Costa Rica lidera Centroamérica en ganancia potencial por adopción de inteligencia artificial (23 nov 2026)', url: 'https://www.infobae.com/costa-rica/2026/11/23/costa-rica-lidera-centroamerica-en-ganancia-potencial-por-adopcion-de-inteligencia-artificial/' },
+        { title: 'BID — Una amplia adopción de la IA puede aumentar el PIB de América Latina y el Caribe un 5,1 % en una década (comunicado)', url: 'https://www.iadb.org/es/noticias/una-amplia-adopcion-de-la-ia-puede-aumentar-el-pib-de-america-latina-y-el-caribe-un-51-en-una-decada' },
+        { title: 'Lean Enterprise Institute — Yokoten: Capturing and Sharing Best Practices', url: 'https://www.lean.org/the-lean-post/articles/yokoten-capturing-and-sharing-best-practices/' },
+        { title: 'Lean Enterprise Institute — Share Best Thinking Rather than Best Practices', url: 'https://www.lean.org/the-lean-post/articles/share-best-thinking-rather-than-best-practices/' }
+      ]
+    }
   }
 ];
