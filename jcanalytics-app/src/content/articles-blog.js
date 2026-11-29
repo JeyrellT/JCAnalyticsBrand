@@ -1899,5 +1899,104 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Share Best Thinking Rather than Best Practices', url: 'https://www.lean.org/the-lean-post/articles/share-best-thinking-rather-than-best-practices/' }
       ]
     }
+  },
+  {
+    id: 'jagged-frontier-delegation-nov-2026',
+    topic: 'intelligence',
+    image: '/projects/caviq/pulse-desktop.webp',
+    minutes: 5,
+    published: '2026-11-29',
+    en: {
+      slug: 'ai-success-rate-depends-on-the-task',
+      title: 'The AI success rate that misleads: why you should measure by task type and with a fixed basket',
+      summary: 'On November 18, 2026, OpenAI reported that its internal agents completed 46% of research tasks that take a person two to four hours, up from 23% in March. The same report warns that the rise may partly reflect which tasks people chose to delegate, and that success ranges from 79% to 29% depending on the type of task. For a small team, the lesson is about measurement more than about models.',
+      takeaway: 'An average AI success rate hides the tasks where it fails. Before deciding what to automate, list your recurring tasks, pick a fixed basket of real cases per type, and record for each one whether the result was used as is, corrected or redone.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What OpenAI reported',
+          paragraphs: [
+            'In "Research acceleration: The jagged frontier" (November 18, 2026), OpenAI describes how its researchers use coding agents. By its own measurement, agents completed without human help 46% of delegated tasks estimated at two to four hours of human work in October, compared with 23% in March. Success varied widely by type: about 79% on tasks that watch training runs for problems, and about 29% on building evaluation and agent environments.',
+            'The report includes two warnings that matter more than the headline. First, researchers may have changed the kind of tasks they delegated within each duration bucket as agents improved, so the increase is not a pure capability measure. Second, in interviews researchers said agents have poor taste in research ideas, code quality, data quality and writing. OpenAI concludes that the gain is uneven and that people remain central to the work. These are the company\'s internal figures, not independently verified; we read them through search excerpts of openai.com and press coverage, since the page did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The lean reading: an average is not a process, and the sample decides the result',
+          paragraphs: [
+            '"Jagged frontier" comes from a Harvard Business School field experiment with Boston Consulting Group consultants: tasks that look equally difficult can fall inside or outside what AI does well. Inside, consultants with AI improved substantially; on a task designed to be outside, the share of correct answers fell from about 84.5% without AI to roughly 60% to 70% with it. The danger is not that AI fails, but that it fails with the same confidence it uses when it gets things right.',
+            'Any Six Sigma practitioner will recognize the two traps in OpenAI\'s own caveat. One is aggregating different processes into a single average, which hides where the defects are; the remedy is to stratify by task type. The other is a sample that changes over time: if people only delegate what they already know works, the success rate goes up without the process improving. That is why a baseline needs a fixed set of cases, chosen before the result is known.',
+            'Costa Rica has its own version of this. The National Competitiveness Index 2026, presented on November 13 by the Consejo de Promoción de la Competitividad, rose to 58.6 out of 100, with ICT adoption as the pillar that contributed most, while the institutions and the skills and competencies pillars subtracted. More connectivity and more tools, less judgement and skill: the same mix that makes an average success rate look better than the work actually is.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: a frontier map on paper with a fixed basket',
+          paragraphs: [
+            'Write your team\'s recurring tasks down the left side of a sheet: quotes, collection reminders, monthly reports, supplier reconciliation, replies to complaints. Across the top, three columns: used as is, corrected, redone. Before trying AI on anything, choose a fixed basket of real cases for each row, for example the next five of each type in order of arrival, not the ones that look easy. Mark each case in its column. When a row has many marks in "corrected" or "redone", that task is outside your frontier for now; keep a person in charge and use AI only for drafts, if at all.',
+            'Repeat the same basket method a month later, with new cases chosen the same way. If you change which cases enter, write it down at the top of the sheet: otherwise you will be comparing a different process, which is exactly the caveat OpenAI made about itself.',
+            'Synthetic example: a fictional customs broker in Alajuela mapped six task types. AI-drafted letters to clients were used almost as is; tariff classification of new products was redone in four of five cases. They kept AI for the letters, returned classification fully to the specialist, and avoided automating the task where errors cost the most.'
+          ]
+        }
+      ],
+      discussion: [
+        'When someone says AI "works" for your team, which tasks does that average include?',
+        'Who chooses which cases go to AI, and would they choose the hard ones?',
+        'Which of your tasks look simple but depend on judgement that only one or two people have?'
+      ],
+      sources: [
+        { title: 'OpenAI — Research acceleration: The jagged frontier (Nov 18, 2026)', url: 'https://openai.com/index/research-acceleration-jagged-frontier/' },
+        { title: 'OpenAI — Research acceleration: The view inside OpenAI', url: 'https://openai.com/index/research-acceleration-view-inside-openai/' },
+        { title: 'Harvard Business School — Navigating the Jagged Technological Frontier (Working Paper 24-013)', url: 'https://www.hbs.edu/ris/Publication%20Files/24-013_d9b45b68-9e74-42d6-a1c6-c72fb70c7282.pdf' },
+        { title: 'HBS Working Knowledge — Humans vs. Machines: Untangling the Tasks AI Can (and Can\'t) Handle', url: 'https://www.library.hbs.edu/working-knowledge/humans-vs-machines-untangling-the-tasks-ai-can-and-cant-handle' },
+        { title: 'El Financiero — Costa Rica suma dos años en nivel de competitividad emergente (Nov 13, 2026)', url: 'https://www.elfinancierocr.com/economia-y-politica/costa-rica-suma-dos-anos-en-nivel-de/4L3MUUX4HFARPH4NBGEAKEVE2I/story/' }
+      ]
+    },
+    es: {
+      slug: 'el-exito-de-la-ia-depende-de-la-tarea',
+      title: 'La tasa de éxito de la IA que engaña: por qué medir por tipo de tarea y con una canasta fija',
+      summary: 'El 18 de noviembre de 2026, OpenAI informó que sus agentes internos completaron el 46 % de las tareas de investigación que a una persona le toman de dos a cuatro horas, frente al 23 % en marzo. El mismo informe advierte que el aumento puede reflejar en parte qué tareas decidió delegar la gente, y que el éxito va del 79 % al 29 % según el tipo de tarea. Para un equipo pequeño, la lección es más sobre medición que sobre modelos.',
+      takeaway: 'Una tasa promedio de éxito de la IA esconde las tareas donde falla. Antes de decidir qué automatizar, haga la lista de sus tareas recurrentes, elija una canasta fija de casos reales por tipo y anote en cada uno si el resultado se usó tal cual, se corrigió o se rehízo.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué informó OpenAI',
+          paragraphs: [
+            'En "Research acceleration: The jagged frontier" (18 de noviembre de 2026), OpenAI describe cómo sus investigadores usan agentes de programación. Según su propia medición, en octubre los agentes completaron sin ayuda humana el 46 % de las tareas delegadas que se estiman en dos a cuatro horas de trabajo humano, frente al 23 % en marzo. El éxito varió mucho por tipo: cerca de 79 % en tareas de vigilar entrenamientos en busca de problemas, y cerca de 29 % en construir entornos de evaluación y de agentes.',
+            'El informe trae dos advertencias que importan más que el titular. Primero, a medida que los agentes mejoraron, los investigadores pudieron cambiar el tipo de tareas que delegaban dentro de cada rango de duración, así que el aumento no mide solo capacidad. Segundo, en entrevistas los investigadores dijeron que los agentes tienen mal criterio en ideas de investigación, calidad de código, calidad de datos y redacción. OpenAI concluye que la ganancia es desigual y que las personas siguen en el centro del trabajo. Son cifras internas de la empresa, sin verificación independiente; las leímos en extractos de búsqueda de openai.com y en la cobertura de prensa, porque la página no abrió desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: un promedio no es un proceso, y la muestra decide el resultado',
+          paragraphs: [
+            '"Frontera dentada" viene de un experimento de campo de Harvard Business School con consultores de Boston Consulting Group: tareas que parecen igual de difíciles pueden quedar dentro o fuera de lo que la IA hace bien. Dentro, los consultores con IA mejoraron de forma importante; en una tarea diseñada para quedar fuera, la proporción de respuestas correctas cayó de cerca de 84,5 % sin IA a entre 60 % y 70 % con ella. El peligro no es que la IA falle, sino que falla con la misma seguridad con la que acierta.',
+            'Cualquier practicante de Six Sigma reconoce las dos trampas en la propia advertencia de OpenAI. Una es juntar procesos distintos en un solo promedio, que esconde dónde están los defectos; el remedio es estratificar por tipo de tarea. La otra es una muestra que cambia con el tiempo: si la gente solo delega lo que ya sabe que funciona, la tasa de éxito sube sin que el proceso mejore. Por eso una línea base necesita un conjunto fijo de casos, elegido antes de conocer el resultado.',
+            'Costa Rica tiene su propia versión de esto. El Índice de Competitividad Nacional 2026, presentado el 13 de noviembre por el Consejo de Promoción de la Competitividad, subió a 58,6 de 100, con la adopción de tecnologías de información y comunicación como el pilar que más aportó, mientras los pilares de instituciones y de habilidades y competencias restaron. Más conectividad y más herramientas, menos criterio y destrezas: la misma mezcla que hace que una tasa promedio de éxito se vea mejor que el trabajo real.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: un mapa de la frontera en papel con canasta fija',
+          paragraphs: [
+            'Escriba en el lado izquierdo de una hoja las tareas recurrentes de su equipo: cotizaciones, recordatorios de cobro, reportes mensuales, conciliación con proveedores, respuestas a quejas. Arriba, tres columnas: se usó tal cual, se corrigió, se rehízo. Antes de probar la IA en cualquier cosa, elija una canasta fija de casos reales por fila, por ejemplo los próximos cinco de cada tipo en orden de llegada, no los que parecen fáciles. Marque cada caso en su columna. Cuando una fila tiene muchas marcas en "se corrigió" o "se rehízo", esa tarea está por ahora fuera de su frontera: deje a una persona a cargo y use la IA solo para borradores, si acaso.',
+            'Repita el mismo método un mes después, con casos nuevos elegidos de la misma forma. Si cambia qué casos entran, anótelo arriba en la hoja: si no, estará comparando otro proceso, que es justo la advertencia que OpenAI hizo sobre sí misma.',
+            'Ejemplo sintético: una agencia aduanal ficticia en Alajuela mapeó seis tipos de tarea. Las cartas a clientes redactadas con IA se usaron casi tal cual; la clasificación arancelaria de productos nuevos se rehízo en cuatro de cinco casos. Mantuvieron la IA para las cartas, devolvieron la clasificación por completo a la especialista y evitaron automatizar la tarea donde un error cuesta más.'
+          ]
+        }
+      ],
+      discussion: [
+        'Cuando alguien dice que la IA "funciona" en su equipo, ¿qué tareas incluye ese promedio?',
+        '¿Quién escoge qué casos van a la IA, y escogería los difíciles?',
+        '¿Cuáles de sus tareas parecen simples pero dependen de un criterio que solo tienen una o dos personas?'
+      ],
+      sources: [
+        { title: 'OpenAI — Research acceleration: The jagged frontier (18 nov 2026)', url: 'https://openai.com/index/research-acceleration-jagged-frontier/' },
+        { title: 'OpenAI — Research acceleration: The view inside OpenAI', url: 'https://openai.com/index/research-acceleration-view-inside-openai/' },
+        { title: 'Harvard Business School — Navigating the Jagged Technological Frontier (Working Paper 24-013)', url: 'https://www.hbs.edu/ris/Publication%20Files/24-013_d9b45b68-9e74-42d6-a1c6-c72fb70c7282.pdf' },
+        { title: 'HBS Working Knowledge — Humans vs. Machines: Untangling the Tasks AI Can (and Can\'t) Handle', url: 'https://www.library.hbs.edu/working-knowledge/humans-vs-machines-untangling-the-tasks-ai-can-and-cant-handle' },
+        { title: 'El Financiero — Costa Rica suma dos años en nivel de competitividad emergente (13 nov 2026)', url: 'https://www.elfinancierocr.com/economia-y-politica/costa-rica-suma-dos-anos-en-nivel-de/4L3MUUX4HFARPH4NBGEAKEVE2I/story/' }
+      ]
+    }
   }
 ];
