@@ -1998,5 +1998,108 @@ export const blogArticles = [
         { title: 'El Financiero — Costa Rica suma dos años en nivel de competitividad emergente (13 nov 2026)', url: 'https://www.elfinancierocr.com/economia-y-politica/costa-rica-suma-dos-anos-en-nivel-de/4L3MUUX4HFARPH4NBGEAKEVE2I/story/' }
       ]
     }
+  },
+  {
+    id: 'computer-use-legacy-screens-nov-2026',
+    topic: 'operations',
+    image: '/projects/crimson/levantamientos-desktop.webp',
+    minutes: 5,
+    published: '2026-11-30',
+    en: {
+      slug: 'ai-agents-that-click-through-old-systems',
+      title: 'Agents that click through your old system: walk the screens before you hand them over',
+      summary: 'At Microsoft Ignite 2026 (November 17 to 20), one of the most practical announcements was not a new model but agents that operate existing applications through the screen, in governed cloud PCs, including on-premises applications that have no API. An independent count also found that only about a third of the features announced that week were generally available. For a small team, both facts point to the same discipline: look at the real process before automating it, and plan with what exists today.',
+      takeaway: 'An agent that clicks through screens will repeat every re-keyed field, every unnecessary screen and every wait in your current process, only faster. Before handing a task over, walk one real transaction screen by screen on paper, remove what adds nothing, and classify every promised feature as available, preview or announced.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was announced at Ignite 2026',
+          paragraphs: [
+            'In its Windows 365 post for Ignite 2026, Microsoft said that agents operating in governed Cloud PCs can now access on-premises applications using agent identities, as a preview capability. Microsoft presents it as a way to bring context from legacy applications into agent workflows while organizations decide how to modernize them. Windows 365 for Agents is available as a computer-use tool in Copilot Studio, with a preview in the Microsoft Copilot harness in December and a setup for Microsoft Foundry in preview early next year; persistent Cloud PCs for long-running agents are in a private preview.',
+            'The Copilot Studio documentation describes how computer use works: the agent takes a screenshot at each step, decides the next action, executes it and repeats until the task is done. Run history keeps the screenshots and reasoning so makers and administrators can review what the agent saw and clicked, and Microsoft lists human checkpoints for low-confidence steps and exceptions. For production, the documentation recommends the organization\'s own machines rather than the hosted option.',
+            'The second fact is about availability. Office Watch counted 215 separate features inside the 59 announcements of the Ignite 2026 Book of News: 76 (35%) were generally available, and more than half were previews or limited to the Frontier early access program. That is an independent count with its own categories, not Microsoft\'s official list. We read these sources through search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The lean reading: a faster click is still waste if the click should not exist',
+          paragraphs: [
+            'Computer use is valuable precisely where nothing else works: an old billing system, a supplier portal, a government website without an integration. But an agent that follows the screen reproduces the path as it is. If today someone copies a customer ID from an email, types it into three systems and waits for a confirmation that nobody reads, the agent will do the same thing, and the steps will become harder to see because nobody performs them anymore.',
+            'Taiichi Ohno\'s seven wastes, as summarized in the Lean Enterprise Institute lexicon, give names to what usually hides in those screens: unnecessary processing (fields nobody uses, reports printed to be scanned), motion (looking for data in another window), waiting (approvals and batch runs) and correction (fixing what was typed wrong). Automating them first locks them in. Removing them first usually leaves a shorter path, sometimes short enough not to need an agent.',
+            'Costa Rica has a reason to pay attention. A survey by Grupo CMA of 21 organizations, reported this year, found that 43% put process automation as their top technology priority, while 38% still had to organize and digitize basic processes. It is a small sample from a firm that sells automation services, so treat it as a signal rather than a measurement; even so, it describes the trap well: wanting the agent before seeing the process.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: a screen walk on paper and an availability column',
+          paragraphs: [
+            'Choose one real transaction from yesterday, not the ideal case: an invoice, a purchase order, a customer registration. Sit next to the person who does it and write each screen on its own line, with three marks: R for every field typed again that already existed somewhere else, E for every wait, and X for every step whose result nobody uses. Do not time anything or judge anyone; just count. A sheet with many R, E and X marks is a process to simplify before giving it to an agent.',
+            'Then, on the same sheet, list the tools you are counting on and add a column with three words: available, preview, announced. Only "available" goes into this quarter\'s plan. "Preview" can be tested with fake data. "Announced" goes into a list to review in three months.',
+            'Synthetic example: a fictional freight forwarder in Heredia wanted an agent to register shipments in a carrier portal. The screen walk showed eleven screens and the same reference typed four times; two screens only existed to print a cover sheet that nobody filed. After removing them and agreeing to copy the reference once from the original email, the clerk did the task in half the time. They kept the agent idea for the portal step only, and are testing it with past shipments while the feature they wanted remains in preview.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which of your daily tasks depends on a system that has no integration and is operated by hand?',
+        'If an agent repeated that task exactly as it is done today, which steps would you be embarrassed to automate?',
+        'Which tools in your plan are actually available today, and which are only announced?'
+      ],
+      sources: [
+        { title: 'Microsoft Tech Community — Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT', url: 'https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006' },
+        { title: 'Microsoft Learn — Automate web and desktop apps with computer use (Copilot Studio)', url: 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use' },
+        { title: 'Microsoft — Ignite 2026 Book of News', url: 'https://news.microsoft.com/events/ignite/2026/book-of-news/' },
+        { title: 'Office Watch — Microsoft Ignite 2026: only 76 of 215 new features are ready today', url: 'https://office-watch.com/2026/microsoft-ignite-2026-ready-today/' },
+        { title: 'Lean Enterprise Institute — What are the 7 Wastes in Lean?', url: 'https://www.lean.org/lexicon-terms/seven-wastes/' },
+        { title: 'Ecosistema Startup — Costa Rica: 43% de empresas prioriza automatización sobre IA', url: 'https://ecosistemastartup.com/costa-rica-43-de-empresas-prioriza-automatizacion-sobre-ia/' }
+      ]
+    },
+    es: {
+      slug: 'agentes-ia-que-hacen-clics-en-sistemas-viejos',
+      title: 'Agentes que hacen clics en su sistema viejo: recorra las pantallas antes de entregárselas',
+      summary: 'En Microsoft Ignite 2026 (17 al 20 de noviembre), uno de los anuncios más prácticos no fue un modelo nuevo, sino agentes que operan aplicaciones existentes a través de la pantalla, en PC en la nube gobernadas, incluidas aplicaciones locales que no tienen API. Un conteo independiente encontró además que solo cerca de un tercio de las funciones anunciadas esa semana estaba disponible de forma general. Para un equipo pequeño, ambos datos apuntan a la misma disciplina: mirar el proceso real antes de automatizarlo y planificar con lo que existe hoy.',
+      takeaway: 'Un agente que hace clics en pantallas repite cada dato retecleado, cada pantalla innecesaria y cada espera de su proceso actual, solo que más rápido. Antes de entregarle una tarea, recorra en papel una transacción real pantalla por pantalla, quite lo que no aporta y clasifique cada función prometida como disponible, vista previa o anunciada.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se anunció en Ignite 2026',
+          paragraphs: [
+            'En su publicación de Windows 365 para Ignite 2026, Microsoft informó que los agentes que operan en Cloud PC gobernadas ya pueden acceder a aplicaciones locales (on-premises) usando identidades de agente, como capacidad en vista previa. Microsoft lo presenta como una forma de llevar el contexto de aplicaciones heredadas a los flujos de agentes mientras las organizaciones deciden cómo modernizarlas. Windows 365 for Agents está disponible como herramienta de uso de computadora en Copilot Studio, con vista previa en el arnés de Microsoft Copilot en diciembre y una configuración para Microsoft Foundry en vista previa a inicios del próximo año; las Cloud PC persistentes para agentes de larga duración están en vista previa privada.',
+            'La documentación de Copilot Studio describe cómo funciona el uso de computadora: el agente toma una captura de pantalla en cada paso, decide la siguiente acción, la ejecuta y repite hasta terminar la tarea. El historial de ejecución guarda las capturas y el razonamiento para que creadores y administradores revisen qué vio y en qué hizo clic el agente, y Microsoft menciona puntos de revisión humana para pasos de baja confianza y excepciones. Para producción, la documentación recomienda las máquinas propias de la organización en lugar de la opción hospedada.',
+            'El segundo dato es sobre disponibilidad. Office Watch contó 215 funciones distintas dentro de los 59 anuncios del Book of News de Ignite 2026: 76 (35 %) tenían disponibilidad general, y más de la mitad eran vistas previas o estaban limitadas al programa de acceso anticipado Frontier. Es un conteo independiente con categorías propias, no la lista oficial de Microsoft. Leímos estas fuentes en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: un clic más rápido sigue siendo desperdicio si el clic no debería existir',
+          paragraphs: [
+            'El uso de computadora vale justamente donde nada más funciona: un sistema de facturación viejo, un portal de proveedor, un sitio del gobierno sin integración. Pero un agente que sigue la pantalla reproduce el camino tal como está. Si hoy alguien copia la cédula de un cliente desde un correo, la digita en tres sistemas y espera una confirmación que nadie lee, el agente hará lo mismo, y los pasos se volverán más difíciles de ver porque ya nadie los ejecuta.',
+            'Los siete desperdicios de Taiichi Ohno, tal como los resume el léxico del Lean Enterprise Institute, ponen nombre a lo que suele esconderse en esas pantallas: procesamiento innecesario (campos que nadie usa, reportes que se imprimen para escanearlos), movimiento (buscar datos en otra ventana), espera (aprobaciones y corridas por lote) y corrección (arreglar lo que se digitó mal). Automatizarlos primero los deja fijos. Quitarlos primero suele dejar un camino más corto, a veces tan corto que ya no necesita un agente.',
+            'Costa Rica tiene motivos para prestar atención. Una encuesta de Grupo CMA a 21 organizaciones, divulgada este año, encontró que el 43 % pone la automatización de procesos como su principal prioridad tecnológica, mientras el 38 % todavía debía ordenar y digitalizar procesos básicos. Es una muestra pequeña de una firma que vende servicios de automatización, así que tómela como señal y no como medición; aun así, describe bien la trampa: querer el agente antes de ver el proceso.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: un recorrido de pantallas en papel y una columna de disponibilidad',
+          paragraphs: [
+            'Escoja una transacción real de ayer, no el caso ideal: una factura, una orden de compra, el registro de un cliente. Siéntese junto a la persona que la hace y escriba cada pantalla en su propia línea, con tres marcas: R por cada dato que se vuelve a digitar aunque ya existía en otro lado, E por cada espera y X por cada paso cuyo resultado nadie usa. No cronometre ni juzgue a nadie; solo cuente. Una hoja con muchas R, E y X es un proceso para simplificar antes de dárselo a un agente.',
+            'Luego, en la misma hoja, anote las herramientas con las que cuenta y agregue una columna con tres palabras: disponible, vista previa, anunciada. Solo "disponible" entra en el plan de este trimestre. "Vista previa" se puede probar con datos ficticios. "Anunciada" va a una lista para revisar en tres meses.',
+            'Ejemplo sintético: una agencia de carga ficticia en Heredia quería un agente que registrara embarques en el portal de una naviera. El recorrido mostró once pantallas y la misma referencia digitada cuatro veces; dos pantallas solo existían para imprimir una portada que nadie archivaba. Después de quitarlas y acordar copiar la referencia una sola vez desde el correo original, el asistente hizo la tarea en la mitad del tiempo. Dejaron la idea del agente solo para el paso del portal, y la prueban con embarques pasados mientras la función que querían sigue en vista previa.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuál de sus tareas diarias depende de un sistema sin integración que se opera a mano?',
+        'Si un agente repitiera esa tarea tal como se hace hoy, ¿qué pasos le daría vergüenza automatizar?',
+        '¿Qué herramientas de su plan están disponibles hoy y cuáles solo están anunciadas?'
+      ],
+      sources: [
+        { title: 'Microsoft Tech Community — Windows 365 at Ignite 2026: Introducing new Cloud PC capabilities for people, agents and IT', url: 'https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-365-at-ignite-2026-introducing-new-cloud-pc-capabilities-for-people-agen/4570006' },
+        { title: 'Microsoft Learn — Automate web and desktop apps with computer use (Copilot Studio)', url: 'https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use' },
+        { title: 'Microsoft — Ignite 2026 Book of News', url: 'https://news.microsoft.com/events/ignite/2026/book-of-news/' },
+        { title: 'Office Watch — Microsoft Ignite 2026: only 76 of 215 new features are ready today', url: 'https://office-watch.com/2026/microsoft-ignite-2026-ready-today/' },
+        { title: 'Lean Enterprise Institute — What are the 7 Wastes in Lean?', url: 'https://www.lean.org/lexicon-terms/seven-wastes/' },
+        { title: 'Ecosistema Startup — Costa Rica: 43 % de empresas prioriza automatización sobre IA', url: 'https://ecosistemastartup.com/costa-rica-43-de-empresas-prioriza-automatizacion-sobre-ia/' }
+      ]
+    }
   }
 ];
