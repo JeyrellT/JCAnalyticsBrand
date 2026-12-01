@@ -2101,5 +2101,108 @@ export const blogArticles = [
         { title: 'Ecosistema Startup — Costa Rica: 43 % de empresas prioriza automatización sobre IA', url: 'https://ecosistemastartup.com/costa-rica-43-de-empresas-prioriza-automatizacion-sobre-ia/' }
       ]
     }
+  },
+  {
+    id: 'rare-defects-event-order-dec-2026',
+    topic: 'operations',
+    image: '/projects/barberxcr/reserva-desktop.webp',
+    minutes: 5,
+    published: '2026-12-01',
+    en: {
+      slug: 'rare-errors-that-appear-when-two-people-act-at-once',
+      title: 'The rare errors that appear when two people act at once: shuffle the order before you automate',
+      summary: 'At AWS re:Invent 2026, which opened on November 30 in Las Vegas, Amazon presented Project C2, an early-access effort that pairs AI agents with automated reasoning to find bugs that only appear when events happen in an unusual order. AWS says it found more than 800 such bugs in 22 popular open-source projects, each with a test that reproduces it. The lesson for a small business is not about code: the most expensive errors in a shared process also live in the rare combinations nobody tries.',
+      takeaway: 'Errors that depend on the order of events (two sales of the last unit, two bookings for the same slot, a payment applied twice) do not show up in normal reviews because the usual order works. Before automating a shared process, write its steps on cards, shuffle the order between two people, and demand that every reported error comes with the exact steps to repeat it.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What AWS announced: AI that proposes, a checker that verifies',
+          paragraphs: [
+            'Project C2 (Code Confidence) targets concurrency bugs: failures that occur only when two processes touch the same data in a particular order. According to AWS, AI agents first read the code and its documentation to infer what the software is supposed to do; automated reasoning tools such as the Lean theorem prover then check that behavior across every possible ordering of events instead of a handful of test runs. AWS says that, applied to 22 popular open-source projects, the approach found more than 800 bugs, from race conditions to thread-safety problems, including data-loss risks in a well-known in-memory database.',
+            'Two details matter beyond software. First, AWS says every bug comes with a test anyone can run to reproduce it, precisely to show that the finding is real and not a misreading. Second, the tool is in early access by application, covers only concurrency bugs for now, and the figures come from AWS itself without independent evaluation. We read these sources through search excerpts, because the pages did not open from our environment.',
+            'The same week, AWS previewed agents inside every Amazon WorkSpaces desktop, running in a sandbox with policies for internet, files and tools, in a single region and at no additional charge during the preview. Together with last week\'s Microsoft announcements, the direction is clear: more agents working alongside people on the same data, which multiplies the chances of two actors touching the same record at once.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Six Sigma reading: rare defects are found by design, not by luck',
+          paragraphs: [
+            'Six Sigma is, at its core, a discipline for defects that almost never happen; the classic goal speaks of a few defects per million opportunities. At that frequency, looking at a sample of normal days does not help, because the normal order works. What C2 does in code is what a good improvement team does with a process: list the variables that can change (here, the order of events) and test the combinations on purpose instead of waiting for them to happen in production.',
+            'The second idea comes from the measurement phase of DMAIC: a defect that cannot be reproduced cannot be measured or fixed with confidence. "Sometimes inventory does not match" is not a finding; "if Ana registers the sale while Luis is receiving merchandise for the same product, the second save overwrites the first" is. Requiring a reproducible description turns complaints into problems that can be attacked, and it also protects people, because the cause is the sequence and not whoever happened to be on shift.',
+            'In Costa Rica the risk is concrete. An Alegra study of small businesses published in May 2026 reported that 62% of Costa Rican SMEs still manage invoicing, inventory or customer service manually or in spreadsheets. It is a study commissioned by a software vendor, so read it as a signal, but it describes how many teams work: a shared file, several people, no locks. Those are exactly the conditions where order-dependent errors appear, and an automation or an agent added on top will inherit them.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the event-order card game',
+          paragraphs: [
+            'Choose a process where two or more people touch the same thing: the last unit in stock, an appointment slot, a customer balance. Write each step of each person on its own card, with the person\'s name and what they read or change ("Ana reads stock: 1", "Luis reads stock: 1", "Ana sells and writes stock: 0"). Lay out the usual order on the table and check that the result is correct. Then shuffle: interleave the cards of both people in every order you can think of in fifteen minutes and write down each order where the final result is wrong.',
+            'For each wrong result, fill a one-line card with three fields: the exact order of the steps, the expected result and the observed result. That is your reproducible test, the paper equivalent of what C2 delivers with each bug. Only then choose the countermeasure, usually a simple poka-yoke: a single owner for the last units, a physical token that must be held before changing a balance, or a rule of confirming the slot by phone before writing it down.',
+            'Synthetic example: a fictional barbershop in Cartago took bookings by WhatsApp from two phones and wrote them in a shared spreadsheet. The card game showed that if both barbers read the same free slot before either one saved, the second booking erased the first. The fix was not an app: the slot was only considered taken once it was written with the initials of whoever confirmed it, and the other phone had to reread before replying. When they later added an automatic booking page, they gave its supplier the list of shuffled orders as acceptance cases.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which record in your business (stock, appointments, balances) can two people change at the same time?',
+        'What was the last "sometimes it does not match" error, and could you describe the exact order of steps that causes it?',
+        'If you added an agent to that process tomorrow, which shuffled orders would you ask its supplier to test?'
+      ],
+      sources: [
+        { title: 'Amazon — Project C2: new AWS technique spots the rare bugs the most advanced models miss', url: 'https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss' },
+        { title: 'AWS — Find hidden bugs with Project C2', url: 'https://aws.amazon.com/ai/agentic-ai/c2/' },
+        { title: 'Amazon — 2026 AWS re:Invent news briefing', url: 'https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates' },
+        { title: 'AWS What\'s New — Amazon WorkSpaces now lets people and AI agents collaborate side by side (Preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/' },
+        { title: 'Delfino — Alegra: 62% de las pymes en Costa Rica aún gestiona su contabilidad en Excel (May 2026)', url: 'https://delfino.cr/2026/05/alegra-62-de-las-pymes-en-costa-rica-aun-gestiona-su-contabilidad-en-excel-pese-a-la-nueva-fiscalizacion-digital-de-hacienda' },
+        { title: 'Lean Enterprise Institute — Poka-yoke', url: 'https://www.lean.org/lexicon-terms/poka-yoke/' }
+      ]
+    },
+    es: {
+      slug: 'errores-raros-cuando-dos-personas-actuan-a-la-vez',
+      title: 'Los errores raros que aparecen cuando dos personas actúan a la vez: baraje el orden antes de automatizar',
+      summary: 'En AWS re:Invent 2026, que abrió el 30 de noviembre en Las Vegas, Amazon presentó Project C2, un esfuerzo en acceso anticipado que combina agentes de IA con razonamiento automatizado para encontrar fallas que solo aparecen cuando los eventos ocurren en un orden poco común. AWS dice que encontró más de 800 de esas fallas en 22 proyectos populares de código abierto, cada una con una prueba que la reproduce. La lección para una empresa pequeña no es de código: los errores más caros de un proceso compartido también viven en las combinaciones raras que nadie prueba.',
+      takeaway: 'Los errores que dependen del orden de los eventos (dos ventas de la última unidad, dos reservas para el mismo espacio, un pago aplicado dos veces) no aparecen en las revisiones normales porque el orden de siempre funciona. Antes de automatizar un proceso compartido, escriba sus pasos en tarjetas, baraje el orden entre dos personas y exija que cada error reportado venga con los pasos exactos para repetirlo.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué anunció AWS: una IA que propone y un verificador que comprueba',
+          paragraphs: [
+            'Project C2 (Code Confidence) apunta a fallas de concurrencia: errores que ocurren solo cuando dos procesos tocan los mismos datos en un orden particular. Según AWS, primero unos agentes de IA leen el código y su documentación para deducir qué debería hacer el software; luego herramientas de razonamiento automatizado, como el demostrador de teoremas Lean, comprueban ese comportamiento en todos los órdenes posibles de eventos en lugar de unas cuantas corridas de prueba. AWS afirma que, aplicado a 22 proyectos populares de código abierto, el método encontró más de 800 fallas, desde condiciones de carrera hasta problemas de seguridad entre hilos, incluidos riesgos de pérdida de datos en una base de datos en memoria muy conocida.',
+            'Dos detalles importan más allá del software. Primero, AWS dice que cada falla viene con una prueba que cualquiera puede ejecutar para reproducirla, justamente para demostrar que el hallazgo es real y no una mala lectura. Segundo, la herramienta está en acceso anticipado por solicitud, por ahora solo cubre fallas de concurrencia, y las cifras vienen de la propia AWS sin evaluación independiente. Leímos estas fuentes en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.',
+            'Esa misma semana, AWS presentó en vista previa agentes dentro de cada escritorio de Amazon WorkSpaces, que corren en un entorno aislado con políticas de internet, archivos y herramientas, en una sola región y sin costo adicional durante la vista previa. Junto con los anuncios de Microsoft de la semana pasada, la dirección es clara: más agentes trabajando al lado de las personas sobre los mismos datos, lo que multiplica las ocasiones en que dos actores tocan el mismo registro al mismo tiempo.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Six Sigma: los defectos raros se encuentran a propósito, no por suerte',
+          paragraphs: [
+            'Six Sigma es, en el fondo, una disciplina para defectos que casi nunca ocurren; la meta clásica habla de unos pocos defectos por millón de oportunidades. Con esa frecuencia, mirar una muestra de días normales no ayuda, porque el orden normal funciona. Lo que C2 hace en el código es lo que hace un buen equipo de mejora con un proceso: listar las variables que pueden cambiar (aquí, el orden de los eventos) y probar las combinaciones a propósito en lugar de esperar a que pasen en producción.',
+            'La segunda idea viene de la fase de medición de DMAIC: un defecto que no se puede reproducir no se puede medir ni corregir con confianza. "A veces el inventario no cuadra" no es un hallazgo; "si Ana registra la venta mientras Luis ingresa mercadería del mismo producto, el segundo guardado sobrescribe el primero" sí lo es. Exigir una descripción reproducible convierte las quejas en problemas atacables, y además protege a las personas, porque la causa es la secuencia y no quien estaba de turno.',
+            'En Costa Rica el riesgo es concreto. Un estudio de Alegra sobre pymes, divulgado en mayo de 2026, reportó que el 62 % de las pymes costarricenses todavía gestiona facturación, inventario o atención al cliente de forma manual o en hojas de cálculo. Es un estudio encargado por un proveedor de software, así que léalo como señal, pero describe cómo trabajan muchos equipos: un archivo compartido, varias personas, ningún bloqueo. Son justamente las condiciones donde aparecen los errores que dependen del orden, y una automatización o un agente que se agregue encima los va a heredar.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el juego de cartas del orden de eventos',
+          paragraphs: [
+            'Escoja un proceso donde dos o más personas tocan lo mismo: la última unidad en bodega, un espacio de cita, el saldo de un cliente. Escriba cada paso de cada persona en su propia tarjeta, con el nombre y lo que lee o cambia ("Ana lee existencia: 1", "Luis lee existencia: 1", "Ana vende y escribe existencia: 0"). Ponga sobre la mesa el orden de siempre y compruebe que el resultado es correcto. Luego baraje: intercale las tarjetas de ambas personas en todos los órdenes que se le ocurran en quince minutos y anote cada orden donde el resultado final sale mal.',
+            'Para cada resultado incorrecto, llene una tarjeta de una línea con tres campos: el orden exacto de los pasos, el resultado esperado y el resultado observado. Esa es su prueba reproducible, el equivalente en papel de lo que C2 entrega con cada falla. Solo entonces elija la contramedida, casi siempre un poka-yoke sencillo: un solo responsable de las últimas unidades, una ficha física que hay que tener en la mano antes de cambiar un saldo, o la regla de confirmar el espacio por teléfono antes de anotarlo.',
+            'Ejemplo sintético: una barbería ficticia en Cartago tomaba reservas por WhatsApp desde dos teléfonos y las anotaba en una hoja de cálculo compartida. El juego de cartas mostró que si ambos barberos leían el mismo espacio libre antes de que alguno guardara, la segunda reserva borraba la primera. La solución no fue una aplicación: el espacio solo se daba por ocupado cuando quedaba escrito con las iniciales de quien lo confirmó, y el otro teléfono debía volver a leer antes de responder. Cuando después agregaron una página de reservas automática, le entregaron al proveedor la lista de órdenes barajados como casos de aceptación.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué registro de su negocio (existencias, citas, saldos) pueden cambiar dos personas al mismo tiempo?',
+        '¿Cuál fue el último error de "a veces no cuadra" y podría describir el orden exacto de pasos que lo provoca?',
+        'Si mañana agregara un agente a ese proceso, ¿qué órdenes barajados le pediría a su proveedor que probara?'
+      ],
+      sources: [
+        { title: 'Amazon — Project C2: new AWS technique spots the rare bugs the most advanced models miss', url: 'https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss' },
+        { title: 'AWS — Find hidden bugs with Project C2', url: 'https://aws.amazon.com/ai/agentic-ai/c2/' },
+        { title: 'Amazon — 2026 AWS re:Invent news briefing', url: 'https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates' },
+        { title: 'AWS What\'s New — Amazon WorkSpaces now lets people and AI agents collaborate side by side (Preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/' },
+        { title: 'Delfino — Alegra: 62 % de las pymes en Costa Rica aún gestiona su contabilidad en Excel (mayo 2026)', url: 'https://delfino.cr/2026/05/alegra-62-de-las-pymes-en-costa-rica-aun-gestiona-su-contabilidad-en-excel-pese-a-la-nueva-fiscalizacion-digital-de-hacienda' },
+        { title: 'Lean Enterprise Institute — Poka-yoke', url: 'https://www.lean.org/lexicon-terms/poka-yoke/' }
+      ]
+    }
   }
 ];
