@@ -2204,5 +2204,108 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Poka-yoke', url: 'https://www.lean.org/lexicon-terms/poka-yoke/' }
       ]
     }
+  },
+  {
+    id: 'unwritten-knowledge-correct-once-dec-2026',
+    topic: 'intelligence',
+    image: '/projects/soporte20/app-desktop.webp',
+    minutes: 5,
+    published: '2026-12-02',
+    en: {
+      slug: 'what-your-team-knows-and-nobody-wrote-down',
+      title: 'What your team knows and nobody wrote down: correct it once, for everyone, before you add AI agents',
+      summary: 'During re:Invent 2026 week, AWS made AWS Context generally available: a service that gives AI agents a shared map of how a business works, with terms, calculations and rules that experts can review and correct. The product matters less than the problem it admits: agents fail on the same unwritten knowledge that a new employee takes months to pick up. A small team can capture that knowledge on paper this week.',
+      takeaway: 'An agent, like a new hire, does not know which report is the official one, which two codes mean the same product or which customer is the exception. Write those key points down, name who approves changes, and make every correction land in one shared place so it is made once and not once per person.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What AWS announced: a reviewed map of how the business works',
+          paragraphs: [
+            'AWS Context was first announced in July and reached general availability with the CEO keynote of December 1, 2026. According to the AWS announcement and documentation, it builds a "context graph" of business terms, calculations and rules from the data sources a company connects, and agents consult it instead of guessing. Three design details are worth noting. Every answer can be traced back to the sources that produced it. Each request is limited to the permissions of the person or agent asking. And curation policies decide what happens to each proposed change: it is applied, sent to an expert for review, or discarded.',
+            'The part most relevant to process improvement is how corrections travel. AWS says that when an expert fixes a mistake, the fix goes back into the graph, so other agents use it too. Press coverage of the keynote described the service as covering the things employees learn on the job, such as which dashboard is the authoritative one.',
+            'Read the figures with care. AWS cited an early test with the bank BBVA in which correct answers rose from 54% to 89% once the data was mapped, and to 97% after specialist corrections were fed back. Those are vendor-reported test results, not production figures, and nobody independent has evaluated them. Availability is limited to three regions (N. Virginia, Oregon and Ireland), and several pieces are still in preview, including ontologies, learning from agent feedback and connections to Snowflake and Databricks. We read these sources through search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: key points and the cost of correcting one person at a time',
+          paragraphs: [
+            'Lean has had a name for this knowledge since the 1940s. In Training Within Industry, the Job Instruction method breaks a job into important steps, key points and the reasons why. The Lean Enterprise Institute quotes the classic definition: a key point is anything that makes or breaks the job, injures the worker or makes the job easier to do, and notes that operators usually discover these points on their own over time, often without realizing it. That is exactly the knowledge that never reaches a procedure, and therefore never reaches an agent.',
+            'The second idea is about waste. When a supervisor corrects a newcomer out loud ("no, for that customer we always invoice in dollars"), the correction lives in one head. The next newcomer gets the same correction, and so does the one after. Each repeat is rework. The design AWS describes attacks that waste for agents: one correction, stored in a shared place, reviewed by someone who knows, and used by everyone afterwards. Nothing about that idea requires software.',
+            'This matters in December in Costa Rica for a practical reason: many shops, restaurants and service businesses bring in temporary staff for the high season, and those people have days, not months, to learn what the regulars know. A team that cannot onboard a seasonal employee from a written page will not be able to brief an AI agent either. Note also that the service is not offered from a Latin American region today, one more reason to treat the announcement as a lesson and not as a shopping list.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the "nobody told me" sheet and the correction log',
+          paragraphs: [
+            'Step one, collect. For one week, put a sheet on the wall titled "Nobody told me". Anyone who had to ask a colleague something to finish a task writes the question and the answer in one line. Ask your newest employee to go first: they still remember what was not obvious. Typical entries: which of two reports is the official one for month-end, which two product codes are the same item from different suppliers, which customers have a special price, who can authorize a refund.',
+            'Step two, turn it into three short lists on one page. An equivalence table (code A at supplier X equals code B at supplier Y). An official-source list (for each question the business asks often, the one document or report that answers it). And an exceptions list (the customer, product or day of the week where the usual rule does not apply, with the reason why, as Job Instruction asks). Put an owner next to each line, the person who approves changes to it.',
+            'Step three, keep a correction log. Whenever someone corrects a colleague, a temporary worker or an AI assistant, they add one line: what was wrong, what is right, and the date. Once a week the owner of each list reviews the new lines and decides, as in the AWS curation policies, among three outcomes: add it to the page, ask for more evidence, or discard it. Synthetic example: a fictional hardware store in Alajuela found in its first week that eleven of nineteen "nobody told me" lines were about two suppliers using different codes for the same screws. One equivalence table taped next to the register removed the question, and it became the first document they gave to the assistant that drafts their purchase orders.'
+          ]
+        }
+      ],
+      discussion: [
+        'What did your newest employee have to ask three different people before getting it right?',
+        'Which correction have you given out loud more than twice this year, and where is it written?',
+        'If an AI agent started in your business tomorrow, which page would you hand it first, and who approves changes to that page?'
+      ],
+      sources: [
+        { title: 'AWS What\'s New — AWS Context is now generally available (December 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/' },
+        { title: 'AWS documentation — What is AWS Context and how it works', url: 'https://docs.aws.amazon.com/context/latest/userguide/what-is-service.html' },
+        { title: 'Amazon — AWS Context makes AI agents more accurate with free graph creation', url: 'https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation' },
+        { title: 'eWeek — AWS re:Invent 2026: AWS Context, Greenlight and Ergo', url: 'https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/' },
+        { title: 'Lean Enterprise Institute — Training Within Industry (TWI)', url: 'https://www.lean.org/lexicon-terms/training-within-industry-twi/' },
+        { title: 'Lean Enterprise Institute — TWI Job Instruction as a way of sharing high value knowledge', url: 'https://www.lean.org/the-lean-post/articles/twi-job-instruction-as-a-way-of-sharing-high-value-knowledge/' }
+      ]
+    },
+    es: {
+      slug: 'lo-que-su-equipo-sabe-y-nadie-escribio',
+      title: 'Lo que su equipo sabe y nadie escribió: corrija una vez, para todos, antes de sumar agentes de IA',
+      summary: 'En la semana de re:Invent 2026, AWS puso en disponibilidad general AWS Context: un servicio que les da a los agentes de IA un mapa compartido de cómo funciona un negocio, con términos, cálculos y reglas que los expertos pueden revisar y corregir. Importa menos el producto que el problema que reconoce: los agentes fallan en el mismo conocimiento no escrito que a una persona nueva le toma meses aprender. Un equipo pequeño puede capturarlo en papel esta misma semana.',
+      takeaway: 'Un agente, igual que una persona recién contratada, no sabe cuál reporte es el oficial, cuáles dos códigos son el mismo producto ni cuál cliente es la excepción. Escriba esos puntos clave, nombre a quien aprueba los cambios y haga que cada corrección llegue a un solo lugar compartido, para que se haga una vez y no una vez por persona.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué anunció AWS: un mapa revisado de cómo funciona el negocio',
+          paragraphs: [
+            'AWS Context se anunció por primera vez en julio y llegó a disponibilidad general con la conferencia principal del 1 de diciembre de 2026. Según el anuncio y la documentación de AWS, construye un "grafo de contexto" con los términos, cálculos y reglas del negocio a partir de las fuentes de datos que la empresa conecta, y los agentes lo consultan en lugar de adivinar. Hay tres detalles de diseño que vale la pena notar. Cada respuesta se puede rastrear hasta las fuentes que la produjeron. Cada consulta se limita a los permisos de la persona o del agente que pregunta. Y unas políticas de curación deciden qué pasa con cada cambio propuesto: se aplica, se envía a un experto para revisión o se descarta.',
+            'Lo más relevante para la mejora de procesos es cómo viajan las correcciones. AWS dice que cuando un experto corrige un error, la corrección vuelve al grafo y los demás agentes también la usan. La prensa que cubrió la conferencia describió el servicio como una forma de cubrir lo que los empleados aprenden en el trabajo, por ejemplo cuál tablero es el oficial.',
+            'Lea las cifras con cuidado. AWS citó una prueba inicial con el banco BBVA en la que las respuestas correctas subieron de 54 % a 89 % al mapear los datos, y a 97 % después de incorporar las correcciones de los especialistas. Son resultados de prueba reportados por el proveedor, no cifras de producción, y nadie independiente los ha evaluado. La disponibilidad se limita a tres regiones (Virginia del Norte, Oregón e Irlanda) y varias piezas siguen en vista previa, entre ellas las ontologías, el aprendizaje a partir de la retroalimentación de los agentes y las conexiones con Snowflake y Databricks. Leímos estas fuentes en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: los puntos clave y el costo de corregir a una persona a la vez',
+          paragraphs: [
+            'Lean le puso nombre a este conocimiento desde los años cuarenta. En Training Within Industry, el método de Instrucción del Trabajo divide una tarea en pasos importantes, puntos clave y razones. El Lean Enterprise Institute cita la definición clásica: un punto clave es todo lo que hace que el trabajo salga bien o mal, que puede lesionar a la persona o que hace el trabajo más fácil, y señala que los operadores suelen descubrir esos puntos por su cuenta con el tiempo, muchas veces sin darse cuenta. Ese es justamente el conocimiento que nunca llega a un procedimiento y, por lo tanto, nunca llega a un agente.',
+            'La segunda idea es de desperdicio. Cuando una supervisora corrige en voz alta a alguien nuevo ("no, a ese cliente siempre se le factura en dólares"), la corrección queda en una sola cabeza. La siguiente persona nueva recibe la misma corrección, y la que sigue también. Cada repetición es retrabajo. El diseño que describe AWS ataca ese desperdicio para los agentes: una sola corrección, guardada en un lugar compartido, revisada por alguien que sabe y usada por todos después. Nada de esa idea necesita software.',
+            'En Costa Rica esto pesa en diciembre por una razón práctica: muchos comercios, restaurantes y negocios de servicios traen personal temporal para la temporada alta, y esas personas tienen días, no meses, para aprender lo que saben los de siempre. Un equipo que no puede incorporar a un empleado de temporada con una página escrita tampoco podrá darle instrucciones a un agente de IA. Note además que el servicio hoy no se ofrece desde una región de América Latina, una razón más para tomar el anuncio como lección y no como lista de compras.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la hoja de "nadie me dijo" y la bitácora de correcciones',
+          paragraphs: [
+            'Paso uno, recoger. Durante una semana, pegue en la pared una hoja titulada "Nadie me dijo". Quien haya tenido que preguntarle algo a un compañero para terminar una tarea anota la pregunta y la respuesta en una línea. Pídale a la persona más nueva que empiece: todavía recuerda lo que no era obvio. Líneas típicas: cuál de dos reportes es el oficial para el cierre de mes, cuáles dos códigos de producto son el mismo artículo de proveedores distintos, cuáles clientes tienen precio especial, quién puede autorizar una devolución.',
+            'Paso dos, conviértalo en tres listas cortas en una sola página. Una tabla de equivalencias (el código A del proveedor X es el código B del proveedor Y). Una lista de fuentes oficiales (para cada pregunta que el negocio se hace seguido, el único documento o reporte que la responde). Y una lista de excepciones (el cliente, el producto o el día de la semana en que la regla de siempre no aplica, con la razón, como pide la Instrucción del Trabajo). Ponga un responsable al lado de cada línea: la persona que aprueba los cambios.',
+            'Paso tres, lleve una bitácora de correcciones. Cada vez que alguien corrige a un compañero, a una persona temporal o a un asistente de IA, agrega una línea: qué estaba mal, qué es lo correcto y la fecha. Una vez por semana, el responsable de cada lista revisa las líneas nuevas y decide, como en las políticas de curación de AWS, entre tres salidas: pasarla a la página, pedir más evidencia o descartarla. Ejemplo sintético: una ferretería ficticia en Alajuela encontró en su primera semana que once de diecinueve líneas de "nadie me dijo" trataban de dos proveedores que usan códigos distintos para los mismos tornillos. Una tabla de equivalencias pegada junto a la caja eliminó la pregunta, y fue el primer documento que le entregaron al asistente que redacta sus órdenes de compra.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué tuvo que preguntarle a tres personas distintas su empleado más nuevo antes de hacerlo bien?',
+        '¿Cuál corrección ha dado en voz alta más de dos veces este año y dónde está escrita?',
+        'Si mañana empezara un agente de IA en su negocio, ¿cuál página le daría primero y quién aprueba los cambios de esa página?'
+      ],
+      sources: [
+        { title: 'AWS What\'s New — AWS Context is now generally available (diciembre 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/' },
+        { title: 'Documentación de AWS — What is AWS Context and how it works', url: 'https://docs.aws.amazon.com/context/latest/userguide/what-is-service.html' },
+        { title: 'Amazon — AWS Context makes AI agents more accurate with free graph creation', url: 'https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation' },
+        { title: 'eWeek — AWS re:Invent 2026: AWS Context, Greenlight and Ergo', url: 'https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/' },
+        { title: 'Lean Enterprise Institute — Training Within Industry (TWI)', url: 'https://www.lean.org/lexicon-terms/training-within-industry-twi/' },
+        { title: 'Lean Enterprise Institute — TWI Job Instruction as a way of sharing high value knowledge', url: 'https://www.lean.org/the-lean-post/articles/twi-job-instruction-as-a-way-of-sharing-high-value-knowledge/' }
+      ]
+    }
   }
 ];
