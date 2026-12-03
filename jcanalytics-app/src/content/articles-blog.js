@@ -2307,5 +2307,108 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — TWI Job Instruction as a way of sharing high value knowledge', url: 'https://www.lean.org/the-lean-post/articles/twi-job-instruction-as-a-way-of-sharing-high-value-knowledge/' }
       ]
     }
+  },
+  {
+    id: 'shadow-automations-red-tag-dec-2026',
+    topic: 'operations',
+    image: '/projects/transportesluna/alertas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-03',
+    en: {
+      slug: 'automations-nobody-registered-red-tag-inventory',
+      title: 'The automations nobody registered: run a red-tag day before something breaks',
+      summary: 'At re:Invent 2026, AWS put Continuum for agents into gated preview: a tool that builds an inventory of the AI agents running in a company, including the ones nobody registered. The admission behind the product is useful for any business: you cannot manage, protect or improve an automation you do not know exists. A small team has the same problem with macros, email rules and personal accounts, and can solve it with paper tags in one morning.',
+      takeaway: 'Before adding more automation, list what already runs on its own in your business. For each item write what it does, who built it, what data it touches and what happens if it stops. Then give it an owner and a backup person, replace it, or retire it. The goal is to adopt good ideas, not to punish whoever had them.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What AWS announced: an inventory of agents, including the unregistered ones',
+          paragraphs: [
+            'On December 1, 2026, AWS announced Continuum for agents in gated preview. According to the AWS announcement, it finds the AI agents running across AWS, Microsoft Azure and Google Cloud, including the "shadow agents" that no one registered. AWS says it works with read-only access and no installed sensors, and that developers do not need to tag, register or change anything. For each agent it records the model, the framework, the tools and the identity it uses.',
+            'Two details matter for process people. First, the stated reason: the Amazon launch note says security teams face a new problem with agents, that "there is no scalable way to find them all". Second, what happens after discovery. On AWS, agents found on Amazon EKS are published to the AWS Agent Registry, where an owner can claim and manage them. Finding the agent is only half of the work; the other half is that a person puts their name next to it.',
+            'Read the limits too. This is a gated preview, so access has to be requested, and it is offered in four regions (N. Virginia, Oregon, Frankfurt and Ireland), none in Latin America. We did not find a published price. Press coverage adds that it checks permissions for drift or excess access, but we saw that only in secondary reports. There are no independent evaluations yet of how many agents it actually finds. We read these sources through search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: sort comes first, and an unregistered automation is often a good idea without an owner',
+          paragraphs: [
+            'The first step of 5S is seiri, sort. The Lean Enterprise Institute defines it as separating needed from unneeded items (tools, parts, materials, paperwork) and discarding the unneeded. The classic practice is the red tag: a team walks the area, tags everything whose use is not clear, and moves it to a holding area until someone decides. An LEI case study on a warehouse describes a "red tag" team whose job was to ask whether the site needed all that stock and what could go.',
+            'An inventory of agents is the same step applied to software that acts on its own. There is one important difference. In a workshop, most red-tagged items are leftovers. In an office, the unregistered automation is usually an improvement: someone got tired of copying data by hand and built a macro, a mail rule or a small flow. That is kaizen done without telling anyone. The risk is not that it exists. The risk is that it depends on one person, one password and one laptop, and that nobody else knows what it does until the day it stops.',
+            'This is why the exercise matters in Costa Rica even if your company will never use the AWS preview. A small business does not have agents spread over three clouds. It has a spreadsheet with a macro that calculates commissions, an email rule that forwards supplier invoices to a personal address, an automatic reply on the business messaging account, and perhaps a chat assistant where someone uploaded the price list. Each of those runs without supervision, and each one will be asked to connect to an AI agent sooner or later.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: red-tag day for what runs by itself',
+          paragraphs: [
+            'Step one, the walk. Reserve one morning. Go desk by desk and ask one question: "What happens here by itself, without you doing it every time?" Look for macros and formulas that pull from other files, email rules and forwards, scheduled reports, automatic replies, flows in personal accounts of automation tools, reminders that live in one phone, and AI assistants that hold company documents. Say out loud at the start that nobody is in trouble: the purpose is to find things worth keeping.',
+            'Step two, the tag. For each finding, fill a card with six lines: what it does, who built it, who depends on the result, what data it reads or sends and where, what happens if it stops for a week, and when someone last checked that the result was right. Tape the cards on a wall under three columns: "Has owner and backup", "Has owner only" and "Nobody knows". The third column is your holding area.',
+            'Step three, decide within thirty days. Every card ends in one of three places. Adopt: name an owner and a backup person, write one page on how it works, and move any access from a personal account to a company account. Replace: the need is real but the method is fragile, so it goes on the improvement list. Retire: nobody uses the result, so turn it off on purpose and note the date. Repeat the walk every six months. Synthetic example: a fictional accounting office in Heredia with nine people ran the walk and filled fourteen cards. Five landed under "Nobody knows", among them a mail rule created by a former employee that still forwarded client statements to her old personal address. They retired two, adopted ten and put two on the improvement list.'
+          ]
+        }
+      ],
+      discussion: [
+        'If the person who knows the most about your spreadsheets were out for two weeks, which automatic task would stop and who would notice first?',
+        'Which automation in your business runs from a personal account or a personal device?',
+        'Who in your team has the authority to say "this one stays, and this is its owner"?'
+      ],
+      sources: [
+        { title: 'AWS What\'s New — Introducing AWS Continuum for agents (Gated Preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/' },
+        { title: 'Amazon — AWS Continuum now provides end-to-end security for AI agents and software at machine speed', url: 'https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents' },
+        { title: 'AWS What\'s New — AWS Agent Registry now includes fleet view for centralized agent governance', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/' },
+        { title: 'The New Stack — AWS Continuum wants to illuminate agent security blind spots', url: 'https://thenewstack.io/aws-continuum-agent-security-blindspots/' },
+        { title: 'Lean Enterprise Institute — 5S', url: 'https://www.lean.org/lexicon-terms/five-s/' },
+        { title: 'Lean Enterprise Institute — Putting Lean in the Warehouse', url: 'https://www.lean.org/wp-content/uploads/2021/06/312.pdf' }
+      ]
+    },
+    es: {
+      slug: 'automatizaciones-que-nadie-registro-tarjeta-roja',
+      title: 'Las automatizaciones que nadie registró: haga un día de tarjeta roja antes de que algo se caiga',
+      summary: 'En re:Invent 2026, AWS puso en vista previa restringida Continuum for agents: una herramienta que arma el inventario de los agentes de IA que corren en una empresa, incluidos los que nadie registró. Lo que el producto reconoce le sirve a cualquier negocio: no se puede administrar, proteger ni mejorar una automatización que no se sabe que existe. Un equipo pequeño tiene el mismo problema con macros, reglas de correo y cuentas personales, y lo puede resolver con tarjetas de papel en una mañana.',
+      takeaway: 'Antes de sumar más automatización, haga la lista de lo que ya corre solo en su negocio. Para cada cosa anote qué hace, quién la armó, qué datos toca y qué pasa si se detiene. Después póngale un responsable y un suplente, reemplácela o retírela. La meta es adoptar las buenas ideas, no castigar a quien las tuvo.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué anunció AWS: un inventario de agentes, incluidos los no registrados',
+          paragraphs: [
+            'El 1 de diciembre de 2026, AWS anunció Continuum for agents en vista previa restringida. Según el anuncio de AWS, encuentra los agentes de IA que corren en AWS, Microsoft Azure y Google Cloud, incluidos los "agentes en la sombra" que nadie registró. AWS dice que funciona con acceso de solo lectura y sin instalar sensores, y que los desarrolladores no tienen que etiquetar, registrar ni cambiar nada. De cada agente anota el modelo, el marco de trabajo, las herramientas y la identidad que usa.',
+            'Hay dos detalles que importan para quien trabaja en procesos. El primero es la razón que se da: la nota de lanzamiento de Amazon dice que los equipos de seguridad enfrentan un problema nuevo con los agentes, que "no hay una forma escalable de encontrarlos a todos". El segundo es lo que pasa después de encontrarlos. En AWS, los agentes hallados en Amazon EKS se publican en el AWS Agent Registry, donde un responsable puede reclamarlos y administrarlos. Encontrar el agente es la mitad del trabajo; la otra mitad es que una persona ponga su nombre al lado.',
+            'Lea también los límites. Es una vista previa restringida, así que el acceso hay que solicitarlo, y se ofrece en cuatro regiones (Virginia del Norte, Oregón, Fráncfort e Irlanda), ninguna en América Latina. No encontramos un precio publicado. La prensa agrega que revisa si los permisos se desviaron o son excesivos, pero eso solo lo vimos en notas secundarias. Todavía no hay evaluaciones independientes de cuántos agentes encuentra en la práctica. Leímos estas fuentes en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: primero se clasifica, y una automatización sin registrar suele ser una buena idea sin responsable',
+          paragraphs: [
+            'El primer paso de las 5S es seiri, clasificar. El Lean Enterprise Institute lo define como separar lo necesario de lo innecesario (herramientas, piezas, materiales, papeles) y descartar lo innecesario. La práctica clásica es la tarjeta roja: un equipo recorre el área, le pone tarjeta a todo aquello cuyo uso no está claro y lo lleva a una zona de espera hasta que alguien decide. Un caso del LEI sobre un almacén describe un equipo de "tarjeta roja" cuyo trabajo era preguntarse si el sitio necesitaba todo ese inventario y qué se podía ir.',
+            'Un inventario de agentes es ese mismo paso aplicado al software que actúa por su cuenta. Hay una diferencia importante. En un taller, casi todo lo que recibe tarjeta roja es sobrante. En una oficina, la automatización sin registrar suele ser una mejora: alguien se cansó de copiar datos a mano y armó una macro, una regla de correo o un flujo pequeño. Eso es kaizen hecho sin avisar. El riesgo no es que exista. El riesgo es que depende de una persona, una contraseña y una computadora, y que nadie más sabe qué hace hasta el día en que deja de funcionar.',
+            'Por eso el ejercicio importa en Costa Rica aunque su empresa nunca use la vista previa de AWS. Un negocio pequeño no tiene agentes repartidos en tres nubes. Tiene una hoja de cálculo con una macro que calcula comisiones, una regla de correo que reenvía las facturas de proveedores a una dirección personal, una respuesta automática en la cuenta de mensajería del negocio y quizá un asistente de chat donde alguien subió la lista de precios. Cada una corre sin supervisión, y a cada una tarde o temprano le van a pedir que se conecte con un agente de IA.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el día de tarjeta roja para lo que corre solo',
+          paragraphs: [
+            'Paso uno, el recorrido. Reserve una mañana. Vaya escritorio por escritorio con una sola pregunta: "¿Qué pasa aquí solo, sin que usted lo haga cada vez?". Busque macros y fórmulas que jalan datos de otros archivos, reglas y reenvíos de correo, reportes programados, respuestas automáticas, flujos en cuentas personales de herramientas de automatización, recordatorios que viven en un solo teléfono y asistentes de IA que guardan documentos de la empresa. Diga en voz alta desde el inicio que nadie está en problemas: se trata de encontrar cosas que vale la pena conservar.',
+            'Paso dos, la tarjeta. Por cada hallazgo, llene una tarjeta con seis líneas: qué hace, quién la armó, quién depende del resultado, qué datos lee o envía y adónde, qué pasa si se detiene una semana y cuándo fue la última vez que alguien revisó que el resultado estuviera bien. Pegue las tarjetas en una pared bajo tres columnas: "Tiene responsable y suplente", "Solo tiene responsable" y "Nadie sabe". La tercera columna es su zona de espera.',
+            'Paso tres, decida en treinta días. Cada tarjeta termina en uno de tres lugares. Adoptar: nombre un responsable y un suplente, escriba una página sobre cómo funciona y pase cualquier acceso de una cuenta personal a una cuenta de la empresa. Reemplazar: la necesidad es real pero el método es frágil, así que va a la lista de mejoras. Retirar: nadie usa el resultado, así que apáguela a propósito y anote la fecha. Repita el recorrido cada seis meses. Ejemplo sintético: una oficina contable ficticia en Heredia, de nueve personas, hizo el recorrido y llenó catorce tarjetas. Cinco quedaron en "Nadie sabe", entre ellas una regla de correo creada por una exempleada que seguía reenviando estados de cuenta de clientes a su antigua dirección personal. Retiraron dos, adoptaron diez y pasaron dos a la lista de mejoras.'
+          ]
+        }
+      ],
+      discussion: [
+        'Si la persona que más sabe de sus hojas de cálculo faltara dos semanas, ¿cuál tarea automática se detendría y quién lo notaría primero?',
+        '¿Cuál automatización de su negocio corre desde una cuenta personal o un dispositivo personal?',
+        '¿Quién en su equipo tiene la autoridad para decir "esta se queda y este es su responsable"?'
+      ],
+      sources: [
+        { title: 'AWS What\'s New — Introducing AWS Continuum for agents (Gated Preview)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/' },
+        { title: 'Amazon — AWS Continuum now provides end-to-end security for AI agents and software at machine speed', url: 'https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents' },
+        { title: 'AWS What\'s New — AWS Agent Registry now includes fleet view for centralized agent governance', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/' },
+        { title: 'The New Stack — AWS Continuum wants to illuminate agent security blind spots', url: 'https://thenewstack.io/aws-continuum-agent-security-blindspots/' },
+        { title: 'Lean Enterprise Institute — 5S', url: 'https://www.lean.org/lexicon-terms/five-s/' },
+        { title: 'Lean Enterprise Institute — Putting Lean in the Warehouse', url: 'https://www.lean.org/wp-content/uploads/2021/06/312.pdf' }
+      ]
+    }
   }
 ];
