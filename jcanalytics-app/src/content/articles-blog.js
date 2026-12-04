@@ -2410,5 +2410,108 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Putting Lean in the Warehouse', url: 'https://www.lean.org/wp-content/uploads/2021/06/312.pdf' }
       ]
     }
+  },
+  {
+    id: 'conflicting-rules-decision-table-dec-2026',
+    topic: 'operations',
+    image: '/projects/crimson/facturas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-04',
+    en: {
+      slug: 'your-rules-contradict-each-other-decision-table',
+      title: 'Your rules contradict each other and nobody has noticed: put them in one table before you hand them to an agent',
+      summary: 'At re:Invent 2026, AWS previewed Greenlight, a service that takes the rules a company writes for its AI agents, checks them for gaps and conflicts, and enforces them from outside the agent. The useful part for a small team is the check that comes before any enforcement: most sets of business rules were written one at a time, and nobody has ever read them together. A sheet of paper is enough to find where they clash.',
+      takeaway: 'Before you automate a decision, list its conditions, write out every combination and note which rule answers each one. A row with no rule is a gap; a row with two different answers is a conflict. Have the owner settle each one in writing, so the answer stops depending on who is on shift.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What AWS announced: rules that are checked together and enforced from outside',
+          paragraphs: [
+            'AWS announced Greenlight in preview on December 1, 2026. According to the AWS announcement, its blog and the product documentation, a team writes the rules its agents must follow in plain language, or lets a language model draft them from existing procedures and from records of what the agent has done. Automated reasoning, a branch of mathematical logic, then checks the rules as a set and reports gaps and conflicts, including combinations of access that would let an agent do something nobody intended.',
+            'Once a person approves the rules, they are deployed to an enforcement engine that sits outside the agent, where the agent cannot read or change them. Every action is checked before it runs, and an action that breaks a rule is blocked. The documentation uses a refund example: if the procedure says a manager must approve any refund above 500 US dollars, the service writes a policy that denies the larger refund until the approval has happened, and checks whether any sequence of steps could get the refund through without it. It also shows a conflict: one procedure asks for an approval earlier in the same ticket, another asks for it within the last 24 hours. The service does not decide. A person chooses which one applies.',
+            'Read the limits as carefully as the promise. AWS has not published prices, regions or a general availability date. The documentation itself says that when a rule depends on a value only the agent supplies, such as a receipt number, the service can check that the value is present, not that it is true. Phrases such as "mathematically proven" are the vendor\'s framing, and no independent party has evaluated the service. A check of this kind also proves only that the rules are consistent with each other: a wrong rule will be enforced just as firmly as a right one. We read these sources through search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean and Six Sigma reading: a contradiction is hidden variation',
+          paragraphs: [
+            'Business rules are rarely designed as a set. One arrives after a customer complaint, another after an audit, a third in a message from the owner two years ago. Each made sense on the day it was written. The Lean Enterprise Institute describes a procedure as what tells you what to do in a given situation; the trouble starts when two procedures describe the same situation and give different answers, or when a situation comes up that none of them covers.',
+            'In Six Sigma terms, that is variation with a cause you can name. When two rules clash, the result depends on which rule the person on shift remembers, so the same case gets different outcomes on Monday and on Saturday. When no rule applies, the person stops to ask, which is waiting, or guesses, which may become rework. People absorb these clashes quietly, with judgment and a phone call. An automation or an AI agent does not: it either applies whichever rule it finds first or stops.',
+            'There is a second lesson in where the rule lives. A rule kept in the memory of the person doing the work, or in the instructions given to an agent, can be forgotten, reinterpreted or argued away under pressure. A rule that lives in a separate step, such as a second signature or a cash drawer limit, holds regardless of who is working. We found no new dated announcements on Lean Six Sigma or continuous improvement in Costa Rica this week, so this article stays with the technique.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the decision table on one sheet',
+          paragraphs: [
+            'Pick one decision that causes arguments, for example "do we accept this return?". Write its conditions as yes-or-no questions and keep them to three: is the amount above the limit, does the customer have the receipt, has it been less than thirty days. Three questions give eight combinations. Draw eight rows, one per combination, and add two columns: "what do we do" and "which rule says so".',
+            'Fill in the table using only what is written down today: the manual, the sign at the register, the saved messages. Do not fill a row from memory. Then mark the sheet. A row with no written rule gets a G for gap. A row where two written rules give different answers gets a C for conflict. Take the G and C rows to whoever owns the decision; that person writes one answer per row, signs and dates it. Finally, for the rows where a mistake costs the most, move the rule out of people\'s memory and into a separate step: a second signature, a limit on the form, a physical key.',
+            'Synthetic example: a fictional pet supply store in Heredia filled in its eight rows for returns. Five had one clear rule. Two were gaps, both for returns without a receipt, which each cashier had been handling differently. One was a conflict: the manual said returns above the limit needed the manager, while a sign at the register promised "returns with no questions asked within thirty days". The owner settled the three rows in ten minutes. That page, and not the old manual, is what they later gave to the assistant that answers customer messages.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which decision in your business gets a different answer depending on who is on shift?',
+        'Where are your rules written today, and has anyone ever read them all together?',
+        'Which rule would you move out of people\'s memory and into a separate step, such as a second signature?'
+      ],
+      sources: [
+        { title: 'AWS What\'s New — AWS Greenlight (Preview) (December 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/' },
+        { title: 'AWS News Blog — AWS builds for more ambitious agents', url: 'https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/' },
+        { title: 'AWS documentation — What is AWS Greenlight for Agents?', url: 'https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html' },
+        { title: 'AWS documentation — Add your first policies to an AI agent', url: 'https://docs.aws.amazon.com/greenlight/latest/userguide/getting-started.html' },
+        { title: 'Amazon — AWS Greenlight lets organizations trust AI agents with their most complex work', url: 'https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents' },
+        { title: 'Lean Enterprise Institute — What is the difference between standard work and procedures?', url: 'https://www.lean.org/the-lean-post/articles/what-is-the-difference-between-standard-work-and-procedures/' }
+      ]
+    },
+    es: {
+      slug: 'sus-reglas-se-contradicen-tabla-de-decision',
+      title: 'Sus reglas se contradicen y nadie lo ha notado: ármelas en una tabla antes de dárselas a un agente',
+      summary: 'En re:Invent 2026, AWS presentó en vista previa Greenlight, un servicio que toma las reglas que una empresa escribe para sus agentes de IA, busca vacíos y contradicciones entre ellas y las hace cumplir desde fuera del agente. Lo útil para un equipo pequeño es la revisión que ocurre antes de hacer cumplir nada: casi todas las reglas de un negocio se escribieron de una en una y nadie las ha leído juntas. Con una hoja de papel basta para encontrar dónde chocan.',
+      takeaway: 'Antes de automatizar una decisión, anote sus condiciones, escriba todas las combinaciones y apunte cuál regla responde cada una. Una fila sin regla es un vacío; una fila con dos respuestas distintas es una contradicción. Pida a quien es responsable que resuelva cada una por escrito, para que la respuesta deje de depender de quién esté de turno.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué anunció AWS: reglas que se revisan juntas y se aplican desde fuera',
+          paragraphs: [
+            'AWS anunció Greenlight en vista previa el 1 de diciembre de 2026. Según el anuncio, el blog y la documentación de AWS, un equipo escribe en lenguaje común las reglas que deben seguir sus agentes, o deja que un modelo de lenguaje las redacte a partir de los procedimientos existentes y de los registros de lo que el agente ha hecho. Después, el razonamiento automatizado, una rama de la lógica matemática, revisa las reglas como conjunto y reporta vacíos y contradicciones, incluidas las combinaciones de accesos que le permitirían a un agente hacer algo que nadie quiso.',
+            'Cuando una persona aprueba las reglas, estas pasan a un motor de aplicación que está fuera del agente, donde el agente no puede leerlas ni cambiarlas. Cada acción se revisa antes de ejecutarse, y la que rompe una regla se bloquea. La documentación usa un ejemplo de devoluciones: si el procedimiento dice que una jefatura debe aprobar toda devolución mayor a 500 dólares, el servicio escribe una política que niega la devolución grande hasta que exista la aprobación, y revisa si alguna secuencia de pasos lograría sacarla sin ella. También muestra una contradicción: un procedimiento pide una aprobación anterior dentro del mismo caso y otro la pide dentro de las últimas 24 horas. El servicio no decide. Una persona elige cuál aplica.',
+            'Lea los límites con el mismo cuidado que la promesa. AWS no ha publicado precios, regiones ni fecha de disponibilidad general. La propia documentación dice que, cuando una regla depende de un dato que solo aporta el agente, como un número de recibo, el servicio puede comprobar que el dato está presente, no que sea verdadero. Frases como "matemáticamente demostrado" son la forma en que el proveedor lo presenta, y nadie independiente ha evaluado el servicio. Además, una revisión así solo demuestra que las reglas son coherentes entre sí: una regla equivocada se aplicará con la misma firmeza que una correcta. Leímos estas fuentes en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean y Six Sigma: una contradicción es variación escondida',
+          paragraphs: [
+            'Las reglas de un negocio casi nunca se diseñan como conjunto. Una llega después de la queja de un cliente, otra después de una auditoría, la tercera en un mensaje de la dueña de hace dos años. Cada una tenía sentido el día en que se escribió. El Lean Enterprise Institute describe un procedimiento como lo que dice qué hacer en una situación dada; el problema empieza cuando dos procedimientos describen la misma situación y dan respuestas distintas, o cuando aparece una situación que ninguno cubre.',
+            'En términos de Six Sigma, eso es variación con una causa que se puede nombrar. Cuando dos reglas chocan, el resultado depende de cuál recuerde la persona de turno, y el mismo caso termina distinto el lunes y el sábado. Cuando ninguna regla aplica, la persona se detiene a preguntar, que es espera, o adivina, que puede terminar en retrabajo. Las personas absorben esos choques en silencio, con criterio y una llamada. Una automatización o un agente de IA no: aplica la primera regla que encuentra o se detiene.',
+            'Hay una segunda lección en dónde vive la regla. Una regla guardada en la memoria de quien hace el trabajo, o en las instrucciones que se le dan a un agente, se puede olvidar, reinterpretar o ceder bajo presión. Una regla que vive en un paso aparte, como una segunda firma o un límite en la caja, se sostiene sin importar quién esté trabajando. Esta semana no encontramos anuncios nuevos con fecha sobre Lean Six Sigma o mejora continua en Costa Rica, así que este artículo se queda con la técnica.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la tabla de decisión en una hoja',
+          paragraphs: [
+            'Escoja una decisión que provoque discusiones, por ejemplo "¿aceptamos esta devolución?". Escriba sus condiciones como preguntas de sí o no y limítelas a tres: si el monto supera el límite, si el cliente trae la factura, si han pasado menos de treinta días. Tres preguntas dan ocho combinaciones. Dibuje ocho filas, una por combinación, y agregue dos columnas: "qué hacemos" y "cuál regla lo dice".',
+            'Llene la tabla solo con lo que hoy está escrito: el manual, el rótulo de la caja, los mensajes guardados. No llene ninguna fila de memoria. Luego marque la hoja. Una fila sin regla escrita lleva una V de vacío. Una fila donde dos reglas escritas dan respuestas distintas lleva una C de contradicción. Lleve las filas V y C a quien es responsable de la decisión; esa persona escribe una sola respuesta por fila, firma y pone la fecha. Por último, en las filas donde un error sale más caro, saque la regla de la memoria de la gente y póngala en un paso aparte: una segunda firma, un límite en el formulario, una llave física.',
+            'Ejemplo sintético: una tienda ficticia de productos para mascotas en Heredia llenó sus ocho filas de devoluciones. Cinco tenían una regla clara. Dos eran vacíos, ambos de devoluciones sin factura, que cada persona en caja resolvía a su manera. Una era una contradicción: el manual decía que las devoluciones por encima del límite necesitaban a la gerencia, mientras un rótulo en la caja prometía "devoluciones sin preguntas durante treinta días". La dueña resolvió las tres filas en diez minutos. Esa página, y no el manual viejo, fue la que después le entregaron al asistente que responde los mensajes de los clientes.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuál decisión de su negocio recibe una respuesta distinta según quién esté de turno?',
+        '¿Dónde están escritas hoy sus reglas y alguien las ha leído todas juntas alguna vez?',
+        '¿Cuál regla sacaría de la memoria de la gente para ponerla en un paso aparte, como una segunda firma?'
+      ],
+      sources: [
+        { title: 'AWS What\'s New — AWS Greenlight (Preview) (diciembre 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/' },
+        { title: 'Blog de noticias de AWS — AWS builds for more ambitious agents', url: 'https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/' },
+        { title: 'Documentación de AWS — What is AWS Greenlight for Agents?', url: 'https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html' },
+        { title: 'Documentación de AWS — Add your first policies to an AI agent', url: 'https://docs.aws.amazon.com/greenlight/latest/userguide/getting-started.html' },
+        { title: 'Amazon — AWS Greenlight lets organizations trust AI agents with their most complex work', url: 'https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents' },
+        { title: 'Lean Enterprise Institute — What is the difference between standard work and procedures?', url: 'https://www.lean.org/the-lean-post/articles/what-is-the-difference-between-standard-work-and-procedures/' }
+      ]
+    }
   }
 ];
