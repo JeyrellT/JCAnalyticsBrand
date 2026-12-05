@@ -2513,5 +2513,110 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — What is the difference between standard work and procedures?', url: 'https://www.lean.org/the-lean-post/articles/what-is-the-difference-between-standard-work-and-procedures/' }
       ]
     }
+  },
+  {
+    id: 'baseline-run-chart-before-ai-dec-2026',
+    topic: 'operations',
+    image: '/projects/caviq/crm-desktop.webp',
+    minutes: 5,
+    published: '2026-12-05',
+    en: {
+      slug: 'prove-ai-saves-time-hand-drawn-baseline',
+      title: 'You say AI saves you time. How would you prove it? Draw your baseline by hand before you automate',
+      summary: 'A column published this week in Semanario Universidad argues that Costa Rican companies are adopting AI faster than they can show results from it, and that without comparable numbers from before, any claimed gain is a hypothesis. A vendor survey points the same way: most small businesses plan to automate, and what holds them back is knowing how, not the price. The missing piece costs nothing: one number, written down every day, on a sheet taped to the wall.',
+      takeaway: 'Before you automate a task, pick one number that describes it, plot it every day for two weeks and draw the middle line. Then change one thing and keep plotting. If the points do not settle on the better side of the line, the change did not work, however good it feels.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was published this week: adoption is not the same as productivity',
+          paragraphs: [
+            'On December 2, 2026, Semanario Universidad published an opinion column by Dionisio Rojas González, who signs as a doctor in administration sciences, titled "Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos". The column cites the survey by the Costa Rican Chamber of Industries that we covered in an earlier article: 53% of the manufacturers surveyed use AI, 38.9% among small and medium companies in the regular regime and 60.6% among large ones. Its argument is that using AI does not prove a company is more efficient. Producing reports faster is worth little if decisions do not improve, costs do not fall or income does not grow, and without comparable evidence, saying that AI raised productivity is a hypothesis, not a conclusion. It is an opinion piece, not a study, and we read it through search excerpts because the page did not open from our environment.',
+            'A vendor survey describes the same gap from the other side. Alegra, a company that sells accounting software, reports in its Pulso Pymes LATAM 2026 study that 82.5% of the small businesses it surveyed in Colombia, Mexico, the Dominican Republic and Costa Rica plan to automate part of their operation within twelve months, while about three out of four still have low or no automation. In its July release on Costa Rica, 45.5% of small businesses placed themselves at a basic level of automation, and 40.9% named lack of knowledge as the main barrier to adopting AI. Read these figures with care: the company sells the tools the study recommends, and we did not find the sample size or the method.',
+            'There is also a date for the calendar. The Costa Rican Chamber of SMEs is holding its PYME Connect Forum on December 9 and 10, 2026, which the press describes as free to attend, with talks on AI applied to business, e-commerce and innovation. The sources do not agree on the venue: several news outlets say Universidad Central, while the page of the chamber itself shows Universidad Fidélitas in San Pedro. Confirm the venue and registration with the organizer before you go.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean and Six Sigma reading: no baseline, no improvement',
+          paragraphs: [
+            'In a Six Sigma project, the Measure step comes before the Improve step for a plain reason: an improvement is a difference between two numbers, and most small teams only have the second one. When someone says "the assistant saves us a lot of time", the honest question is "compared with what?". If nobody wrote down how long the task took in October, the comparison is with a memory, and memory favors whatever is new.',
+            'Two more traps hide in a before-and-after claim. The first is comparing one good day with one bad day. Every process varies from day to day without anyone changing anything, so a single better day proves nothing. The second is measuring the step you automated and not the result the customer sees. A quote drafted in two minutes instead of twenty has not helped if it still waits a day for a price from a supplier. That is the point the column makes about faster reports: speed in one step is not productivity.',
+            'The tool that handles both traps is one of the oldest in quality work. The American Society for Quality defines a run chart as a line connecting data points collected from a process over time. The Institute for Healthcare Improvement, which teaches it widely, puts its purpose simply: knowing whether an improvement really happened, and whether it lasts, requires watching the pattern over time. A run chart needs no software. It needs a pencil and the discipline to add one point a day.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the hand-drawn run chart',
+          paragraphs: [
+            'Pick one task you are thinking of automating and one number that describes its result, counted the same way every day: requests still unanswered at closing time, invoices returned for correction, minutes from order to dispatch. Draw two axes on a sheet of paper, days across and the number upward, and tape it where the work happens. For ten working days, add one point at the end of each day and change nothing else. Then find the median, the value with half the points above and half below, and draw it as a horizontal line. That line is your baseline.',
+            'Now make one change, and only one: the AI assistant, a new form, a different order of steps. Draw a vertical line on the day it starts and keep plotting. The rule taught by the Institute for Healthcare Improvement is easy to apply by eye: six or more points in a row on the same side of the median are a signal that something really changed. Fewer than that, or points that keep crossing the line, is the same process as before with its usual ups and downs.',
+            'Synthetic example: a fictional catering business in Alajuela plotted how many quote requests were still unanswered at closing time. Over ten days the median was six. It then began drafting quotes with an AI assistant. For the next two weeks the points moved between four and seven and kept crossing the line: no signal. Looking at the sheet, the team saw why. Writing the quote had never been the delay; waiting for prices from suppliers was. The second change cost nothing: a price list updated every Monday. After that, seven days in a row fell below the median. The assistant stayed, but the chart showed which change had done the work.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which task are you about to automate, and what number would tell you whether it got better?',
+        'Do you have that number written down for the last two weeks, or only an impression?',
+        'When a tool made one step faster, did the customer get the result sooner?'
+      ],
+      sources: [
+        { title: 'Semanario Universidad — Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos (opinion, December 2026)', url: 'https://semanariouniversidad.com/opinion/costa-rica-frente-a-la-inteligencia-artificial-adoptar-tecnologia-no-es-lo-mismo-que-ser-mas-productivos/' },
+        { title: 'Alegra press room — Pymes costarricenses buscan control, no velocidad (July 2026)', url: 'https://prensa.alegra.com/pymes-costarricenses-buscan-control-no-velocidad-pero-enfrentan-incertidumbre-sin-herramientas-claras' },
+        { title: 'Portal ERP — 8 de cada 10 pymes buscan automatizar, pero el 75% aún no lo consigue', url: 'https://portalerp.com/latam/noticia/8-de-cada-10-pymes-buscan-automatizar-pero-el-75-aun-no-lo-consigue' },
+        { title: 'Cámara Costarricense de PYMES — Connect Forum', url: 'https://ccpymescr.org/connect-forum/' },
+        { title: 'Delfino — Foro gratuito capacitará a pymes en comercio electrónico, inteligencia artificial e innovación (November 2026)', url: 'https://delfino.cr/2026/11/foro-gratuito-capacitara-a-pymes-en-comercio-electronico-inteligencia-artificial-e-innovacion' },
+        { title: 'ASQ — Quality Glossary: run chart', url: 'https://asq.org/quality-resources/quality-glossary/r' },
+        { title: 'Institute for Healthcare Improvement — Run Chart Tool', url: 'https://www.ihi.org/resources/Pages/Tools/RunChart.aspx' }
+      ]
+    },
+    es: {
+      slug: 'demuestre-que-la-ia-ahorra-tiempo-linea-base-a-mano',
+      title: 'Dice que la IA le ahorra tiempo. ¿Cómo lo demostraría? Dibuje su línea base a mano antes de automatizar',
+      summary: 'Una columna publicada esta semana en Semanario Universidad sostiene que las empresas costarricenses adoptan IA más rápido de lo que pueden mostrar resultados, y que sin cifras comparables de antes, toda mejora anunciada es una hipótesis. Una encuesta de un proveedor apunta a lo mismo: la mayoría de las pymes planea automatizar, y lo que las frena es saber cómo, no el precio. La pieza que falta no cuesta nada: un número, anotado cada día, en una hoja pegada a la pared.',
+      takeaway: 'Antes de automatizar una tarea, escoja un número que la describa, márquelo cada día durante dos semanas y trace la línea del medio. Después cambie una sola cosa y siga marcando. Si los puntos no se quedan del lado bueno de la línea, el cambio no funcionó, por bien que se sienta.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se publicó esta semana: adoptar no es lo mismo que producir más',
+          paragraphs: [
+            'El 2 de diciembre de 2026, Semanario Universidad publicó una columna de opinión de Dionisio Rojas González, quien firma como doctor en Ciencias de la Administración, titulada "Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos". La columna cita la encuesta de la Cámara de Industrias de Costa Rica que cubrimos en un artículo anterior: el 53 % de las manufactureras encuestadas usa IA, el 38,9 % entre las pymes del régimen definitivo y el 60,6 % entre las grandes. Su argumento es que usar IA no prueba que una empresa sea más eficiente. Generar informes más rápido vale poco si no mejoran las decisiones, no bajan los costos o no crecen los ingresos, y sin evidencia comparable, decir que la IA elevó la productividad es una hipótesis, no una conclusión. Es un texto de opinión, no un estudio, y lo leímos en extractos de búsqueda porque la página no abrió desde nuestro entorno.',
+            'Una encuesta de un proveedor describe la misma brecha desde el otro lado. Alegra, una empresa que vende software contable, reporta en su estudio Pulso Pymes LATAM 2026 que el 82,5 % de las pymes consultadas en Colombia, México, República Dominicana y Costa Rica planea automatizar parte de su operación en los próximos doce meses, mientras cerca de tres de cada cuatro tienen todavía un nivel bajo o nulo de automatización. En su comunicado de julio sobre Costa Rica, el 45,5 % de las pymes se ubicó en un nivel básico de automatización y el 40,9 % señaló la falta de conocimiento como la principal barrera para adoptar IA. Lea estas cifras con cuidado: la empresa vende las herramientas que el estudio recomienda, y no encontramos el tamaño de la muestra ni el método.',
+            'También hay una fecha para la agenda. La Cámara Costarricense de PYMES realiza su PYME Connect Forum el 9 y 10 de diciembre de 2026, que la prensa describe como gratuito para asistentes, con charlas sobre IA aplicada a los negocios, comercio electrónico e innovación. Las fuentes no coinciden en la sede: varios medios dicen Universidad Central, mientras la página de la propia cámara muestra Universidad Fidélitas, en San Pedro. Confirme la sede y la inscripción con la organización antes de ir.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean y Six Sigma: sin línea base no hay mejora',
+          paragraphs: [
+            'En un proyecto Six Sigma, el paso de Medir va antes que el de Mejorar por una razón sencilla: una mejora es la diferencia entre dos números, y la mayoría de los equipos pequeños solo tiene el segundo. Cuando alguien dice "el asistente nos ahorra muchísimo tiempo", la pregunta honesta es "¿comparado con qué?". Si nadie anotó cuánto tardaba la tarea en octubre, la comparación es contra un recuerdo, y la memoria favorece lo nuevo.',
+            'Hay dos trampas más en un "antes y después". La primera es comparar un día bueno con un día malo. Todo proceso varía de un día a otro sin que nadie cambie nada, así que un solo día mejor no prueba nada. La segunda es medir el paso que se automatizó y no el resultado que ve el cliente. Una cotización redactada en dos minutos en lugar de veinte no ayudó si sigue esperando un día por el precio de un proveedor. Es lo mismo que la columna señala sobre los informes más rápidos: la velocidad en un paso no es productividad.',
+            'La herramienta que atiende las dos trampas es de las más viejas del trabajo de calidad. La American Society for Quality define el gráfico de corridas como una línea que une puntos de datos recogidos de un proceso a lo largo del tiempo. El Institute for Healthcare Improvement, que lo enseña ampliamente, resume su propósito así: saber si una mejora ocurrió de verdad, y si se sostiene, exige observar el patrón en el tiempo. Un gráfico de corridas no necesita software. Necesita un lápiz y la disciplina de agregar un punto por día.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el gráfico de corridas dibujado a mano',
+          paragraphs: [
+            'Escoja una tarea que piensa automatizar y un número que describa su resultado, contado igual todos los días: solicitudes sin responder a la hora de cierre, facturas devueltas para corrección, minutos entre el pedido y el despacho. Dibuje dos ejes en una hoja, los días hacia la derecha y el número hacia arriba, y péguela donde se hace el trabajo. Durante diez días hábiles, agregue un punto al final de cada día y no cambie nada más. Luego busque la mediana, el valor que deja la mitad de los puntos arriba y la mitad abajo, y trácela como una línea horizontal. Esa línea es su línea base.',
+            'Ahora haga un cambio, y solo uno: el asistente de IA, un formulario nuevo, otro orden de pasos. Trace una línea vertical el día en que empieza y siga marcando. La regla que enseña el Institute for Healthcare Improvement se aplica a simple vista: seis o más puntos seguidos del mismo lado de la mediana son señal de que algo cambió de verdad. Menos que eso, o puntos que cruzan la línea una y otra vez, es el mismo proceso de antes con sus altibajos de siempre.',
+            'Ejemplo sintético: un negocio ficticio de catering en Alajuela marcó cuántas solicitudes de cotización quedaban sin responder a la hora de cierre. En diez días, la mediana fue seis. Entonces empezó a redactar las cotizaciones con un asistente de IA. Durante las dos semanas siguientes los puntos se movieron entre cuatro y siete y siguieron cruzando la línea: ninguna señal. Al mirar la hoja, el equipo vio por qué. Redactar la cotización nunca había sido la demora; lo era esperar los precios de los proveedores. El segundo cambio no costó nada: una lista de precios actualizada cada lunes. Después de eso, siete días seguidos quedaron por debajo de la mediana. El asistente se quedó, pero el gráfico mostró cuál cambio había hecho el trabajo.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuál tarea está por automatizar y qué número le diría si mejoró?',
+        '¿Tiene ese número anotado de las últimas dos semanas, o solo una impresión?',
+        'Cuando una herramienta aceleró un paso, ¿el cliente recibió el resultado antes?'
+      ],
+      sources: [
+        { title: 'Semanario Universidad — Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos (opinión, diciembre 2026)', url: 'https://semanariouniversidad.com/opinion/costa-rica-frente-a-la-inteligencia-artificial-adoptar-tecnologia-no-es-lo-mismo-que-ser-mas-productivos/' },
+        { title: 'Sala de prensa de Alegra — Pymes costarricenses buscan control, no velocidad (julio 2026)', url: 'https://prensa.alegra.com/pymes-costarricenses-buscan-control-no-velocidad-pero-enfrentan-incertidumbre-sin-herramientas-claras' },
+        { title: 'Portal ERP — 8 de cada 10 pymes buscan automatizar, pero el 75% aún no lo consigue', url: 'https://portalerp.com/latam/noticia/8-de-cada-10-pymes-buscan-automatizar-pero-el-75-aun-no-lo-consigue' },
+        { title: 'Cámara Costarricense de PYMES — Connect Forum', url: 'https://ccpymescr.org/connect-forum/' },
+        { title: 'Delfino — Foro gratuito capacitará a pymes en comercio electrónico, inteligencia artificial e innovación (noviembre 2026)', url: 'https://delfino.cr/2026/11/foro-gratuito-capacitara-a-pymes-en-comercio-electronico-inteligencia-artificial-e-innovacion' },
+        { title: 'ASQ — Quality Glossary: run chart', url: 'https://asq.org/quality-resources/quality-glossary/r' },
+        { title: 'Institute for Healthcare Improvement — Run Chart Tool', url: 'https://www.ihi.org/resources/Pages/Tools/RunChart.aspx' }
+      ]
+    }
   }
 ];
