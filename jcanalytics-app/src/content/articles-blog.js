@@ -2618,5 +2618,112 @@ export const blogArticles = [
         { title: 'Institute for Healthcare Improvement — Run Chart Tool', url: 'https://www.ihi.org/resources/Pages/Tools/RunChart.aspx' }
       ]
     }
+  },
+  {
+    id: 'agent-meter-imprest-fund-dec-2026',
+    topic: 'operations',
+    image: '/projects/crimson/facturas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-06',
+    en: {
+      slug: 'ai-agents-get-a-meter-give-them-a-petty-cash-fund',
+      title: 'AI agents now come with a meter. Give yours a petty cash fund, not an open tab',
+      summary: 'In the first days of December, Salesforce published what it plans to charge for each action an outside AI agent takes on its platform, and AWS announced budgets that can block new AI requests when a limit is reached. Once every action has a price, a process with wasted steps shows up as a bill. The oldest spending control in any office already solves this: a fixed fund, one voucher per expense, and a refill only for what the vouchers explain.',
+      takeaway: 'Before you set a digital limit for an AI agent, run the task for a week on a fixed fund. Decide the amount from the number of cases and the steps each one should need, write one slip per case, and refill only after someone reads the slips. If the fund runs out early, read the slips before you raise the limit.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was announced this week: a price per action and a limit that stops',
+          paragraphs: [
+            'Salesforce published a page titled "How Agents Will Work with Salesforce, and What It Will Cost", covered by the trade press on December 3, 2026. It separates two cases. When a person uses an assistant to do their own work inside Salesforce, that use falls under the license they already pay for, with a monthly pool of included actions per user that goes from 200 to 12,500 depending on the edition. When an agent runs a business process on its own, each action is counted. A standard action, a single create, read, update or delete on one record type, costs 2 Flex Credits, which is 0.01 US dollars. An advanced action, one that works across several record types or triggers an automation, costs 20 Flex Credits, which is 0.10 US dollars. Salesforce says it does not meter this usage today, that it will begin only after written notice of at least 30 days, and that prices can change. We read this in search excerpts because the page did not open from our environment.',
+            'AWS announced the other half at its re:Invent conference, held December 1 to 4. Its notice on AI cost governance describes budgets for its AI services that send alerts within minutes of usage and can block new requests to Amazon Bedrock when the limit is reached. The fine print matters. According to the AWS pages we saw in excerpts, the block works only for a whole account, it starts within minutes after spending reaches the limit, usage during those minutes is billed as normal, and requests stay blocked until someone raises the limit or the next budget period begins. Budgets per user or per group are in preview and only send alerts. A separate product in limited preview, Amazon Bedrock Gateway, lets a company set a dollar limit per user, group or role and stops requests before they reach a model. The AWS partner blog also says that agents can now pay for some software on AWS Marketplace on the bill of the customer, within spending limits the customer sets. Trade outlets disagree on when that last feature launched, so check its status before counting on it.',
+            'In Costa Rica we found no new dated news this week about Lean Six Sigma or continuous improvement. The PYME Connect Forum of the Costa Rican Chamber of SMEs, which we mentioned in the previous article, is still ahead on December 9 and 10.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: every wasted step now has a price tag',
+          paragraphs: [
+            'For years, the waste in an office process was invisible on the invoice. A record opened three times, a search repeated because the first one failed, a form filled in twice: all of it cost time, and time did not arrive as a line item. A price per action changes that. An agent that takes twelve actions to finish a case that needs four costs three times as much, on every case, and the bill does not say which eight were unnecessary. The step map you draw before automating stops being good practice and becomes the cost estimate.',
+            'The announcements also show the difference between a warning and a stop. A budget that sends an alert depends on someone reading the alert and acting. A budget that blocks does not depend on anyone, which is why it protects better and also why it can halt legitimate work on the last days of the month. So a limit needs two decisions that no tool makes for you: how large it is, and who refills it and on what evidence.',
+            'Lean already has a rule for refilling. The Lean Enterprise Institute describes the fill-up system as one where a supplying process makes only enough to replace what the next process has taken out. Nothing is topped up by forecast or by habit. Apply that rule to money and you get a control that accountants have used for generations.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the fixed petty cash fund',
+          paragraphs: [
+            'Accounting textbooks call it the imprest system. A petty cash box holds a fixed amount. One person is in charge of it. Every time money leaves, a voucher goes in with the date, who received it, what for and how much. At any moment, the cash plus the vouchers must add up to the fixed amount. When the cash runs low, the box is refilled only for the total of the vouchers, and the guidance of the Washington State Auditor adds that the person in charge should not be the one who approves the refill. A box that keeps coming up short, or that empties sooner each month, is a signal to look at, not a reason to enlarge the fund.',
+            'Use the same box for an AI agent before you configure any limit. First, write down how many cases the task handles in a week and how many paid steps one case should need, and multiply by the price per step. That is the fund. Second, for one week, keep one slip per case with the number of steps it actually used; most tools show this in a log, and a person can copy it by hand for a sample. Third, when the fund runs out, do not refill it yet. Sort the slips into three piles: steps the case needed, steps that were repeated, and steps that should never have happened. Only the first pile justifies the refill. The other two are your improvement list. Fourth, set the digital limit at the size the first pile supports, and name who may raise it.',
+            'Synthetic example: a fictional accounting office in Heredia uses an agent to update client records, and its provider charges ten cents per step. The office expects 150 cases a week at four steps each, so it sets a weekly fund of 60 dollars. On Wednesday the fund is spent after only 75 cases. The slips show why: 45 cases used four steps each, and 30 cases used fourteen. Those 30 were clients registered twice, and the agent kept searching and retrying between the two records. The office did not raise the limit. It spent an afternoon merging the duplicate clients, and the following week the fund lasted until Friday. The limit did its job twice: it stopped the spending, and it pointed at the cause.'
+          ]
+        }
+      ],
+      discussion: [
+        'For one task you have automated or plan to automate, how many paid steps should one case need?',
+        'When a spending limit is reached in your tools today, does the work stop or does someone get an email?',
+        'Who refills the limit, and what do they look at before saying yes?'
+      ],
+      sources: [
+        { title: 'Salesforce — How Agents Will Work with Salesforce, and What It Will Cost (December 2026)', url: 'https://www.salesforce.com/news/stories/agents-pricing-packaging-update/' },
+        { title: 'AWS What’s New — AWS announces AI cost governance in AWS Billing and Cost Management (December 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/' },
+        { title: 'AWS — AI cost governance', url: 'https://aws.amazon.com/aws-cost-management/ai-cost-governance/' },
+        { title: 'About Amazon — New cost controls and smart routing in Amazon Bedrock', url: 'https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs' },
+        { title: 'AWS Partner Network Blog — What’s New for AWS Partners at re:Invent 2026', url: 'https://aws.amazon.com/blogs/apn/whats-new-for-aws-partners-at-reinvent-2026/' },
+        { title: 'Lean Enterprise Institute — Lexicon: Fill-Up System', url: 'https://lean.org/lexicon/fill-up-system' },
+        { title: 'OpenStax — Principles of Accounting: the purpose and use of a petty cash fund', url: 'https://openstax.org/books/principles-financial-accounting/pages/8-4-define-the-purpose-and-use-of-a-petty-cash-fund-and-prepare-petty-cash-journal-entries' },
+        { title: 'Office of the Washington State Auditor — Imprest, Petty Cash and Other Revolving Funds', url: 'https://sao.wa.gov/bars-annual-filing/bars-gaap-manual/accounting/expenditures/imprest-petty-cash-and-other-revolving-funds' }
+      ]
+    },
+    es: {
+      slug: 'agentes-ia-con-medidor-deles-una-caja-chica',
+      title: 'Los agentes de IA ya vienen con medidor. Dele al suyo una caja chica, no una cuenta abierta',
+      summary: 'En los primeros días de diciembre, Salesforce publicó cuánto piensa cobrar por cada acción que un agente de IA externo haga en su plataforma, y AWS anunció presupuestos que pueden bloquear nuevas solicitudes de IA cuando se llega al límite. Cuando cada acción tiene precio, un proceso con pasos de sobra aparece como una factura. El control de gasto más viejo de cualquier oficina ya resuelve esto: un fondo fijo, un comprobante por gasto y una reposición solo por lo que los comprobantes explican.',
+      takeaway: 'Antes de configurar un límite digital para un agente de IA, corra la tarea una semana con un fondo fijo. Decida el monto a partir de la cantidad de casos y de los pasos que cada uno debería necesitar, anote una boleta por caso y reponga solo después de que alguien lea las boletas. Si el fondo se acaba antes de tiempo, lea las boletas antes de subir el límite.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se anunció esta semana: un precio por acción y un límite que detiene',
+          paragraphs: [
+            'Salesforce publicó una página titulada "How Agents Will Work with Salesforce, and What It Will Cost", que la prensa especializada cubrió el 3 de diciembre de 2026. Separa dos casos. Cuando una persona usa un asistente para hacer su propio trabajo dentro de Salesforce, ese uso queda cubierto por la licencia que ya paga, con una bolsa mensual de acciones incluidas por usuario que va de 200 a 12.500 según la edición. Cuando un agente ejecuta por su cuenta un proceso del negocio, cada acción se cuenta. Una acción estándar, que es crear, leer, actualizar o borrar un solo tipo de registro, cuesta 2 Flex Credits, es decir, 0,01 dólares. Una acción avanzada, la que trabaja con varios tipos de registro o dispara una automatización, cuesta 20 Flex Credits, es decir, 0,10 dólares. Salesforce dice que hoy no mide ese uso, que empezará solo después de un aviso escrito de al menos 30 días y que los precios pueden cambiar. Lo leímos en extractos de búsqueda porque la página no abrió desde nuestro entorno.',
+            'AWS anunció la otra mitad en su conferencia re:Invent, del 1 al 4 de diciembre. Su aviso sobre gobierno de costos de IA describe presupuestos para sus servicios de IA que envían alertas a los pocos minutos del consumo y que pueden bloquear nuevas solicitudes a Amazon Bedrock cuando se alcanza el límite. La letra pequeña importa. Según las páginas de AWS que vimos en extractos, el bloqueo funciona solo para una cuenta completa, empieza pocos minutos después de que el gasto llega al límite, el consumo de esos minutos se cobra normalmente y las solicitudes siguen bloqueadas hasta que alguien suba el límite o empiece el siguiente periodo. Los presupuestos por usuario o por grupo están en vista previa y solo envían alertas. Un producto aparte, en vista previa limitada, Amazon Bedrock Gateway, permite fijar un límite en dólares por usuario, grupo o rol y detiene las solicitudes antes de que lleguen a un modelo. El blog de socios de AWS dice además que los agentes ya pueden pagar cierto software en AWS Marketplace con cargo a la factura del cliente, dentro de los límites de gasto que el cliente define. Los medios especializados no coinciden en la fecha de lanzamiento de esa última función, así que confirme su estado antes de contar con ella.',
+            'En Costa Rica no encontramos esta semana noticias nuevas con fecha sobre Lean Six Sigma o mejora continua. El PYME Connect Forum de la Cámara Costarricense de PYMES, que mencionamos en el artículo anterior, sigue pendiente para el 9 y 10 de diciembre.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: cada paso de sobra ahora tiene precio',
+          paragraphs: [
+            'Durante años, el desperdicio de un proceso de oficina no se veía en la factura. Un registro abierto tres veces, una búsqueda repetida porque la primera falló, un formulario llenado dos veces: todo eso costaba tiempo, y el tiempo no llegaba como un renglón de cobro. Un precio por acción lo cambia. Un agente que hace doce acciones para cerrar un caso que necesita cuatro cuesta el triple, en cada caso, y la factura no dice cuáles ocho sobraban. El mapa de pasos que se dibuja antes de automatizar deja de ser una buena práctica y pasa a ser el presupuesto.',
+            'Los anuncios muestran también la diferencia entre un aviso y un alto. Un presupuesto que envía una alerta depende de que alguien la lea y actúe. Un presupuesto que bloquea no depende de nadie, y por eso protege mejor y también puede detener trabajo legítimo en los últimos días del mes. Un límite necesita entonces dos decisiones que ninguna herramienta toma por usted: de qué tamaño es, y quién lo repone y con qué evidencia.',
+            'Lean ya tiene una regla para reponer. El Lean Enterprise Institute describe el sistema de reposición (fill-up system) como aquel en que el proceso que abastece produce solo lo necesario para reemplazar lo que el proceso siguiente retiró. Nada se rellena por pronóstico ni por costumbre. Aplique esa regla al dinero y obtiene un control que la contabilidad usa desde hace generaciones.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la caja chica de fondo fijo',
+          paragraphs: [
+            'Los libros de contabilidad lo llaman sistema de fondo fijo. Una caja chica guarda un monto fijo. Una sola persona la tiene a cargo. Cada vez que sale dinero, entra un comprobante con la fecha, quién lo recibió, para qué y cuánto. En cualquier momento, el efectivo más los comprobantes deben sumar el monto fijo. Cuando queda poco efectivo, la caja se repone solo por el total de los comprobantes, y la guía de la Auditoría del Estado de Washington agrega que quien la tiene a cargo no debe ser quien aprueba la reposición. Una caja que sale faltante una y otra vez, o que se vacía más pronto cada mes, es una señal para revisar, no un motivo para agrandar el fondo.',
+            'Use la misma caja para un agente de IA antes de configurar cualquier límite. Primero, anote cuántos casos atiende la tarea en una semana y cuántos pasos con cobro debería necesitar un caso, y multiplique por el precio de cada paso. Ese es el fondo. Segundo, durante una semana lleve una boleta por caso con la cantidad de pasos que usó de verdad; la mayoría de las herramientas lo muestra en un registro, y una persona puede copiarlo a mano para una muestra. Tercero, cuando el fondo se acabe, no lo reponga todavía. Separe las boletas en tres montones: pasos que el caso necesitaba, pasos que se repitieron y pasos que nunca debieron ocurrir. Solo el primer montón justifica la reposición. Los otros dos son su lista de mejoras. Cuarto, fije el límite digital del tamaño que el primer montón respalda y nombre a quien puede subirlo.',
+            'Ejemplo sintético: una oficina contable ficticia en Heredia usa un agente para actualizar expedientes de clientes, y su proveedor cobra diez centavos de dólar por paso. La oficina espera 150 casos por semana a cuatro pasos cada uno, así que fija un fondo semanal de 60 dólares. El miércoles el fondo está gastado con apenas 75 casos. Las boletas muestran por qué: 45 casos usaron cuatro pasos cada uno y 30 casos usaron catorce. Esos 30 eran clientes registrados dos veces, y el agente buscaba y reintentaba entre los dos expedientes. La oficina no subió el límite. Dedicó una tarde a unir los clientes duplicados, y la semana siguiente el fondo alcanzó hasta el viernes. El límite hizo su trabajo dos veces: detuvo el gasto y señaló la causa.'
+          ]
+        }
+      ],
+      discussion: [
+        'En una tarea que ya automatizó o piensa automatizar, ¿cuántos pasos con cobro debería necesitar un caso?',
+        'Cuando hoy se alcanza un límite de gasto en sus herramientas, ¿el trabajo se detiene o alguien recibe un correo?',
+        '¿Quién repone el límite y qué revisa antes de decir que sí?'
+      ],
+      sources: [
+        { title: 'Salesforce — How Agents Will Work with Salesforce, and What It Will Cost (diciembre 2026)', url: 'https://www.salesforce.com/news/stories/agents-pricing-packaging-update/' },
+        { title: 'AWS What’s New — AWS announces AI cost governance in AWS Billing and Cost Management (diciembre 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/' },
+        { title: 'AWS — AI cost governance', url: 'https://aws.amazon.com/aws-cost-management/ai-cost-governance/' },
+        { title: 'About Amazon — New cost controls and smart routing in Amazon Bedrock', url: 'https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs' },
+        { title: 'Blog de socios de AWS — What’s New for AWS Partners at re:Invent 2026', url: 'https://aws.amazon.com/blogs/apn/whats-new-for-aws-partners-at-reinvent-2026/' },
+        { title: 'Lean Enterprise Institute — Léxico: Fill-Up System', url: 'https://lean.org/lexicon/fill-up-system' },
+        { title: 'OpenStax — Principles of Accounting: propósito y uso del fondo de caja chica', url: 'https://openstax.org/books/principles-financial-accounting/pages/8-4-define-the-purpose-and-use-of-a-petty-cash-fund-and-prepare-petty-cash-journal-entries' },
+        { title: 'Oficina del Auditor del Estado de Washington — Imprest, Petty Cash and Other Revolving Funds', url: 'https://sao.wa.gov/bars-annual-filing/bars-gaap-manual/accounting/expenditures/imprest-petty-cash-and-other-revolving-funds' }
+      ]
+    }
   }
 ];
