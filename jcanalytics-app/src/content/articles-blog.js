@@ -2725,5 +2725,110 @@ export const blogArticles = [
         { title: 'Oficina del Auditor del Estado de Washington — Imprest, Petty Cash and Other Revolving Funds', url: 'https://sao.wa.gov/bars-annual-filing/bars-gaap-manual/accounting/expenditures/imprest-petty-cash-and-other-revolving-funds' }
       ]
     }
+  },
+  {
+    id: 'agent-badge-layered-audit-dec-2026',
+    topic: 'operations',
+    image: '/projects/caviq/reports-desktop.webp',
+    minutes: 5,
+    published: '2026-12-07',
+    en: {
+      slug: 'ai-agents-get-their-own-badge-audit-them-in-layers',
+      title: 'AI agents are getting their own badge. Check what they do in layers, not the week before the audit',
+      summary: 'In the first week of December, AWS made generally available a service that collects compliance evidence continuously, including for AI agents, and Salesforce set December 8 as the date when agents acting for an employee get their own identity, separate from that employee. Both point to the same lesson: evidence should be gathered while the work happens, by someone who can tell a person from an agent. A paper layered audit does that today, before you buy anything.',
+      takeaway: 'Add one column to every log you keep: was this step done by a person or by an agent, and on whose behalf? Then run a layered audit for a month: five yes/no questions checked daily by the team lead, the same card checked weekly by the manager on a sample, and every "no" written down with its fix. When the audit comes, the evidence is already in the folder.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was announced: evidence that collects itself and agents with their own identity',
+          paragraphs: [
+            'AWS announced on December 1, 2026 the general availability of AWS Assurance, a compliance service that scans an AWS environment, collects evidence and reports when a control drifts. According to the AWS announcement, its security blog and its FAQ, which we read in search excerpts because the pages did not open from our environment, it evaluates controls against more than fifteen frameworks, takes evidence from CloudTrail, Config, IAM and Organizations, and includes AI agents built on Amazon Bedrock AgentCore in its scans. By default it runs one assessment per day; in continuous mode, a change to a resource in scope triggers a new check of the controls that cover it. Evidence can go to an immutable store managed by AWS or to the customer\'s own storage. The price is published: 0.10 US dollars per processing unit, where one unit is one control assessed across 100 resources, plus 0.05 dollars per gigabyte per month of stored evidence. It launched in five regions, with a 60-day free trial for new customers. Its user guide is clear about the limit: the service does not replace auditors, legal counsel or compliance experts, and it does not make anyone compliant with a framework.',
+            'Salesforce announced on December 3 Agent Identity and Scoped Access, with general availability set for December 8 for agents that work on behalf of a single employee. Its news page says that many agents today operate under the same login as the person they work for, which makes investigations harder, and that with the new model each agent has its own identity, administrators can tell agent actions from employee actions, and an agent never exceeds the permissions of the person it represents. The version for agents acting on behalf of the whole organization is expected in early 2027, according to CIO.com. Salesforce\'s own architecture guide adds a useful caveat: its Audit Trail records who changed the configuration and when, but to see what an agent did at run time you need Event Monitoring, which records the application, the authenticated user, the object, the operation and the time of each call.',
+            'In Costa Rica we found no new dated news this week about Lean Six Sigma or continuous improvement. The PYME Connect Forum of the Costa Rican Chamber of SMEs is still ahead on December 9 and 10, and we will report on it once results are published.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: evidence is a by-product of the standard, not a project',
+          paragraphs: [
+            'Many offices prepare for an audit the same way: two weeks before, someone rebuilds the folder. They look for the signed approval, ask who changed the price list, print the emails. That rebuilding is pure waste, and it also hides the truth, because it shows what the process should have been instead of what it was. Both announcements push in the other direction: the check happens every day, close to the work, and the record is made by whoever acts.',
+            'Taiichi Ohno is often quoted as saying that without a standard there can be no improvement. The same holds for evidence. If the steps are not written down, there is nothing to check them against, and no tool can say whether a control drifted. And if the log does not say whether a person or an agent did the step, the first question in any investigation has no answer. Salesforce built a separate identity precisely because a shared login erases that distinction.',
+            'The automotive industry solved continuous checking without software decades ago. Its guideline is AIAG CQI-8, on layered process audits: short, frequent checks at the point of work, done by several levels of leadership, to confirm that the process runs as designed.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the layered audit card',
+          paragraphs: [
+            'Write a card with five yes/no questions about the process, each one observable in under a minute. For a task an agent helps with, three questions are enough to start: Is there a log entry for each case of the day? Does each entry say whether a person or an agent did the step, and on whose behalf? Was every step above the approval limit signed by a person? Add two about your own standard, for example that the client file has its supporting document attached. Layer one: the team lead fills in the card every day for three cases picked at random. Layer two: once a week, the manager fills in the same card for two other cases, without looking at the lead\'s answers. Each "no" gets a line on the back with the date, the cause and the fix. The cards go into one folder, in date order. That folder is the evidence.',
+            'Two rules keep it honest. The questions are about what can be seen, not about intentions; "the agent behaves well" is not a question, "the agent\'s refund carries a person\'s signature" is. And a "no" is not a mark against anyone. If the cards come back full of "yes" for a month while complaints keep arriving, the questions are wrong, and the fix is to change the card.',
+            'Synthetic example: a fictional distributor in Alajuela lets an agent prepare credit notes, and a person approves any note above 200,000 colones. In the second week, the manager\'s card finds a note for 350,000 colones without a signature. The log shows why: the agent was using the login of the billing assistant, who had approval rights, so the system read the note as approved by a person. Nobody had done anything wrong on purpose, and nobody could have seen it in the monthly report. The distributor gave the agent its own user with no approval rights, and added a question to the card: "Is the user that created the note different from the user that approved it?" The next three weeks of cards show no exceptions.'
+          ]
+        }
+      ],
+      discussion: [
+        'In the logs you keep today, can you tell which steps a person did and which an agent did?',
+        'If an auditor asked tomorrow for the evidence of one control, would you find it or rebuild it?',
+        'Which five yes/no questions would tell you, in five minutes a day, that your most important process is running as designed?'
+      ],
+      sources: [
+        { title: 'AWS What’s New — Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness (December 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/' },
+        { title: 'AWS Security Blog — Announcing the general availability of AWS Assurance', url: 'https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/' },
+        { title: 'AWS — Assurance FAQs', url: 'https://aws.amazon.com/assurance/faqs/' },
+        { title: 'Salesforce — Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business (December 2026)', url: 'https://www.salesforce.com/news/stories/agent-identity-business-context/' },
+        { title: 'CIO.com — Salesforce releases new AI agent infrastructure capabilities', url: 'https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html' },
+        { title: 'Salesforce Architects — Trust for the Agentic Enterprise', url: 'https://architect.salesforce.com/docs/architect/well-architected/guide/agentic-enterprise-trust.html' },
+        { title: 'AIAG — CQI-8 Layered Process Audit Guideline', url: 'https://webstore.ansi.org/standards/aiag/aiagcqi2014' }
+      ]
+    },
+    es: {
+      slug: 'agentes-ia-con-gafete-propio-auditoria-por-capas',
+      title: 'Los agentes de IA ya tienen gafete propio. Revise lo que hacen por capas, no la semana antes de la auditoría',
+      summary: 'En la primera semana de diciembre, AWS puso en disponibilidad general un servicio que recoge evidencia de cumplimiento de forma continua, incluidos los agentes de IA, y Salesforce fijó el 8 de diciembre como la fecha en que los agentes que actúan por un empleado tendrán identidad propia, separada de la de ese empleado. Los dos apuntan a la misma lección: la evidencia se recoge mientras ocurre el trabajo, por alguien que distingue a una persona de un agente. Una auditoría por capas en papel lo logra hoy, antes de comprar nada.',
+      takeaway: 'Agregue una columna a cada bitácora que lleva: ¿este paso lo hizo una persona o un agente, y a nombre de quién? Luego haga durante un mes una auditoría por capas: cinco preguntas de sí o no que la jefatura del equipo revisa a diario, la misma tarjeta que la gerencia revisa cada semana sobre una muestra, y cada "no" anotado con su corrección. Cuando llegue la auditoría, la evidencia ya está en la carpeta.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se anunció: evidencia que se recoge sola y agentes con identidad propia',
+          paragraphs: [
+            'AWS anunció el 1 de diciembre de 2026 la disponibilidad general de AWS Assurance, un servicio de cumplimiento que revisa un entorno de AWS, recoge evidencia y avisa cuando un control se desvía. Según el anuncio de AWS, su blog de seguridad y sus preguntas frecuentes, que leímos en extractos de búsqueda porque las páginas no abrieron desde nuestro entorno, evalúa controles frente a más de quince marcos, toma la evidencia de CloudTrail, Config, IAM y Organizations, e incluye en sus revisiones a los agentes de IA construidos sobre Amazon Bedrock AgentCore. Por defecto hace una evaluación al día; en modo continuo, un cambio en un recurso incluido dispara una nueva revisión de los controles que lo cubren. La evidencia puede ir a un almacén inmutable administrado por AWS o al almacenamiento propio del cliente. El precio está publicado: 0,10 dólares por unidad de procesamiento, donde una unidad es un control evaluado sobre 100 recursos, más 0,05 dólares por gigabyte al mes de evidencia guardada. Arrancó en cinco regiones, con una prueba gratuita de 60 días para clientes nuevos. Su guía de usuario es clara sobre el límite: el servicio no sustituye a auditores, asesoría legal ni especialistas en cumplimiento, y no vuelve a nadie conforme con ningún marco.',
+            'Salesforce anunció el 3 de diciembre Agent Identity y Scoped Access, con disponibilidad general fijada para el 8 de diciembre para los agentes que trabajan a nombre de un solo empleado. Su página de noticias dice que hoy muchos agentes operan con el mismo usuario de la persona para la que trabajan, lo que complica las investigaciones, y que con el nuevo modelo cada agente tiene identidad propia, la administración puede distinguir las acciones del agente de las del empleado y un agente nunca supera los permisos de la persona que representa. La versión para agentes que actúan a nombre de toda la organización se espera a inicios de 2027, según CIO.com. La propia guía de arquitectura de Salesforce agrega una advertencia útil: su Audit Trail registra quién cambió la configuración y cuándo, pero para ver lo que un agente hizo al ejecutar hace falta Event Monitoring, que registra la aplicación, el usuario autenticado, el objeto, la operación y la hora de cada llamada.',
+            'En Costa Rica no encontramos esta semana noticias nuevas con fecha sobre Lean Six Sigma o mejora continua. El PYME Connect Forum de la Cámara Costarricense de PYMES sigue pendiente para el 9 y 10 de diciembre, y lo comentaremos cuando se publiquen resultados.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: la evidencia es un subproducto del estándar, no un proyecto',
+          paragraphs: [
+            'Muchas oficinas se preparan para una auditoría de la misma forma: dos semanas antes, alguien reconstruye la carpeta. Busca la aprobación firmada, pregunta quién cambió la lista de precios, imprime los correos. Esa reconstrucción es desperdicio puro y además esconde la verdad, porque muestra lo que el proceso debió ser y no lo que fue. Los dos anuncios empujan en la dirección contraria: la revisión ocurre todos los días, cerca del trabajo, y el registro lo deja quien actúa.',
+            'A Taiichi Ohno se le atribuye con frecuencia la frase de que sin estándar no puede haber mejora. Lo mismo vale para la evidencia. Si los pasos no están escritos, no hay contra qué compararlos, y ninguna herramienta puede decir si un control se desvió. Y si la bitácora no dice si el paso lo hizo una persona o un agente, la primera pregunta de cualquier investigación queda sin respuesta. Salesforce creó una identidad aparte precisamente porque un usuario compartido borra esa diferencia.',
+            'La industria automotriz resolvió la revisión continua sin software hace décadas. Su guía es la AIAG CQI-8, sobre auditorías de proceso por capas: revisiones cortas y frecuentes en el lugar de trabajo, hechas por varios niveles de jefatura, para confirmar que el proceso corre como se diseñó.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la tarjeta de auditoría por capas',
+          paragraphs: [
+            'Escriba una tarjeta con cinco preguntas de sí o no sobre el proceso, cada una observable en menos de un minuto. Para una tarea en la que ayuda un agente, tres preguntas bastan para empezar: ¿hay un registro por cada caso del día? ¿Cada registro dice si el paso lo hizo una persona o un agente, y a nombre de quién? ¿Cada paso por encima del límite de aprobación lo firmó una persona? Agregue dos sobre su propio estándar, por ejemplo que el expediente del cliente tenga adjunto su documento de respaldo. Capa uno: la jefatura del equipo llena la tarjeta todos los días para tres casos escogidos al azar. Capa dos: una vez por semana, la gerencia llena la misma tarjeta para otros dos casos, sin ver las respuestas de la jefatura. Cada "no" lleva una línea al reverso con la fecha, la causa y la corrección. Las tarjetas van a una sola carpeta, en orden de fecha. Esa carpeta es la evidencia.',
+            'Dos reglas la mantienen honesta. Las preguntas tratan de lo que se puede ver, no de intenciones: "el agente se porta bien" no es una pregunta; "la devolución del agente lleva la firma de una persona" sí lo es. Y un "no" no es una falta de nadie. Si durante un mes las tarjetas vuelven llenas de "sí" mientras siguen llegando quejas, las preguntas están mal, y la corrección es cambiar la tarjeta.',
+            'Ejemplo sintético: una distribuidora ficticia en Alajuela deja que un agente prepare notas de crédito, y una persona aprueba toda nota mayor a 200.000 colones. En la segunda semana, la tarjeta de la gerencia encuentra una nota de 350.000 colones sin firma. La bitácora muestra por qué: el agente usaba el usuario de la asistente de facturación, que tenía permiso de aprobar, así que el sistema leyó la nota como aprobada por una persona. Nadie había hecho nada mal a propósito, y nadie lo habría visto en el reporte mensual. La distribuidora le dio al agente un usuario propio sin permiso de aprobación y agregó una pregunta a la tarjeta: "¿El usuario que creó la nota es distinto del que la aprobó?". Las tarjetas de las tres semanas siguientes no muestran excepciones.'
+          ]
+        }
+      ],
+      discussion: [
+        'En las bitácoras que lleva hoy, ¿puede distinguir qué pasos hizo una persona y cuáles un agente?',
+        'Si mañana un auditor le pide la evidencia de un control, ¿la encontraría o la reconstruiría?',
+        '¿Qué cinco preguntas de sí o no le dirían, en cinco minutos al día, que su proceso más importante corre como se diseñó?'
+      ],
+      sources: [
+        { title: 'AWS What’s New — Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness (diciembre 2026)', url: 'https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/' },
+        { title: 'Blog de seguridad de AWS — Announcing the general availability of AWS Assurance', url: 'https://aws.amazon.com/blogs/security/announcing-the-general-availability-of-aws-assurance/' },
+        { title: 'AWS — Preguntas frecuentes de Assurance', url: 'https://aws.amazon.com/assurance/faqs/' },
+        { title: 'Salesforce — Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business (diciembre 2026)', url: 'https://www.salesforce.com/news/stories/agent-identity-business-context/' },
+        { title: 'CIO.com — Salesforce releases new AI agent infrastructure capabilities', url: 'https://www.cio.com/article/4256107/salesforce-releases-new-ai-agent-infrastructure-capabilities.html' },
+        { title: 'Salesforce Architects — Trust for the Agentic Enterprise', url: 'https://architect.salesforce.com/docs/architect/well-architected/guide/agentic-enterprise-trust.html' },
+        { title: 'AIAG — Guía CQI-8 de auditorías de proceso por capas', url: 'https://webstore.ansi.org/standards/aiag/aiagcqi2014' }
+      ]
+    }
   }
 ];
