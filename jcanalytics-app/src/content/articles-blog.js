@@ -2830,5 +2830,110 @@ export const blogArticles = [
         { title: 'AIAG — Guía CQI-8 de auditorías de proceso por capas', url: 'https://webstore.ansi.org/standards/aiag/aiagcqi2014' }
       ]
     }
+  },
+  {
+    id: 'agent-iteration-cap-andon-dec-2026',
+    topic: 'operations',
+    image: '/projects/soporte20/app-desktop.webp',
+    minutes: 5,
+    published: '2026-12-08',
+    en: {
+      slug: 'ai-agents-have-a-loop-limit-count-the-returns-on-your-cases',
+      title: 'Your AI agent already has a limit on how many times it tries. Do your cases? Count the returns and call for help on the third',
+      summary: 'On December 2, UiPath released version 2.2610 of its self-hosted Automation Suite, which brings its AI agents to companies that keep their systems in their own data center, and its agent design rules include a cap on how many reasoning loops an agent may run before it must finish or stop. The lesson is older than the software: work that goes around in circles should stop and ask for help at a set point. An office can apply it today with a pencil, by counting how many times a file is sent back.',
+      takeaway: 'Put a small box on the cover of every case file and make a mark each time it is sent back for something missing or wrong. On the third mark, the file does not go back again: it goes to the person who can decide, the same day. After a month, count where the marks come from. That list tells you which standard to fix first, before any agent or robot touches the process.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was released: self-hosted agents with a ceiling on their attempts',
+          paragraphs: [
+            'UiPath\'s product lifecycle page lists version 2.2610.0 of Agents, Maestro and Automation Suite on Linux with an initial release date of December 2, 2026, as a long-term support release with mainstream support until December 2028, and the company announced it in a press release dated December 7. According to its release notes, the main change is that agents built with low code or with code can now run on Automation Suite on Linux, which until now was limited to the Kubernetes versions on EKS, AKS and OpenShift. The point is data sovereignty: an organization that cannot send sensitive data to a public cloud can keep the agents inside its own infrastructure. The release also includes Delegate, described by UiPath as a governed desktop agent that completes manual tasks across applications under the platform\'s identity and audit controls, and it retires the classic Autopilot experience. We read all of this in search excerpts, because the UiPath pages did not open from our environment.',
+            'The detail that interests us is older and less flashy. Since December 2025, UiPath\'s cloud agents have a setting for the maximum number of iterations: how many reasoning loops an autonomous agent may perform before it has to either complete its goal or stop, configurable between 1 and 100. In September 2026, agent design policies became generally available, and they let an administrator cap that number for every agent before it is published. In other words, the vendor assumes that an agent will sometimes go around in circles, and builds in a point where it has to stop.',
+            'Also today, December 8, Salesforce is scheduled to open general availability of its own identity for agents that act on behalf of an employee, which we covered yesterday. In Costa Rica we found no new dated news about Lean Six Sigma or continuous improvement; the PYME Connect Forum of the Costa Rican Chamber of SMEs runs on December 9 and 10, and we will report on it once results are published.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: stop and call, do not keep trying',
+          paragraphs: [
+            'An iteration cap is a software version of an old rule. In the Toyota Production System, an operator who finds an abnormality does not keep trying to fix it alone; they pull the andon cord. The Lean Enterprise Institute defines andon as a visual tool that shows the status of an area at a glance and signals whenever an abnormality occurs, so that the team leader responds quickly. In an article on NUMMI, the LEI sums up the instruction as stopping and calling whenever you find any kind of abnormality, because someone will come to help within the cycle of your job.',
+            'Offices rarely have that rule. A purchase order goes back to the requester for a missing quote, comes back, goes back again for a missing signature, comes back again. Each trip looks like normal work, nobody pulls a cord, and the case can spend weeks in loops that no report shows. An agent without a cap does the same thing faster, and with a cost per attempt. That is why the limit matters more than the model: a process that cannot say "this is the third time, stop" will hide its own failures, whether a person or an agent is doing the work.',
+            'There is a second reason to count. Each return is a defect signal: the standard did not tell the requester what to include, or the form allowed something incomplete. If the returns are counted and sorted, they point to the fix. If they are not counted, they simply disappear into the lead time.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the return box and the desk andon',
+          paragraphs: [
+            'Draw a box on the cover of every case file, physical or a sticky note on the folder, with three squares. Each time someone sends the file back for something missing or wrong, they fill in a square and write one word: what was missing. Rule one: on the third square, the file does not go back again. It goes on the desk of the person who can decide, with a coloured card on top, which is your desk andon. Rule two: that person handles it the same day, by deciding, by calling the client or by accepting the file as it is and noting why. Rule three: once a week, the team spends fifteen minutes sorting the words written in the squares. The most frequent word is the next standard to fix: a checklist, a field on the form, a line in the instructions to the client.',
+            'Two cautions. Three is a starting point, not a law; if almost no case ever reaches the third square, lower it to two, because the goal is to make the loops visible. And the box counts returns, not people: it is not a ranking of who makes the most mistakes, and it should not be used that way, or the marks will stop being written. If one day you give part of the work to an agent, its iteration cap should match the number you already use, so that agent and person stop at the same point and the same person receives both.',
+            'Synthetic example: a fictional customs broker in Heredia counts returns on import files for four weeks. Of 120 files, 31 are sent back at least once and 9 reach the third square. The words repeat: "invoice", "invoice", "packing list", "invoice". The commercial invoice arrives without the tariff description the declaration needs. The broker adds one line to the request it sends clients, with an example of a correct invoice, and the person at the third square calls the client directly instead of sending another email. In the next four weeks, 14 files are sent back and 2 reach the third square. The broker then sets the same limit of three for the agent it is testing to read invoices.'
+          ]
+        }
+      ],
+      discussion: [
+        'How many times can a case in your office be sent back before anyone notices?',
+        'Who receives a case that has gone around three times, and how quickly does that person act?',
+        'If you counted your returns for a month, which single word do you expect to see most often?'
+      ],
+      sources: [
+        { title: 'UiPath — Product lifecycle (Agents, Maestro and Automation Suite on Linux 2.2610.0)', url: 'https://docs.uipath.com/overview/other/latest/overview/product-lifecycle' },
+        { title: 'UiPath Documentation — Agents in Automation Suite 2.2610.0 release notes', url: 'https://docs.uipath.com/agents/automation-suite/2.2610/release-notes/2-2610-0' },
+        { title: 'UiPath — UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610 (December 2026)', url: 'https://ir.uipath.com/news/detail/486/uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-2-2610' },
+        { title: 'UiPath Documentation — Agents release notes, December 2025 (maximum iterations)', url: 'https://docs.uipath.com/agents/automation-cloud/latest/release-notes/december-2025' },
+        { title: 'UiPath Documentation — Agents release notes, September 2026 (agent design policies)', url: 'https://docs.uipath.com/agents/automation-cloud/latest/release-notes/september-2026' },
+        { title: 'Lean Enterprise Institute — Lexicon: Andon', url: 'https://www.lean.org/lexicon-terms/andon/' },
+        { title: 'Lean Enterprise Institute — More Crisis Control at Boeing and the FAA: lessons on building in quality from NUMMI', url: 'https://www.lean.org/the-lean-post/articles/more-crisis-control-at-boeing-and-the-faa-some-lessons-on-building-in-quality-from-nummi/' }
+      ]
+    },
+    es: {
+      slug: 'agentes-ia-con-tope-de-vueltas-cuente-las-devoluciones',
+      title: 'Su agente de IA ya tiene un tope de intentos. ¿Y sus casos? Cuente las devoluciones y pida ayuda a la tercera',
+      summary: 'El 2 de diciembre, UiPath liberó la versión 2.2610 de su Automation Suite autoalojada, que lleva sus agentes de IA a empresas que mantienen sus sistemas en su propio centro de datos, y sus reglas de diseño de agentes incluyen un tope de cuántas vueltas de razonamiento puede dar un agente antes de terminar o detenerse. La lección es más vieja que el software: el trabajo que da vueltas en círculo debe detenerse y pedir ayuda en un punto fijo. Una oficina puede aplicarla hoy con un lápiz, contando cuántas veces se devuelve un expediente.',
+      takeaway: 'Dibuje un recuadro pequeño en la portada de cada expediente y haga una marca cada vez que se devuelva por algo faltante o incorrecto. A la tercera marca, el expediente no se devuelve otra vez: va a la persona que puede decidir, el mismo día. Después de un mes, cuente de dónde vienen las marcas. Esa lista le dice qué estándar corregir primero, antes de que un agente o un robot toque el proceso.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se liberó: agentes autoalojados con un techo de intentos',
+          paragraphs: [
+            'La página de ciclo de vida de productos de UiPath registra la versión 2.2610.0 de Agents, Maestro y Automation Suite en Linux con fecha de lanzamiento inicial del 2 de diciembre de 2026, como versión de soporte extendido con soporte principal hasta diciembre de 2028, y la empresa la anunció en un comunicado fechado el 7 de diciembre. Según sus notas de versión, el cambio principal es que los agentes construidos con poco código o con código ya pueden correr en Automation Suite sobre Linux, que hasta ahora estaba limitada a las versiones de Kubernetes en EKS, AKS y OpenShift. El punto es la soberanía de los datos: una organización que no puede enviar datos sensibles a una nube pública puede mantener los agentes dentro de su propia infraestructura. La versión también incluye Delegate, que UiPath describe como un agente de escritorio gobernado que completa tareas manuales entre aplicaciones bajo los controles de identidad y auditoría de la plataforma, y retira la experiencia clásica de Autopilot. Todo esto lo leímos en extractos de búsqueda, porque las páginas de UiPath no abrieron desde nuestro entorno.',
+            'El detalle que nos interesa es más viejo y menos vistoso. Desde diciembre de 2025, los agentes en la nube de UiPath tienen un ajuste de número máximo de iteraciones: cuántas vueltas de razonamiento puede dar un agente autónomo antes de completar su objetivo o detenerse, configurable entre 1 y 100. En septiembre de 2026 pasaron a disponibilidad general las políticas de diseño de agentes, que permiten a la administración fijar ese tope para todos los agentes antes de publicarlos. Dicho de otro modo: el proveedor da por hecho que un agente a veces dará vueltas en círculo, y construye un punto en el que tiene que parar.',
+            'También hoy, 8 de diciembre, Salesforce tiene previsto abrir la disponibilidad general de la identidad propia para agentes que actúan a nombre de un empleado, tema que comentamos ayer. En Costa Rica no encontramos noticias nuevas con fecha sobre Lean Six Sigma o mejora continua; el PYME Connect Forum de la Cámara Costarricense de PYMES se realiza el 9 y 10 de diciembre, y lo comentaremos cuando se publiquen resultados.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: detenerse y llamar, no seguir intentando',
+          paragraphs: [
+            'Un tope de iteraciones es la versión en software de una regla vieja. En el Sistema de Producción Toyota, el operario que encuentra una anomalía no sigue intentando arreglarla solo: jala el cordón del andon. El Lean Enterprise Institute define el andon como una herramienta visual que muestra de un vistazo el estado de un área y avisa cada vez que ocurre una anomalía, para que la jefatura del equipo responda rápido. En un artículo sobre NUMMI, el LEI resume la instrucción así: deténgase y llame cada vez que encuentre cualquier tipo de anomalía, porque alguien vendrá a ayudarle dentro del ciclo de su trabajo.',
+            'Las oficinas rara vez tienen esa regla. Una orden de compra vuelve a quien la pidió porque falta una cotización, regresa, vuelve otra vez porque falta una firma, regresa de nuevo. Cada viaje parece trabajo normal, nadie jala ningún cordón, y el caso puede pasar semanas en vueltas que ningún reporte muestra. Un agente sin tope hace lo mismo más rápido, y con un costo por intento. Por eso el límite importa más que el modelo: un proceso que no puede decir "esta es la tercera vez, deténgase" esconde sus propias fallas, sea una persona o un agente quien hace el trabajo.',
+            'Hay una segunda razón para contar. Cada devolución es una señal de defecto: el estándar no le dijo a quien pide qué debía incluir, o el formulario permitió algo incompleto. Si las devoluciones se cuentan y se ordenan, señalan la corrección. Si no se cuentan, simplemente desaparecen dentro del tiempo de entrega.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el recuadro de devoluciones y el andon de escritorio',
+          paragraphs: [
+            'Dibuje un recuadro en la portada de cada expediente, físico o en una nota adhesiva sobre la carpeta, con tres casillas. Cada vez que alguien devuelve el expediente por algo faltante o incorrecto, llena una casilla y escribe una palabra: lo que faltaba. Regla uno: a la tercera casilla, el expediente no se devuelve otra vez. Va al escritorio de la persona que puede decidir, con una tarjeta de color encima, que es su andon de escritorio. Regla dos: esa persona lo atiende el mismo día, decidiendo, llamando al cliente o aceptando el expediente como está y anotando por qué. Regla tres: una vez por semana, el equipo dedica quince minutos a ordenar las palabras escritas en las casillas. La palabra más frecuente es el siguiente estándar por corregir: una lista de verificación, un campo en el formulario, una línea en las instrucciones al cliente.',
+            'Dos advertencias. Tres es un punto de partida, no una ley; si casi ningún caso llega a la tercera casilla, bájelo a dos, porque la meta es hacer visibles las vueltas. Y el recuadro cuenta devoluciones, no personas: no es una tabla de quién se equivoca más, y no debe usarse así, o las marcas dejarán de escribirse. Si algún día le entrega parte del trabajo a un agente, su tope de iteraciones debería coincidir con el número que ya usa, para que agente y persona se detengan en el mismo punto y los reciba la misma persona.',
+            'Ejemplo sintético: una agencia aduanal ficticia en Heredia cuenta las devoluciones de los expedientes de importación durante cuatro semanas. De 120 expedientes, 31 se devuelven al menos una vez y 9 llegan a la tercera casilla. Las palabras se repiten: "factura", "factura", "lista de empaque", "factura". La factura comercial llega sin la descripción arancelaria que necesita la declaración. La agencia agrega una línea a la solicitud que envía a los clientes, con un ejemplo de factura correcta, y la persona de la tercera casilla llama directamente al cliente en vez de enviar otro correo. En las cuatro semanas siguientes, 14 expedientes se devuelven y 2 llegan a la tercera casilla. Después, la agencia fija el mismo tope de tres para el agente que está probando para leer facturas.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuántas veces puede devolverse un caso en su oficina antes de que alguien lo note?',
+        '¿Quién recibe un caso que ya dio tres vueltas, y qué tan rápido actúa esa persona?',
+        'Si contara sus devoluciones durante un mes, ¿qué palabra espera ver más veces?'
+      ],
+      sources: [
+        { title: 'UiPath — Ciclo de vida de productos (Agents, Maestro y Automation Suite en Linux 2.2610.0)', url: 'https://docs.uipath.com/overview/other/latest/overview/product-lifecycle' },
+        { title: 'Documentación de UiPath — Notas de versión de Agents en Automation Suite 2.2610.0', url: 'https://docs.uipath.com/agents/automation-suite/2.2610/release-notes/2-2610-0' },
+        { title: 'UiPath — UiPath Brings Enterprise Agentic AI Across All Self-Hosted Deployment Options with Automation Suite 2.2610 (diciembre 2026)', url: 'https://ir.uipath.com/news/detail/486/uipath-brings-enterprise-agentic-ai-across-all-self-hosted-deployment-options-with-automation-suite-2-2610' },
+        { title: 'Documentación de UiPath — Notas de versión de Agents, diciembre 2025 (número máximo de iteraciones)', url: 'https://docs.uipath.com/agents/automation-cloud/latest/release-notes/december-2025' },
+        { title: 'Documentación de UiPath — Notas de versión de Agents, septiembre 2026 (políticas de diseño de agentes)', url: 'https://docs.uipath.com/agents/automation-cloud/latest/release-notes/september-2026' },
+        { title: 'Lean Enterprise Institute — Léxico: Andon', url: 'https://www.lean.org/lexicon-terms/andon/' },
+        { title: 'Lean Enterprise Institute — More Crisis Control at Boeing and the FAA: lecciones de NUMMI sobre calidad incorporada', url: 'https://www.lean.org/the-lean-post/articles/more-crisis-control-at-boeing-and-the-faa-some-lessons-on-building-in-quality-from-nummi/' }
+      ]
+    }
   }
 ];
