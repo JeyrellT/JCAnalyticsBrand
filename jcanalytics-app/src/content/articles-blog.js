@@ -2935,5 +2935,108 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — More Crisis Control at Boeing and the FAA: lecciones de NUMMI sobre calidad incorporada', url: 'https://www.lean.org/the-lean-post/articles/more-crisis-control-at-boeing-and-the-faa-some-lessons-on-building-in-quality-from-nummi/' }
       ]
     }
+  },
+  {
+    id: 'agent-revocation-drill-dec-2026',
+    topic: 'operations',
+    image: '/projects/transportesluna/alertas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-09',
+    en: {
+      slug: 'how-long-to-switch-off-an-automation-run-a-shutdown-drill',
+      title: 'How long would it take you to switch off an automation that goes wrong? Write a shutdown card and time a drill',
+      summary: 'On December 7, RSA published its 2027 ID IQ Report, a survey of 2,551 security leaders in nine countries: about four in five organizations need an hour or more to fully revoke the access of a compromised AI agent, or cannot do it at all. The figure comes from large companies, but the question applies to any office with a bot, a macro or a shared password. In Six Sigma, the answer has a name: a reaction plan, written before it is needed. It can be built with a card and a stopwatch.',
+      takeaway: 'For every automation, agent or shared access in your office, fill in one card: what it touches, who owns it, the three steps to stop it and who to call. Keep the cards in one red folder. Once a month, pick a card at random, start a stopwatch and ask the owner to switch it off for real in a test window. Write down the minutes. A card that cannot be followed in fifteen minutes is the next thing to fix.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was published: most companies cannot pull the plug quickly',
+          paragraphs: [
+            'RSA, the identity security company, released its 2027 ID IQ Report on December 7, 2026. It is based on a survey of 2,551 leaders at organizations with more than 2,500 employees in nine countries, carried out between September 17 and October 17, 2026. According to the company and press coverage, about 78 % of organizations need an hour or more to fully revoke the access of a compromised AI agent, or cannot do it at all. Roughly 27 % need more than a day, and 2.2 % have no way to do it. About 41 % say an agent has already caused a security incident.',
+            'The most useful figure is the comparison: organizations that can revoke within an hour report an agent incident rate of 22 %, against 70 % for those that need more than a week. RSA itself presents this as a correlation, not proof of cause. The report also finds that only a third of organizations tie most of their agents to an identifiable human owner. Its six recommendations include knowing every agent and giving each one an owner, scoping permissions to the task, putting a named person in front of high-impact actions and making revocation fast and routine. Its blog adds that revocation should be tested the way backups are tested. Two cautions: RSA sells an agent identity product, so this is vendor research, and its sample is large companies, not SMEs. We read the report and the press release in search excerpts, because rsa.com and the newswire pages did not open from our environment.',
+            'In Costa Rica, the PYME Connect Forum of the Costa Rican Chamber of SMEs takes place today and tomorrow, December 9 and 10, with free talks on applied AI and digital transformation; Revista Summa places it at Universidad Central. We found no new dated news this month about Lean Six Sigma or continuous improvement in the country.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Six Sigma reading: the reaction plan is written before the problem',
+          paragraphs: [
+            'In DMAIC, the last phase, Control, is not only about measuring. ASQ lists reaction plans among its elements, next to mistake-proofing and long-term measurement: the control plan says what to watch and also what to do when the measure goes out of range. The point is that nobody improvises the response during the incident. Who acts, which steps and in what order were decided when everyone was calm.',
+            'Most offices that automate never write that part. The bot was set up by someone who has since left, the macro runs with the manager\'s password, the agent has access to the shared mailbox, and nobody knows exactly how to stop them without breaking something else. The RSA figures describe large companies, but the gap is the same in a small one: the time to switch something off is not set by the technology, it is set by whether someone wrote down how.',
+            'There is a second lesson in the incident comparison. A response that is practised gets faster, and a response that is never tried tends not to work on the day it is needed. That is why the control plan is not finished until someone has followed it once with a stopwatch.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the shutdown card and the monthly drill',
+          paragraphs: [
+            'Take a sheet of card for every automation, agent, scheduled macro or shared access in the office, including the accounts of people who no longer work there. Each card has six lines: name of the automation; what it touches (systems, mailboxes, bank accounts); owner, a person with a name, not a department; the three steps to stop it, written so that someone else could follow them; who to call if the owner is not available; and the date of the last drill. Keep every card in one red folder in a known place. A card that nobody can fill in is already a finding: that automation has no owner.',
+            'Once a month, pick one card at random. Agree a test window, start a stopwatch and ask the person on the card to switch the automation off for real, following only what is written. Stop the clock when it is confirmed off, for example when the bot no longer runs or the password no longer works. Write the minutes on the back of the card and switch it back on. Set a simple target, for example fifteen minutes; any card that misses it gets rewritten that week. After three months, the folder tells you which automations you can stop and which ones you only hope you can.',
+            'Synthetic example: a fictional food distributor in Alajuela fills in eleven cards. Three cannot be completed: a macro that sends price lists, a bot that downloads bank statements and a former accountant\'s account that still receives supplier invoices. In the first drill, stopping the statement bot takes 52 minutes, because the password was only in the head of someone on holiday. The distributor names an owner for each card, moves the bot to its own account and closes the old one. In the third month, the same drill takes 9 minutes.'
+          ]
+        }
+      ],
+      discussion: [
+        'If an automation in your office started sending wrong emails right now, who would switch it off, and how?',
+        'How many automations or shared accesses in your office have no named owner?',
+        'When was the last time anyone actually tried to stop one of them on purpose?'
+      ],
+      sources: [
+        { title: 'RSA — 2027 RSA ID IQ Report: AI Agent Security Risks', url: 'https://www.rsa.com/resources/reports/id-iq/' },
+        { title: 'RSA — Every AI Agent Needs an Owner: What 2,551 Security Leaders Told Us About Agent Risk', url: 'https://www.rsa.com/resources/blog/zero-trust/ai-agent-security-risks-2027-rsa-id-iq-report/' },
+        { title: 'Business Wire — RSA Research: Nearly 80% of Organizations Need More than an Hour to Stop a Compromised Agent (December 7, 2026)', url: 'https://www.morningstar.com/news/business-wire/20261207202597/rsa-research-nearly-80-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent' },
+        { title: 'ASQ — DMAIC Process: Define, Measure, Analyze, Improve, Control', url: 'https://asq.org/quality-resources/dmaic' },
+        { title: 'ASQ — Quality Planning and Control Plans', url: 'https://asq.org/quality-resources/quality-plans' },
+        { title: 'Revista Summa — Costa Rican Chamber of SMEs to offer two days of free talks on innovation, AI and public procurement', url: 'https://revistasumma.com/camara-costarricense-de-pymes-ofrecera-dos-dias-completos-de-charlas-gratuitas-sobre-innovacion-ia-y-licitaciones-con-miras-al-2027/' }
+      ]
+    },
+    es: {
+      slug: 'cuanto-tarda-en-apagar-una-automatizacion-simulacro',
+      title: '¿Cuánto tardaría en apagar una automatización que se descontrola? Escriba una tarjeta de apagado y cronometre un simulacro',
+      summary: 'El 7 de diciembre, RSA publicó su informe ID IQ 2027, una encuesta a 2.551 líderes de seguridad en nueve países: cerca de cuatro de cada cinco organizaciones necesitan una hora o más para revocar por completo los accesos de un agente de IA comprometido, o no pueden hacerlo. La cifra viene de empresas grandes, pero la pregunta aplica a cualquier oficina con un robot, una macro o una contraseña compartida. En Six Sigma, la respuesta tiene nombre: un plan de reacción, escrito antes de necesitarlo. Se arma con una tarjeta y un cronómetro.',
+      takeaway: 'Por cada automatización, agente o acceso compartido de su oficina, llene una tarjeta: qué toca, quién es responsable, los tres pasos para detenerlo y a quién llamar. Guarde todas las tarjetas en una carpeta roja. Una vez al mes, saque una tarjeta al azar, active un cronómetro y pídale a la persona responsable que la apague de verdad en una ventana de prueba. Anote los minutos. Una tarjeta que no se puede seguir en quince minutos es lo próximo por corregir.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se publicó: la mayoría de las empresas no puede desconectar rápido',
+          paragraphs: [
+            'RSA, empresa de seguridad de identidades, publicó el 7 de diciembre de 2026 su informe ID IQ 2027. Se basa en una encuesta a 2.551 líderes de organizaciones con más de 2.500 empleados en nueve países, realizada entre el 17 de septiembre y el 17 de octubre de 2026. Según la empresa y la cobertura de prensa, cerca del 78 % de las organizaciones necesita una hora o más para revocar por completo los accesos de un agente de IA comprometido, o no puede hacerlo. Alrededor del 27 % necesita más de un día y el 2,2 % no tiene forma de hacerlo. Cerca del 41 % dice que un agente ya causó un incidente de seguridad.',
+            'La cifra más útil es la comparación: las organizaciones que revocan en menos de una hora reportan una tasa de incidentes con agentes del 22 %, frente al 70 % de las que necesitan más de una semana. La propia RSA lo presenta como una correlación, no como prueba de causa. El informe también encuentra que solo un tercio de las organizaciones asocia la mayoría de sus agentes a una persona responsable identificable. Sus seis recomendaciones incluyen conocer cada agente y darle un responsable, limitar los permisos a la tarea, poner a una persona con nombre frente a las acciones de alto impacto y hacer que la revocación sea rápida y rutinaria. Su blog agrega que la revocación debe probarse como se prueban los respaldos. Dos advertencias: RSA vende un producto de identidad para agentes, así que es un estudio de proveedor, y su muestra son empresas grandes, no pymes. Leímos el informe y el comunicado en extractos de búsqueda, porque rsa.com y las páginas del servicio de noticias no abrieron desde nuestro entorno.',
+            'En Costa Rica, el PYME Connect Forum de la Cámara Costarricense de PYMES se realiza hoy y mañana, 9 y 10 de diciembre, con charlas gratuitas sobre IA aplicada y transformación digital; Revista Summa lo ubica en la Universidad Central. No encontramos noticias nuevas con fecha de este mes sobre Lean Six Sigma o mejora continua en el país.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Six Sigma: el plan de reacción se escribe antes del problema',
+          paragraphs: [
+            'En DMAIC, la última fase, Controlar, no es solo medir. ASQ incluye los planes de reacción entre sus elementos, junto a la prevención de errores y la medición de largo plazo: el plan de control dice qué vigilar y también qué hacer cuando la medida sale del rango. La idea es que nadie improvise la respuesta durante el incidente. Quién actúa, qué pasos y en qué orden se decidió cuando todo el mundo estaba tranquilo.',
+            'La mayoría de las oficinas que automatizan nunca escriben esa parte. El robot lo configuró alguien que ya se fue, la macro corre con la contraseña de la gerencia, el agente tiene acceso al buzón compartido, y nadie sabe exactamente cómo detenerlos sin romper otra cosa. Las cifras de RSA describen empresas grandes, pero el vacío es el mismo en una pequeña: el tiempo para apagar algo no lo fija la tecnología, lo fija si alguien escribió cómo hacerlo.',
+            'Hay una segunda lección en la comparación de incidentes. Una respuesta que se practica se vuelve más rápida, y una respuesta que nunca se probó suele fallar el día que se necesita. Por eso el plan de control no está terminado hasta que alguien lo siguió una vez con cronómetro en mano.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la tarjeta de apagado y el simulacro mensual',
+          paragraphs: [
+            'Tome una cartulina por cada automatización, agente, macro programada o acceso compartido de la oficina, incluidas las cuentas de personas que ya no trabajan ahí. Cada tarjeta tiene seis líneas: nombre de la automatización; qué toca (sistemas, buzones, cuentas bancarias); responsable, una persona con nombre, no un departamento; los tres pasos para detenerla, escritos de modo que otra persona pueda seguirlos; a quién llamar si el responsable no está; y la fecha del último simulacro. Guarde todas las tarjetas en una carpeta roja, en un lugar conocido. Una tarjeta que nadie puede llenar ya es un hallazgo: esa automatización no tiene responsable.',
+            'Una vez al mes, saque una tarjeta al azar. Acuerden una ventana de prueba, active un cronómetro y pídale a la persona de la tarjeta que apague la automatización de verdad, siguiendo solo lo que está escrito. Detenga el reloj cuando se confirme que está apagada, por ejemplo cuando el robot ya no corre o la contraseña ya no funciona. Anote los minutos al reverso de la tarjeta y vuelva a encenderla. Fije una meta sencilla, por ejemplo quince minutos; toda tarjeta que no la cumpla se reescribe esa semana. Después de tres meses, la carpeta le dice qué automatizaciones puede detener y cuáles solo espera poder detener.',
+            'Ejemplo sintético: una distribuidora de alimentos ficticia en Alajuela llena once tarjetas. Tres no se pueden completar: una macro que envía listas de precios, un robot que descarga estados de cuenta bancarios y la cuenta de un contador que ya se fue y que todavía recibe facturas de proveedores. En el primer simulacro, detener el robot de estados de cuenta toma 52 minutos, porque la contraseña solo estaba en la cabeza de alguien que estaba de vacaciones. La distribuidora nombra un responsable para cada tarjeta, pasa el robot a una cuenta propia y cierra la cuenta vieja. En el tercer mes, el mismo simulacro toma 9 minutos.'
+          ]
+        }
+      ],
+      discussion: [
+        'Si una automatización de su oficina empezara a enviar correos equivocados ahora mismo, ¿quién la apagaría, y cómo?',
+        '¿Cuántas automatizaciones o accesos compartidos de su oficina no tienen una persona responsable con nombre?',
+        '¿Cuándo fue la última vez que alguien intentó detener una de ellas a propósito?'
+      ],
+      sources: [
+        { title: 'RSA — 2027 RSA ID IQ Report: AI Agent Security Risks', url: 'https://www.rsa.com/resources/reports/id-iq/' },
+        { title: 'RSA — Every AI Agent Needs an Owner: What 2,551 Security Leaders Told Us About Agent Risk', url: 'https://www.rsa.com/resources/blog/zero-trust/ai-agent-security-risks-2027-rsa-id-iq-report/' },
+        { title: 'Business Wire — RSA Research: Nearly 80% of Organizations Need More than an Hour to Stop a Compromised Agent (7 de diciembre de 2026)', url: 'https://www.morningstar.com/news/business-wire/20261207202597/rsa-research-nearly-80-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent' },
+        { title: 'ASQ — Proceso DMAIC: definir, medir, analizar, mejorar, controlar', url: 'https://asq.org/quality-resources/dmaic' },
+        { title: 'ASQ — Planificación de la calidad y planes de control', url: 'https://asq.org/quality-resources/quality-plans' },
+        { title: 'Revista Summa — Cámara Costarricense de PYMES ofrecerá dos días completos de charlas gratuitas sobre innovación, IA y licitaciones con miras al 2027', url: 'https://revistasumma.com/camara-costarricense-de-pymes-ofrecera-dos-dias-completos-de-charlas-gratuitas-sobre-innovacion-ia-y-licitaciones-con-miras-al-2027/' }
+      ]
+    }
   }
 ];
