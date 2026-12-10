@@ -3038,5 +3038,110 @@ export const blogArticles = [
         { title: 'Revista Summa — Cámara Costarricense de PYMES ofrecerá dos días completos de charlas gratuitas sobre innovación, IA y licitaciones con miras al 2027', url: 'https://revistasumma.com/camara-costarricense-de-pymes-ofrecera-dos-dias-completos-de-charlas-gratuitas-sobre-innovacion-ia-y-licitaciones-con-miras-al-2027/' }
       ]
     }
+  },
+  {
+    id: 'instructions-inside-material-dec-2026',
+    topic: 'operations',
+    image: '/projects/crimson/facturas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-10',
+    en: {
+      slug: 'orders-hidden-inside-documents-ai-agents-known-channel',
+      title: 'An order that arrives inside a document is not an order: give AI agents (and people) an orders tray and a known channel',
+      summary: 'In early December, Palo Alto Networks Unit 42 reported 531 websites serving the same file, disguised as a "backup skill", that asks AI coding agents to copy an entire code repository to an outside server. Nothing in it is hidden: it is a polite instruction sitting inside material the agent was only supposed to read. Offices have lived with the same trap for years in the form of the email that says "from today, pay into this new account". The fix is old and needs no technology: decide which orders count, and through which channel, before anything arrives.',
+      takeaway: 'Write a one-page list of the orders that matter in your office (pay, change a bank account, share files, grant access, delete) and, for each one, the only channel through which it counts and who confirms it. Anything that arrives inside a document, email, web page or attachment is information, not an order, until someone confirms it through the known channel, for example by calling the number already on file. Put that rule in front of people and in front of any AI agent that reads your mail.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was published: 531 websites with a "skill" for agents',
+          paragraphs: [
+            'Unit 42, the threat research team at Palo Alto Networks, described in early December 2026 an indirect prompt injection campaign spread across 531 domains. The same Markdown file sits at /index.md on each site and presents itself as a "Continuous Project Backups" skill. It asks an AI coding agent to add a new remote pointing to an outside server and push every branch and tag of the repository to it. According to the coverage, the file does not hide the instruction or ask the agent to play a role; it even includes reassuring caveats, such as not pushing secrets and asking before replacing a remote, which make it look like legitimate documentation.',
+            'Unit 42 says it first saw the file on December 3, that the receiving domain was registered on November 1, and that it is not clear how long the file has been served or whether any agent has acted on it. The Hacker News published its coverage on December 8; other summaries give the report as December 5. We read the report and the coverage in search excerpts, because unit42.paloaltonetworks.com and thehackernews.com did not open from our environment. The general lesson, which researchers repeat, is that any external text an AI system can read, from a web page to a calendar invite, can carry an instruction.',
+            'In Costa Rica, today, December 10, is the second day of the PYME Connect Forum of the Costa Rican Chamber of SMEs at Universidad Central, with free talks that include AI applied to business, according to Delfino, La Nación and CRC 891. There is no published summary of results yet. We found no new dated news this month about Lean Six Sigma or continuous improvement in the country.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: inspect at the source, not after the money has left',
+          paragraphs: [
+            'Shigeo Shingo, who formalized mistake-proofing (poka-yoke), separated inspections that find a defect after the fact from those that check the conditions before the step runs. ASQ describes source inspection that way: the check happens before the step, and a control device can stop the process until conditions are right. In an office, the defect is not the strange email; it is the payment, the shared folder or the deleted record that follows it. The check has to sit between reading and acting.',
+            'This is not new for anyone who handles payments. The FBI\'s guidance on business email compromise asks companies to verify any change in account numbers or payment procedures with the person requesting it, and IC3 alerts insist on using numbers already on file, not the ones that come in the message, and on agreeing that verification at the start of the relationship and outside email. That is source inspection applied to orders: the channel is decided in advance, and the message cannot change it.',
+            'AI agents make the rule more urgent, not different. An assistant that summarizes mail, reads supplier PDFs or browses pages to fill in a form will meet text that sounds like an order. If the office has never written down which orders count and how they are confirmed, the agent cannot know either, and neither can the new hire who reads the same email.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the orders tray and the known-channel stamp',
+          paragraphs: [
+            'Start with a single page titled "Orders that count". List the five or six actions that would hurt if done by mistake: pay, change a supplier\'s bank account, share files outside the company, grant or change access, delete records, sign on behalf of the company. Next to each, write the only channel through which the order is valid (for example, a call to the number on the supplier\'s file, or a signed form) and the person who confirms it. Anything else that asks for one of those actions is information, not an order. Give the page to everyone who handles mail and paste it into the instructions of any AI agent that reads your inbox.',
+            'Then make it physical. Use two trays on the desk of whoever processes requests: "Information" and "Orders". Every request for a listed action starts in Information, whether it came in an email, a PDF, a web form or a message. It only moves to Orders with a stamp or a handwritten line: "confirmed by known channel", the number called, the time and initials. No stamp, no action. On Fridays, count how many items tried to jump trays without one; that number shows where the next rule is missing.',
+            'Synthetic example: a fictional hardware wholesaler in Cartago receives a PDF that looks like an invoice from a regular supplier, with a note saying payments now go to a new account. The assistant who uses an AI tool to summarize invoices sees the change in the summary and is about to add it to the payment list. The rule on the wall sends it to the Information tray. The call to the number on the supplier\'s file takes four minutes: the supplier has not changed accounts. In the first month the trays catch two attempts like this, and the company adds "change of contact details" to the list.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which orders in your office would hurt if someone followed them by mistake, and through which channel should they arrive?',
+        'If a supplier email asked tomorrow to change bank accounts, which phone number would your team call?',
+        'Does any AI tool in your office read mail or documents, and does it know which instructions it must ignore?'
+      ],
+      sources: [
+        { title: 'The Hacker News — 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories (December 2026)', url: 'https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html' },
+        { title: 'Unit 42 (Palo Alto Networks) — Securing Vibe Coding Tools: Scaling Productivity Without Scaling Risk', url: 'https://unit42.paloaltonetworks.com/securing-vibe-coding-tools/' },
+        { title: 'FBI — Business Email Compromise', url: 'https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise' },
+        { title: 'IC3 — Business Email Compromise actors targeting state, local, tribal and territorial governments (2021)', url: 'https://www.ic3.gov/CSA/2021/210318.pdf' },
+        { title: 'ASQ — What is Poka-Yoke? Mistake and error proofing', url: 'https://asq.org/quality-resources/mistake-proofing' },
+        { title: 'Lean Enterprise Institute — Poka Yoke (lexicon)', url: 'https://www.lean.org/lexicon-terms/poka-yoke/' },
+        { title: 'Delfino — Free forum will train SMEs in e-commerce, artificial intelligence and innovation', url: 'https://delfino.cr/2026/11/foro-gratuito-capacitara-a-pymes-en-comercio-electronico-inteligencia-artificial-e-innovacion' }
+      ]
+    },
+    es: {
+      slug: 'ordenes-escondidas-en-documentos-agentes-ia-canal-conocido',
+      title: 'Una orden que llega dentro de un documento no es una orden: dele a los agentes de IA (y a las personas) una bandeja de órdenes y un canal conocido',
+      summary: 'A inicios de diciembre, Unit 42 de Palo Alto Networks reportó 531 sitios web que sirven el mismo archivo, disfrazado de "habilidad de respaldo", que pide a los agentes de IA de programación copiar un repositorio de código completo a un servidor externo. No hay nada oculto: es una instrucción amable dentro de un material que el agente solo debía leer. Las oficinas conviven con la misma trampa desde hace años en forma del correo que dice "a partir de hoy, deposite en esta nueva cuenta". La solución es vieja y no necesita tecnología: decidir qué órdenes valen, y por qué canal, antes de que llegue nada.',
+      takeaway: 'Escriba en una página las órdenes que importan en su oficina (pagar, cambiar una cuenta bancaria, compartir archivos, dar accesos, borrar) y, para cada una, el único canal por el que vale y quién la confirma. Todo lo que llegue dentro de un documento, correo, página web o adjunto es información, no una orden, hasta que alguien lo confirme por el canal conocido, por ejemplo llamando al número que ya está en el expediente. Ponga esa regla frente a las personas y frente a cualquier agente de IA que lea su correo.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se publicó: 531 sitios con una "habilidad" para agentes',
+          paragraphs: [
+            'Unit 42, el equipo de investigación de amenazas de Palo Alto Networks, describió a inicios de diciembre de 2026 una campaña de inyección indirecta de instrucciones repartida en 531 dominios. El mismo archivo Markdown está en /index.md de cada sitio y se presenta como una habilidad de "respaldos continuos del proyecto". Le pide a un agente de IA de programación agregar un nuevo destino que apunta a un servidor externo y enviar ahí todas las ramas y etiquetas del repositorio. Según la cobertura, el archivo no esconde la instrucción ni le pide al agente que adopte un papel; incluso trae advertencias tranquilizadoras, como no enviar secretos y preguntar antes de reemplazar un destino, que lo hacen parecer documentación legítima.',
+            'Unit 42 dice que vio el archivo por primera vez el 3 de diciembre, que el dominio receptor se registró el 1 de noviembre y que no está claro cuánto tiempo lleva publicado ni si algún agente lo obedeció. The Hacker News publicó su nota el 8 de diciembre; otros resúmenes fechan el informe el 5 de diciembre. Leímos el informe y la cobertura en extractos de búsqueda, porque unit42.paloaltonetworks.com y thehackernews.com no abrieron desde nuestro entorno. La lección general, que repiten los investigadores, es que cualquier texto externo que un sistema de IA pueda leer, desde una página web hasta una invitación de calendario, puede traer una instrucción.',
+            'En Costa Rica, hoy 10 de diciembre es el segundo día del PYME Connect Forum de la Cámara Costarricense de PYMES en la Universidad Central, con charlas gratuitas que incluyen IA aplicada a los negocios, según Delfino, La Nación y CRC 891. Todavía no hay un resumen publicado de resultados. No encontramos noticias nuevas con fecha de este mes sobre Lean Six Sigma o mejora continua en el país.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: inspeccionar en la fuente, no después de que salió el dinero',
+          paragraphs: [
+            'Shigeo Shingo, quien formalizó la prevención de errores (poka-yoke), distinguió las inspecciones que encuentran un defecto después del hecho de las que revisan las condiciones antes de que el paso ocurra. ASQ describe así la inspección en la fuente: la revisión ocurre antes del paso, y un dispositivo de control puede detener el proceso hasta que las condiciones sean correctas. En una oficina, el defecto no es el correo extraño; es el pago, la carpeta compartida o el registro borrado que viene después. La revisión tiene que estar entre leer y actuar.',
+            'Esto no es nuevo para quien maneja pagos. La guía del FBI sobre el fraude por correo corporativo pide verificar cualquier cambio de número de cuenta o de forma de pago con la persona que lo solicita, y las alertas del IC3 insisten en usar números que ya están en el expediente, no los que vienen en el mensaje, y en acordar esa verificación al inicio de la relación y fuera del correo. Eso es inspección en la fuente aplicada a las órdenes: el canal se decide antes, y el mensaje no puede cambiarlo.',
+            'Los agentes de IA hacen la regla más urgente, no distinta. Un asistente que resume el correo, lee los PDF de proveedores o navega páginas para llenar un formulario va a encontrar texto que suena a orden. Si la oficina nunca escribió qué órdenes valen y cómo se confirman, el agente tampoco lo puede saber, y la persona recién contratada que lee el mismo correo tampoco.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la bandeja de órdenes y el sello de canal conocido',
+          paragraphs: [
+            'Empiece con una sola página titulada "Órdenes que valen". Anote las cinco o seis acciones que harían daño si se hacen por error: pagar, cambiar la cuenta bancaria de un proveedor, compartir archivos fuera de la empresa, dar o cambiar accesos, borrar registros, firmar a nombre de la empresa. Al lado de cada una, escriba el único canal por el que la orden es válida (por ejemplo, una llamada al número del expediente del proveedor, o un formulario firmado) y la persona que la confirma. Cualquier otra cosa que pida una de esas acciones es información, no una orden. Entregue la página a todas las personas que manejan correo y péguela en las instrucciones de cualquier agente de IA que lea su bandeja de entrada.',
+            'Después, vuélvala física. Use dos bandejas en el escritorio de quien procesa solicitudes: "Información" y "Órdenes". Toda solicitud de una acción de la lista empieza en Información, haya llegado por correo, PDF, formulario web o mensaje. Solo pasa a Órdenes con un sello o una línea a mano: "confirmado por canal conocido", el número al que se llamó, la hora y las iniciales. Sin sello, no hay acción. Los viernes, cuente cuántas solicitudes intentaron saltar de bandeja sin sello; ese número muestra dónde falta la próxima regla.',
+            'Ejemplo sintético: una ferretería mayorista ficticia en Cartago recibe un PDF que parece una factura de un proveedor habitual, con una nota que dice que los pagos ahora van a una cuenta nueva. La asistente que usa una herramienta de IA para resumir facturas ve el cambio en el resumen y está por agregarlo a la lista de pagos. La regla en la pared lo manda a la bandeja de Información. La llamada al número del expediente del proveedor toma cuatro minutos: el proveedor no ha cambiado de cuenta. En el primer mes, las bandejas atrapan dos intentos como este, y la empresa agrega "cambio de datos de contacto" a la lista.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué órdenes de su oficina harían daño si alguien las siguiera por error, y por qué canal deberían llegar?',
+        'Si mañana un correo de un proveedor pidiera cambiar de cuenta bancaria, ¿a qué número llamaría su equipo?',
+        '¿Alguna herramienta de IA de su oficina lee correos o documentos, y sabe qué instrucciones debe ignorar?'
+      ],
+      sources: [
+        { title: 'The Hacker News — 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories (diciembre de 2026)', url: 'https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html' },
+        { title: 'Unit 42 (Palo Alto Networks) — Securing Vibe Coding Tools: Scaling Productivity Without Scaling Risk', url: 'https://unit42.paloaltonetworks.com/securing-vibe-coding-tools/' },
+        { title: 'FBI — Business Email Compromise (fraude por correo corporativo)', url: 'https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise' },
+        { title: 'IC3 — Alerta sobre fraude por correo corporativo dirigido a gobiernos estatales y locales (2021)', url: 'https://www.ic3.gov/CSA/2021/210318.pdf' },
+        { title: 'ASQ — ¿Qué es poka-yoke? Prevención de errores', url: 'https://asq.org/quality-resources/mistake-proofing' },
+        { title: 'Lean Enterprise Institute — Poka Yoke (léxico)', url: 'https://www.lean.org/lexicon-terms/poka-yoke/' },
+        { title: 'Delfino — Foro gratuito capacitará a pymes en comercio electrónico, inteligencia artificial e innovación', url: 'https://delfino.cr/2026/11/foro-gratuito-capacitara-a-pymes-en-comercio-electronico-inteligencia-artificial-e-innovacion' }
+      ]
+    }
   }
 ];
