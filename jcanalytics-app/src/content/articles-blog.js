@@ -3143,5 +3143,114 @@ export const blogArticles = [
         { title: 'Delfino — Foro gratuito capacitará a pymes en comercio electrónico, inteligencia artificial e innovación', url: 'https://delfino.cr/2026/11/foro-gratuito-capacitara-a-pymes-en-comercio-electronico-inteligencia-artificial-e-innovacion' }
       ]
     }
+  },
+  {
+    id: 'new-coworker-instructions-dec-2026',
+    topic: 'operations',
+    image: '/projects/caviq/rrhh-desktop.webp',
+    minutes: 5,
+    published: '2026-12-11',
+    en: {
+      slug: 'ai-coworkers-start-with-zero-access-write-the-job-breakdown-first',
+      title: 'Your next coworker may be an AI agent with its own email. Before hiring it, write the job breakdown sheet you never wrote for people',
+      summary: 'On December 9, Google began rolling out its Gemini agent for business worldwide and introduced "minis" in preview: coworker agents that, in their team version, get their own email address, Drive and calendar, and start with zero access to private data. That last detail is the useful one. Any new coworker, human or not, starts with nothing and learns from the instructions it is given. Most small offices have never written those instructions down. A 1940s sheet with three columns does it on paper.',
+      takeaway: 'Pick one task you would like to hand over (to a new hire or to an agent). Write it on a sheet with three columns: important steps (what), key points (how) and reasons (why). Then give the sheet to someone who has never done the task and watch, without helping. Every question they ask is a missing line. When the sheet survives that test, it is ready to become the instructions of an agent.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was announced: coworker agents with their own account',
+          paragraphs: [
+            'In a post on December 9, 2026, Sundar Pichai announced that Google is bringing the Gemini agent for business to companies worldwide, working inside Gmail, Sheets and other Workspace apps. Alongside it, Google introduced "minis" in preview: specialized agents defined in natural language. According to Google\'s Workspace blog, personal minis run under the user\'s own credentials and only reach what the user grants them, while each team mini gets its own verified account, an email address on an agents subdomain of the company, Drive storage, calendar and a cloud computer, and always starts with zero access to private data. Administrators manage minis and their designated managers from a single console, and creating team minis is off by default for enterprise organizations.',
+            'TechCrunch covered the launch the same day, quoting a Google executive who described the separate email and Drive as a way to work with minis "like a human teammate". Pichai also said administrators can add models from other providers inside the agent. Pricing for minis was not published in the posts we saw, and secondary coverage says existing customers will receive the agent over the coming weeks. We read the Google posts in search excerpts, because blog.google did not open from our environment. Google\'s guidance for building agents in Gemini Enterprise asks for detailed instructions with explicit limits, because boundaries make the results more predictable.',
+            'In Costa Rica, a Universidad Fidélitas blog entry dated December 2 describes continuous improvement in local plants as short indicator meetings, visible boards and kaizen events; we saw it in search excerpts only. The PYME Connect Forum of the Costa Rican Chamber of SMEs closed yesterday and has not published results yet; sources still differ on the venue (Universidad Central in most news, Universidad Fidélitas on the organizer\'s page). We found no other dated news this month about Lean Six Sigma in the country.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: if the worker has not learned, the instructor has not taught',
+          paragraphs: [
+            'Training Within Industry (TWI), the United States program of the 1940s that later shaped Toyota\'s way of training, left a simple tool: the job breakdown sheet. The Lean Enterprise Institute publishes the template with three columns. Important steps say what to do. Key points say how: anything that makes or breaks the job, could injure the worker or makes the work easier. Reasons explain why each key point matters. The TWI card adds that safety is always a key point, and LEI notes that the sheet is a teaching tool, not a full record of every detail of the method.',
+            'The program\'s motto, cited by the TWI Institute, was "if the worker hasn\'t learned, the instructor hasn\'t taught." It applies word for word to an AI agent. When an agent sends the wrong quote, the first question is not which model it runs, but what it was told: whether the instructions said which price list to use, what to check before sending and why. Natural-language instructions are, in practice, a job breakdown sheet that someone has to write.',
+            'The zero-access start also has a Lean reading. A new person in an office does not receive every key on day one; they get the ones the job needs, once someone has shown them the job. Writing the breakdown first tells you which accesses the task really requires, before anyone, human or agent, asks for them.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the three-column sheet and the newcomer test',
+          paragraphs: [
+            'Choose one repeated task that takes between ten minutes and an hour, such as preparing a quote, registering a supplier invoice or answering a stock inquiry. On a sheet of paper, draw three columns: "Step", "Key point" and "Why". Write the steps as short verbs, no more than eight or ten. Then, for each step, add only the key points: the detail that, if missed, ruins the result, the check that avoids a mistake, the trick that saves time. Next to each key point, the reason in one line. Leave out what anyone would do anyway.',
+            'Then run the newcomer test. Give the sheet to a colleague who has never done the task, ask them to do it with a real or practice case, and watch without speaking. Write down every moment they stop, ask or guess. Each one is a missing key point or a step that was obvious only to the author. Fix the sheet and repeat with another person until someone completes the task without asking. Only then list, in the margin, the files, folders and systems the task actually touched: that is the access list for whoever takes it over.',
+            'Synthetic example: a fictional office-supply distributor in Heredia wants an assistant agent to prepare quotes. The sales lead writes the sheet in twenty minutes: seven steps. In the newcomer test, the warehouse clerk stops three times: which price list applies to schools, whether to include transport to Guanacaste, and when to ask for a deposit. None of the three was written down; they lived in the sales lead\'s head. After the second test, the sheet has eleven key points and a margin with two folders and one spreadsheet. That sheet becomes the agent\'s instructions, and the new salesperson who starts in January receives the same one.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which task in your office would you hand over tomorrow, and who could explain it without being there?',
+        'How many of its key points live only in one person\'s head?',
+        'If an AI agent made a mistake on that task, could you show the instructions it was given?'
+      ],
+      sources: [
+        { title: 'Google — Bringing the Gemini agent to businesses everywhere (Sundar Pichai, December 2026)', url: 'https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/' },
+        { title: 'Google Workspace Blog — Introducing the Gemini agent and minis in Google Workspace', url: 'https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace' },
+        { title: 'TechCrunch — Google launches Gemini minis, assistants meant to help you with work (December 9, 2026)', url: 'https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/' },
+        { title: 'Google — Create and manage agents using Agent Designer (Gemini Enterprise)', url: 'https://support.google.com/g/answer/16540723?hl=en' },
+        { title: 'Lean Enterprise Institute — Training Within Industry (lexicon)', url: 'https://www.lean.org/lexicon-terms/training-within-industry-twi/' },
+        { title: 'Lean Enterprise Institute — Job Breakdown Sheet (template)', url: 'https://www.lean.org/wp-content/uploads/2021/01/Template-of-Job-Breakdown-Sheet.pdf' },
+        { title: 'Lean Enterprise Institute — TWI Job Instruction card', url: 'https://www.lean.org/wp-content/uploads/2021/01/TWI-Job-Instruction-Card.pdf' },
+        { title: 'TWI Institute — How TWI Job Instruction removes learning barriers', url: 'https://www.twi-institute.com/twi-job-instruction-removes-barriers/' },
+        { title: 'Universidad Fidélitas — Lean manufacturing, Six Sigma and continuous improvement (blog)', url: 'https://ufidelitas.ac.cr/blog/ingenierias/ingenieria-de-procesos-industriales/lean-manufacturing-six-sigma-mejora-continua' }
+      ]
+    },
+    es: {
+      slug: 'companeros-ia-empiezan-sin-accesos-escriba-la-hoja-de-desglose',
+      title: 'Su próximo compañero puede ser un agente de IA con correo propio. Antes de contratarlo, escriba la hoja de desglose que nunca escribió para las personas',
+      summary: 'El 9 de diciembre, Google empezó a llevar su agente Gemini para empresas a todo el mundo y presentó en vista previa los "minis": agentes compañeros que, en su versión de equipo, reciben correo, Drive y calendario propios, y empiezan sin ningún acceso a datos privados. Ese último detalle es el útil. Todo compañero nuevo, humano o no, empieza sin nada y aprende de las instrucciones que le dan. La mayoría de las oficinas pequeñas nunca escribió esas instrucciones. Una hoja de los años cuarenta, con tres columnas, lo resuelve en papel.',
+      takeaway: 'Elija una tarea que le gustaría delegar (a una persona nueva o a un agente). Escríbala en una hoja de tres columnas: pasos importantes (qué), puntos clave (cómo) y razones (por qué). Luego entréguela a alguien que nunca ha hecho la tarea y observe, sin ayudar. Cada pregunta que haga es una línea que falta. Cuando la hoja pase esa prueba, está lista para convertirse en las instrucciones de un agente.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se anunció: agentes compañeros con cuenta propia',
+          paragraphs: [
+            'En una publicación del 9 de diciembre de 2026, Sundar Pichai anunció que Google lleva el agente Gemini para empresas a compañías de todo el mundo, trabajando dentro de Gmail, Sheets y otras aplicaciones de Workspace. Junto con él, Google presentó en vista previa los "minis": agentes especializados que se definen en lenguaje natural. Según el blog de Workspace, los minis personales funcionan con las credenciales del propio usuario y solo llegan a lo que el usuario les concede, mientras que cada mini de equipo recibe su propia cuenta verificada, una dirección de correo en un subdominio de agentes de la empresa, almacenamiento en Drive, calendario y una computadora en la nube, y siempre empieza sin ningún acceso a datos privados. Los administradores gestionan los minis y a sus responsables designados desde una sola consola, y la creación de minis de equipo viene desactivada por defecto en organizaciones empresariales.',
+            'TechCrunch cubrió el lanzamiento el mismo día y citó a un ejecutivo de Google que describió el correo y el Drive separados como una forma de trabajar con los minis "como con un compañero humano". Pichai también dijo que los administradores pueden agregar modelos de otros proveedores dentro del agente. Las publicaciones que vimos no dan precio para los minis, y la cobertura secundaria indica que los clientes actuales recibirán el agente en las próximas semanas. Leímos las publicaciones de Google en extractos de búsqueda, porque blog.google no abrió desde nuestro entorno. La guía de Google para crear agentes en Gemini Enterprise pide instrucciones detalladas con límites explícitos, porque los límites hacen los resultados más predecibles.',
+            'En Costa Rica, una entrada del blog de la Universidad Fidélitas fechada el 2 de diciembre describe la mejora continua en plantas locales como reuniones cortas de indicadores, tableros visibles y eventos kaizen; la vimos solo en extractos de búsqueda. El PYME Connect Forum de la Cámara Costarricense de PYMES cerró ayer y todavía no publica resultados; las fuentes siguen difiriendo sobre la sede (Universidad Central en la mayoría de las notas, Universidad Fidélitas en la página del organizador). No encontramos otras noticias con fecha de este mes sobre Lean Six Sigma en el país.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: si la persona no aprendió, el instructor no enseñó',
+          paragraphs: [
+            'Training Within Industry (TWI), el programa estadounidense de los años cuarenta que después influyó en la forma de entrenar de Toyota, dejó una herramienta sencilla: la hoja de desglose del trabajo. El Lean Enterprise Institute publica la plantilla con tres columnas. Los pasos importantes dicen qué hacer. Los puntos clave dicen cómo: todo lo que hace o deshace el trabajo, podría lastimar a quien lo hace o lo vuelve más fácil. Las razones explican por qué importa cada punto clave. La tarjeta de TWI agrega que la seguridad siempre es un punto clave, y LEI aclara que la hoja es una herramienta para enseñar, no un registro completo de cada detalle del método.',
+            'El lema del programa, que cita el TWI Institute, era "si la persona no ha aprendido, el instructor no ha enseñado". Se aplica palabra por palabra a un agente de IA. Cuando un agente manda una cotización equivocada, la primera pregunta no es qué modelo usa, sino qué se le dijo: si las instrucciones decían qué lista de precios usar, qué revisar antes de enviar y por qué. Las instrucciones en lenguaje natural son, en la práctica, una hoja de desglose que alguien tiene que escribir.',
+            'Empezar sin accesos también tiene una lectura Lean. Una persona nueva en una oficina no recibe todas las llaves el primer día; recibe las que el trabajo necesita, después de que alguien le mostró el trabajo. Escribir primero el desglose le dice qué accesos requiere de verdad la tarea, antes de que alguien, persona o agente, los pida.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la hoja de tres columnas y la prueba del recién llegado',
+          paragraphs: [
+            'Elija una tarea repetida que tome entre diez minutos y una hora, como preparar una cotización, registrar una factura de proveedor o responder una consulta de inventario. En una hoja de papel, dibuje tres columnas: "Paso", "Punto clave" y "Por qué". Escriba los pasos como verbos cortos, no más de ocho o diez. Después, para cada paso, agregue solo los puntos clave: el detalle que, si se omite, arruina el resultado; la revisión que evita un error; el truco que ahorra tiempo. Al lado de cada punto clave, la razón en una línea. Deje fuera lo que cualquiera haría de todos modos.',
+            'Luego haga la prueba del recién llegado. Entregue la hoja a un compañero que nunca ha hecho la tarea, pídale que la haga con un caso real o de práctica y observe sin hablar. Anote cada momento en que se detiene, pregunta o adivina. Cada uno es un punto clave que falta o un paso que solo era obvio para quien lo escribió. Corrija la hoja y repita con otra persona hasta que alguien termine la tarea sin preguntar. Solo entonces anote en el margen los archivos, carpetas y sistemas que la tarea tocó de verdad: esa es la lista de accesos para quien la reciba.',
+            'Ejemplo sintético: una distribuidora ficticia de suministros de oficina en Heredia quiere que un agente asistente prepare cotizaciones. La jefa de ventas escribe la hoja en veinte minutos: siete pasos. En la prueba del recién llegado, el encargado de bodega se detiene tres veces: qué lista de precios aplica a escuelas, si se incluye el transporte a Guanacaste y cuándo se pide un adelanto. Ninguna de las tres estaba escrita; vivían en la cabeza de la jefa de ventas. Después de la segunda prueba, la hoja tiene once puntos clave y un margen con dos carpetas y una hoja de cálculo. Esa hoja se convierte en las instrucciones del agente, y el vendedor nuevo que entra en enero recibe la misma.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué tarea de su oficina delegaría mañana, y quién podría explicarla sin estar presente?',
+        '¿Cuántos de sus puntos clave viven solo en la cabeza de una persona?',
+        'Si un agente de IA se equivocara en esa tarea, ¿podría mostrar las instrucciones que se le dieron?'
+      ],
+      sources: [
+        { title: 'Google — Bringing the Gemini agent to businesses everywhere (Sundar Pichai, diciembre de 2026)', url: 'https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/' },
+        { title: 'Blog de Google Workspace — Introducing the Gemini agent and minis in Google Workspace', url: 'https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace' },
+        { title: 'TechCrunch — Google lanza los minis de Gemini, asistentes para el trabajo (9 de diciembre de 2026)', url: 'https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/' },
+        { title: 'Google — Crear y administrar agentes con Agent Designer (Gemini Enterprise)', url: 'https://support.google.com/g/answer/16540723?hl=es' },
+        { title: 'Lean Enterprise Institute — Training Within Industry (léxico)', url: 'https://www.lean.org/lexicon-terms/training-within-industry-twi/' },
+        { title: 'Lean Enterprise Institute — Hoja de desglose del trabajo (plantilla)', url: 'https://www.lean.org/wp-content/uploads/2021/01/Template-of-Job-Breakdown-Sheet.pdf' },
+        { title: 'Lean Enterprise Institute — Tarjeta de Instrucción de Trabajo de TWI', url: 'https://www.lean.org/wp-content/uploads/2021/01/TWI-Job-Instruction-Card.pdf' },
+        { title: 'TWI Institute — Cómo la Instrucción de Trabajo de TWI elimina barreras de aprendizaje', url: 'https://www.twi-institute.com/twi-job-instruction-removes-barriers/' },
+        { title: 'Universidad Fidélitas — Lean manufacturing, Six Sigma y mejora continua (blog)', url: 'https://ufidelitas.ac.cr/blog/ingenierias/ingenieria-de-procesos-industriales/lean-manufacturing-six-sigma-mejora-continua' }
+      ]
+    }
   }
 ];
