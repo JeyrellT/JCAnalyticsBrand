@@ -3252,5 +3252,112 @@ export const blogArticles = [
         { title: 'Universidad Fidélitas — Lean manufacturing, Six Sigma y mejora continua (blog)', url: 'https://ufidelitas.ac.cr/blog/ingenierias/ingenieria-de-procesos-industriales/lean-manufacturing-six-sigma-mejora-continua' }
       ]
     }
+  },
+  {
+    id: 'proactive-agents-pull-board-dec-2026',
+    topic: 'operations',
+    image: '/projects/caviq/pulse-desktop.webp',
+    minutes: 5,
+    published: '2026-12-12',
+    en: {
+      slug: 'proactive-ai-agents-need-a-pull-board-measure-what-you-actually-use',
+      title: 'An AI agent that works without being asked is useful until it produces what nobody ordered. A three-column board tells you which one you have',
+      summary: 'On December 10, Anthropic took Claude Duet out of research preview: an agent that checks email and calendar during the day and takes on tasks without waiting to be asked, prepares drafts and leaves the sending to the user. Proactive help is valuable, but Lean has a name for work done before anyone needs it: overproduction, which Taiichi Ohno called the worst waste because it hides the others. A board on the wall, with a column for "suggested", measures how much of that initiative you actually use.',
+      takeaway: 'Draw three columns on a board or a sheet: "Requested", "Suggested" and "Used". For two weeks, every piece of work that nobody asked for (from an agent or from an eager colleague) goes to "Suggested", and only moves to "Used" when someone takes it. On Friday, count. If fewer than half of the suggestions are used, narrow what that helper may prepare on its own before giving it more freedom.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was announced: an agent that starts without an order',
+          paragraphs: [
+            'On December 10, 2026, Anthropic announced that Claude Duet left research preview and dropped its waitlist. According to Anthropic\'s announcement, the agent checks connected tools such as email and calendar throughout the day, takes on tasks without waiting to be asked and tees up drafts in the user\'s apps "while you stay in control of what gets sent". It runs its own cloud computer and browser, sends a morning brief with priorities and meeting preparation, and shows active, saved and past tasks in a shared list. It is available in more than 150 countries on paid individual and Team plans; the European Economic Area, the United Kingdom and Switzerland are not included yet.',
+            'The announcement lists the controls. The agent now asks about a third less often before email, calendar and document work, and includes a recommendation when it needs a decision. Users can set standing rules for actions it may take without asking, such as posting updates in a specific channel. It still asks for approval before higher-risk actions like payments and deletions, a separate classifier checks that important actions match the request, and the user can watch its browser and take over at any time. These are the provider\'s descriptions; we found no independent measurement yet of how often its proactive work is useful.',
+            'In Costa Rica, a CRHoy note from this week quotes Ineke Geesink, Microsoft\'s AI solutions lead for Latin America and the Caribbean, saying the country can lead AI in the region; we saw it in search excerpts only and could not confirm its exact date. The figure behind it is from Microsoft\'s AI diffusion report published in September: 29.7 % of the working-age population used generative AI in the second quarter of 2026, the highest share in Latin America, measured from usage data rather than a traditional survey, as La Nación and El Financiero reported. We found no dated news this month about Lean Six Sigma in the country, and no published results yet from the PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: initiative is welcome, overproduction is not',
+          paragraphs: [
+            'The Lean Enterprise Institute defines overproduction as producing more, sooner or faster than the next process requires, and recalls that Taiichi Ohno considered it the most grievous waste, because it generates and hides the others. Its answer is pull production: downstream processes signal what they need, and upstream processes produce nothing until that signal arrives. In an office, overproduction looks like a report nobody opens, a quote prepared for a client who did not ask, or ten drafts in an outbox that someone now has to read before deleting.',
+            'A proactive agent is, by design, a push system: it decides what might be needed and prepares it. That is not wrong. A good assistant anticipates. But anticipation has a cost that does not show up in the agent: the minutes a person spends reviewing, discarding or correcting work that was not needed. The provider\'s own design admits it, by asking less often and offering standing rules. The question for a small business is not whether the agent is proactive, but what share of what it prepares ends up being used.',
+            'Lean does not solve this by forbidding initiative. It makes it visible and measures it. A kanban card is a signal that someone needs something; work without a card is allowed, but it is marked as such, and the team looks at how much of it there is. That is the whole technique below.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the three-column board and the Friday count',
+          paragraphs: [
+            'On a whiteboard, a corkboard or a sheet taped to the wall, draw three columns: "Requested", "Suggested" and "Used". Each piece of work gets a sticky note or a line with three words and a date. Work that someone asked for goes to "Requested". Work that nobody asked for, whether it comes from an AI agent, an automation that sends reports or a colleague who likes to get ahead, goes to "Suggested". A note only moves to "Used" when a person actually sends it, presents it or decides with it. Discarded notes are not thrown away: they go in an envelope at the bottom of the board.',
+            'Every Friday, take five minutes and count the notes in "Suggested" and how many of them moved to "Used". Divide. If the share is high, the helper understands the business and can be given more room, for example a new standing rule. If it is low, look at the envelope: it usually shows a pattern, like drafts for clients that are handled by phone or summaries of meetings that already have minutes. Write that pattern as a line of "do not prepare without asking" and count again the next week. Two or three weeks are enough to see the trend.',
+            'Synthetic example: a fictional customs brokerage in Alajuela tries a proactive agent for two weeks. In the first week the board shows 31 notes in "Suggested" and 11 in "Used", about one in three. The envelope shows that 14 of the 20 discards are reply drafts for importers the office always calls by phone. The manager writes one line: "do not draft replies to clients on the phone list". In the second week there are 18 suggestions and 12 used, two out of three, and the review time drops from forty minutes a day to fifteen. The same board, with no agent, works for the assistant who prints reports nobody reads.'
+          ]
+        }
+      ],
+      discussion: [
+        'What work arrives in your office every week that nobody ordered?',
+        'How many minutes a day does someone spend reviewing or discarding drafts prepared "just in case"?',
+        'What would your first "do not prepare without asking" line be?'
+      ],
+      sources: [
+        { title: 'Anthropic — Work has a new rhythm with Claude Duet (December 2026)', url: 'https://claude.com/resources/articles/claude-duet-waitlist-lifted' },
+        { title: 'Android Authority — Claude Duet drops its waitlist', url: 'https://www.androidauthority.com/claude-duet-waitlist-3745442/' },
+        { title: 'Lean Enterprise Institute — Overproduction (lexicon)', url: 'https://www.lean.org/lexicon-terms/overproduction/' },
+        { title: 'Lean Enterprise Institute — Pull Production (lexicon)', url: 'https://www.lean.org/lexicon-terms/pull-production/' },
+        { title: 'Lean Enterprise Institute — What are the 7 wastes in Lean?', url: 'https://www.lean.org/lexicon-terms/seven-wastes/' },
+        { title: 'La Nación — Costa Rica leads generative AI use in Latin America, according to Microsoft report', url: 'https://www.nacion.com/economia/costa-rica-lidera-en-uso-de-inteligencia/DECBYM5TLFDBRI3C3OZPMW7AW4/story/' },
+        { title: 'El Financiero — Costa Rica increases AI use and leads Latin America in adoption, according to Microsoft', url: 'https://www.elfinancierocr.com/tecnologia/costa-rica-aumenta-uso-de-la-ia-y-es-el-pais-de/C3XP5WIUAJG7FLNYY2B7B32HK4/story/' },
+        { title: 'CRHoy — Microsoft: Costa Rica can become an AI leader', url: 'https://crhoy.com/tecnologia/microsoft-costa-rica-se-puede-convertir-en-lider-de-ia/' }
+      ]
+    },
+    es: {
+      slug: 'agentes-ia-proactivos-necesitan-tablero-de-jalar-mida-lo-que-usa',
+      title: 'Un agente de IA que trabaja sin que se lo pidan sirve hasta que produce lo que nadie pidió. Un tablero de tres columnas le dice cuál de los dos tiene',
+      summary: 'El 10 de diciembre, Anthropic sacó de vista previa a Claude Duet: un agente que revisa el correo y el calendario durante el día y toma tareas sin esperar a que se las pidan, prepara borradores y deja el envío en manos del usuario. La ayuda proactiva vale, pero Lean tiene un nombre para el trabajo hecho antes de que alguien lo necesite: sobreproducción, que Taiichi Ohno llamó el peor desperdicio porque esconde a los demás. Un tablero en la pared, con una columna de "sugerido", mide cuánto de esa iniciativa usa de verdad.',
+      takeaway: 'Dibuje tres columnas en una pizarra o una hoja: "Pedido", "Sugerido" y "Usado". Durante dos semanas, todo trabajo que nadie pidió (de un agente o de un compañero entusiasta) va a "Sugerido", y solo pasa a "Usado" cuando alguien lo toma. El viernes, cuente. Si se usa menos de la mitad de lo sugerido, acote lo que ese ayudante puede preparar por su cuenta antes de darle más libertad.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se anunció: un agente que arranca sin orden',
+          paragraphs: [
+            'El 10 de diciembre de 2026, Anthropic anunció que Claude Duet salió de vista previa y eliminó su lista de espera. Según el anuncio de Anthropic, el agente revisa herramientas conectadas como el correo y el calendario a lo largo del día, toma tareas sin esperar a que se las pidan y deja borradores listos en las aplicaciones del usuario, "mientras usted mantiene el control de lo que se envía". Funciona con su propia computadora y navegador en la nube, envía un resumen matutino con prioridades y preparación de reuniones, y muestra las tareas activas, guardadas y pasadas en una lista compartida. Está disponible en más de 150 países en planes individuales de pago y Team; el Espacio Económico Europeo, el Reino Unido y Suiza todavía no están incluidos.',
+            'El anuncio enumera los controles. El agente ahora pregunta cerca de un tercio menos antes de trabajar con correo, calendario y documentos, e incluye una recomendación cuando necesita una decisión. Los usuarios pueden fijar reglas permanentes para acciones que puede hacer sin preguntar, como publicar actualizaciones en un canal específico. Sigue pidiendo aprobación antes de acciones de mayor riesgo, como pagos y eliminaciones; un clasificador aparte revisa que las acciones importantes coincidan con lo pedido, y el usuario puede ver su navegador y tomar el control en cualquier momento. Son descripciones del proveedor; no encontramos todavía una medición independiente de qué tan seguido su trabajo proactivo resulta útil.',
+            'En Costa Rica, una nota de CRHoy de esta semana cita a Ineke Geesink, líder de soluciones de IA de Microsoft para América Latina y el Caribe, quien dijo que el país puede liderar la IA en la región; la vimos solo en extractos de búsqueda y no pudimos confirmar su fecha exacta. La cifra detrás es del informe de difusión de IA de Microsoft publicado en septiembre: el 29,7 % de la población en edad de trabajar usó IA generativa en el segundo trimestre de 2026, la proporción más alta de América Latina, medida con datos de uso y no con una encuesta tradicional, según reportaron La Nación y El Financiero. No encontramos noticias con fecha de este mes sobre Lean Six Sigma en el país, ni resultados publicados todavía del PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: la iniciativa es bienvenida, la sobreproducción no',
+          paragraphs: [
+            'El Lean Enterprise Institute define la sobreproducción como producir más, antes o más rápido de lo que requiere el siguiente proceso, y recuerda que Taiichi Ohno la consideraba el desperdicio más grave, porque genera y esconde a los demás. Su respuesta es la producción jalada: los procesos de abajo señalan lo que necesitan, y los de arriba no producen nada hasta que llega esa señal. En una oficina, la sobreproducción se ve como un informe que nadie abre, una cotización preparada para un cliente que no la pidió o diez borradores en la bandeja de salida que ahora alguien tiene que leer antes de borrar.',
+            'Un agente proactivo es, por diseño, un sistema de empuje: decide qué podría hacer falta y lo prepara. Eso no está mal. Un buen asistente se adelanta. Pero adelantarse tiene un costo que no aparece en el agente: los minutos que una persona dedica a revisar, descartar o corregir trabajo que no hacía falta. El propio diseño del proveedor lo reconoce al preguntar menos y ofrecer reglas permanentes. La pregunta para una pyme no es si el agente es proactivo, sino qué parte de lo que prepara termina usándose.',
+            'Lean no resuelve esto prohibiendo la iniciativa. La hace visible y la mide. Una tarjeta kanban es la señal de que alguien necesita algo; el trabajo sin tarjeta se permite, pero se marca como tal, y el equipo mira cuánto hay. Esa es toda la técnica de abajo.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el tablero de tres columnas y el conteo del viernes',
+          paragraphs: [
+            'En una pizarra, un corcho o una hoja pegada en la pared, dibuje tres columnas: "Pedido", "Sugerido" y "Usado". Cada trabajo lleva una nota adhesiva o una línea con tres palabras y una fecha. Lo que alguien pidió va a "Pedido". Lo que nadie pidió, venga de un agente de IA, de una automatización que envía informes o de un compañero al que le gusta adelantarse, va a "Sugerido". Una nota solo pasa a "Usado" cuando una persona de verdad la envía, la presenta o decide con ella. Las notas descartadas no se botan: van a un sobre al pie del tablero.',
+            'Cada viernes, tome cinco minutos y cuente las notas de "Sugerido" y cuántas pasaron a "Usado". Divida. Si la proporción es alta, el ayudante entiende el negocio y se le puede dar más espacio, por ejemplo una regla permanente nueva. Si es baja, mire el sobre: casi siempre muestra un patrón, como borradores para clientes que se atienden por teléfono o resúmenes de reuniones que ya tienen acta. Escriba ese patrón como una línea de "no preparar sin preguntar" y vuelva a contar la semana siguiente. Dos o tres semanas bastan para ver la tendencia.',
+            'Ejemplo sintético: una agencia aduanal ficticia en Alajuela prueba un agente proactivo durante dos semanas. En la primera, el tablero muestra 31 notas en "Sugerido" y 11 en "Usado", cerca de una de cada tres. El sobre muestra que 14 de los 20 descartes son borradores de respuesta para importadores a los que la oficina siempre llama por teléfono. La gerente escribe una línea: "no redactar respuestas a clientes de la lista telefónica". En la segunda semana hay 18 sugerencias y 12 usadas, dos de cada tres, y el tiempo de revisión baja de cuarenta minutos diarios a quince. El mismo tablero, sin ningún agente, sirve para el asistente que imprime informes que nadie lee.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué trabajo llega cada semana a su oficina sin que nadie lo haya pedido?',
+        '¿Cuántos minutos al día dedica alguien a revisar o descartar borradores preparados "por si acaso"?',
+        '¿Cuál sería su primera línea de "no preparar sin preguntar"?'
+      ],
+      sources: [
+        { title: 'Anthropic — Work has a new rhythm with Claude Duet (diciembre de 2026)', url: 'https://claude.com/resources/articles/claude-duet-waitlist-lifted' },
+        { title: 'Android Authority — Claude Duet elimina su lista de espera', url: 'https://www.androidauthority.com/claude-duet-waitlist-3745442/' },
+        { title: 'Lean Enterprise Institute — Sobreproducción (léxico)', url: 'https://www.lean.org/lexicon-terms/overproduction/' },
+        { title: 'Lean Enterprise Institute — Producción jalada (léxico)', url: 'https://www.lean.org/lexicon-terms/pull-production/' },
+        { title: 'Lean Enterprise Institute — ¿Cuáles son los 7 desperdicios de Lean?', url: 'https://www.lean.org/lexicon-terms/seven-wastes/' },
+        { title: 'La Nación — Costa Rica lidera en uso de inteligencia artificial generativa en América Latina, según informe de Microsoft', url: 'https://www.nacion.com/economia/costa-rica-lidera-en-uso-de-inteligencia/DECBYM5TLFDBRI3C3OZPMW7AW4/story/' },
+        { title: 'El Financiero — Costa Rica aumenta uso de la IA y es el país de América Latina con mayor apropiación de esta tecnología', url: 'https://www.elfinancierocr.com/tecnologia/costa-rica-aumenta-uso-de-la-ia-y-es-el-pais-de/C3XP5WIUAJG7FLNYY2B7B32HK4/story/' },
+        { title: 'CRHoy — Microsoft: Costa Rica se puede convertir en líder de IA', url: 'https://crhoy.com/tecnologia/microsoft-costa-rica-se-puede-convertir-en-lider-de-ia/' }
+      ]
+    }
   }
 ];
