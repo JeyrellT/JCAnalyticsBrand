@@ -3359,5 +3359,110 @@ export const blogArticles = [
         { title: 'CRHoy — Microsoft: Costa Rica se puede convertir en líder de IA', url: 'https://crhoy.com/tecnologia/microsoft-costa-rica-se-puede-convertir-en-lider-de-ia/' }
       ]
     }
+  },
+  {
+    id: 'portable-agent-context-inventory-dec-2026',
+    topic: 'operations',
+    image: '/projects/soporte20/app-desktop.webp',
+    minutes: 5,
+    published: '2026-12-13',
+    en: {
+      slug: 'ai-agent-instructions-can-now-move-between-vendors-keep-a-context-inventory-on-paper',
+      title: 'The instructions you give an AI agent can now move to another vendor. What lives only in its memory cannot: keep a context inventory on paper',
+      summary: 'On December 7, OpenAI, Microsoft, NVIDIA and Notion published an open letter committing to make agent context portable: instructions, skills and documents that can be reused in any agent. The same letter says conversation histories, memories and personalization may reasonably stay inside each platform. Lean has an old rule for this: a standard that is not written down is not a standard. A one-page inventory tells you how much of your business already lives only inside a tool.',
+      takeaway: 'Make a list of everything your agent, automation or key employee "knows" to do the job: instructions, templates, price lists, exceptions, client preferences. Next to each item, write where it lives: "in the folder", "only in the tool" or "only in someone\'s head". Every week, move one item from the last two columns into the folder. Then ask the cancellation question: if the subscription ended tomorrow, what would we lose?',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was announced: portable instructions, private memories',
+          paragraphs: [
+            'On December 7, 2026, OpenAI, Microsoft, NVIDIA and Notion published an open letter at interoperable-context.org. According to the letter, interoperable context gives customers the freedom to share their information across the AI tools they choose; it gives as examples plugins, skills and instructions reused from a single source in any agent. It builds on existing specifications (the Model Context Protocol, AGENTS.md, Agent Skills and Agent Plugins) and opens a working group that other companies can join by email.',
+            'The letter also draws a line. Conversation histories, memories, personalization and other internal states can reasonably remain private to an agent or a platform. Coverage in CIO and Unite.ai notes that there is no technical specification, no timeline and no list of which kinds of context come first. UC Today points out that Anthropic and Google are not among the signers, even though Anthropic created MCP and Agent Skills, two of the standards the letter names. In short: what you write as an instruction is on its way to being portable; what the tool learns by itself on the way probably is not.',
+            'Why it matters now: OpenRouter\'s State of AI 2026 report, published on December 8 with data from a single platform, says keys that behave like agents sent 79 % of tokens in November, up from 19 % in December 2025, while making only 21 % of requests and 54 % of spending. The report warns that the label describes how a key behaves, not who is behind it. Agents read a lot of context on each call. That context is your business written down, or it should be. In Costa Rica we found no news dated this month about Lean Six Sigma, continuous improvement or automation, and no published results yet from the PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: a standard that lives in a memory is not a standard',
+          paragraphs: [
+            'The Lean Enterprise Institute defines standardized work as precise procedures for each person\'s work, built on three elements: takt time, the work sequence and the standard inventory needed to keep the process running. LEI insists that the standard must be visible and written, because it is the baseline against which any improvement is measured. If the way a job is done lives only in the head of a veteran employee, there is no baseline: there is a person, and when that person leaves, the method leaves too.',
+            'An agent\'s memory works the same way. Week by week, it accumulates corrections: this client is billed on the 15th, that supplier always sends the invoice without a purchase order, this kind of email is not answered. They are useful, and they are exactly the kind of context the letter says can stay inside the platform. If those corrections are never written outside the tool, the business has a new veteran employee whose knowledge cannot be read, audited or taken elsewhere.',
+            'The fix is not to distrust the agent. It is to treat its learning as a kaizen proposal: every time someone corrects the agent, the correction becomes a line in the written standard. That way, the improvement belongs to the process, not to the vendor, and a change of tool or of person costs an afternoon instead of months.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the context inventory and the cancellation question',
+          paragraphs: [
+            'Take a sheet and make four columns: "What it knows", "Where it lives", "Owner" and "Last reviewed". In the first, list everything the process needs to work: written instructions, templates, price lists, exceptions, client preferences, phone numbers, "we always do it this way" rules. In the second, write one of three answers only: "in the folder" (a binder or a shared folder the business controls), "only in the tool" (the agent\'s memory, a setting nobody wrote down) or "only in someone\'s head". Do not judge yet; just count how many items fall in each column.',
+            'Every Friday, pick one item from "only in the tool" or "only in someone\'s head" and write it in the folder, in plain language, with the owner\'s initials and the date. Also add a rule: every correction made to the agent during the week gets a line in the folder before Friday. Once a month, ask the cancellation question in a five-minute meeting: "If this subscription or this person were gone tomorrow, what would we lose?". Whatever comes up goes on the inventory.',
+            'Synthetic example: a fictional accounting office in Heredia makes its inventory for the agent that sorts supplier invoices. It lists 23 items: 9 in the folder, 10 only in the tool and 4 only in the heads of two assistants. The cancellation question reveals that the rule for invoices in dollars exists only in the agent\'s memory. In four weeks, the folder grows to 18 items. When the office tries a second tool, it loads the instructions from the folder in an afternoon, and the new tool makes the same three mistakes the old one made at the start, but now there is a written line to correct each of them.'
+          ]
+        }
+      ],
+      discussion: [
+        'What does your agent, your automation or your most experienced employee know that is not written anywhere?',
+        'If your main subscription were cancelled tomorrow, what would you have to rebuild from memory?',
+        'Who in your business writes down the corrections made to a tool?'
+      ],
+      sources: [
+        { title: 'Interoperable Context — Open letter (December 2026)', url: 'https://interoperable-context.org/en/letter' },
+        { title: 'CIO — OpenAI, Microsoft, Nvidia push standards to let enterprises switch AI agents more easily', url: 'https://www.cio.com/article/4257901/openai-microsoft-nvidia-push-standards-to-let-enterprises-switch-ai-agents-more-easily.html' },
+        { title: 'Unite.ai — OpenAI, Microsoft, NVIDIA and Notion commit to interoperable agent context', url: 'https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/' },
+        { title: 'UC Today — Microsoft, OpenAI AI agent club leaves out Anthropic, Google', url: 'https://uctoday.com/microsoft-openai-ai-agent-club-leaves-out-anthropic-google' },
+        { title: 'OpenRouter — State of AI 2026', url: 'https://openrouter.ai/state-of-ai/2026' },
+        { title: 'Decrypt — AI agents now drive nearly 80% of token usage on OpenRouter', url: 'https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter' },
+        { title: 'Lean Enterprise Institute — Standardized Work (lexicon)', url: 'https://www.lean.org/lexicon-terms/standardized-work/' }
+      ]
+    },
+    es: {
+      slug: 'instrucciones-de-agentes-ia-ya-se-mudan-de-proveedor-lleve-un-inventario-de-contexto-en-papel',
+      title: 'Las instrucciones que le da a un agente de IA ya pueden mudarse de proveedor. Lo que vive solo en su memoria, no: lleve un inventario de contexto en papel',
+      summary: 'El 7 de diciembre, OpenAI, Microsoft, NVIDIA y Notion publicaron una carta abierta en la que se comprometen a hacer portable el contexto de los agentes: instrucciones, habilidades y documentos que se puedan reutilizar en cualquier agente. La misma carta dice que los historiales de conversación, las memorias y la personalización pueden quedarse razonablemente dentro de cada plataforma. Lean tiene una regla vieja para esto: un estándar que no está escrito no es un estándar. Un inventario de una página le dice cuánto de su negocio ya vive solo dentro de una herramienta.',
+      takeaway: 'Haga una lista de todo lo que su agente, su automatización o su empleado clave "sabe" para hacer el trabajo: instrucciones, plantillas, listas de precios, excepciones, preferencias de clientes. Al lado de cada cosa, escriba dónde vive: "en la carpeta", "solo en la herramienta" o "solo en la cabeza de alguien". Cada semana, pase una de las dos últimas columnas a la carpeta. Después haga la pregunta de la cancelación: si la suscripción terminara mañana, ¿qué perderíamos?',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se anunció: instrucciones portables, memorias privadas',
+          paragraphs: [
+            'El 7 de diciembre de 2026, OpenAI, Microsoft, NVIDIA y Notion publicaron una carta abierta en interoperable-context.org. Según la carta, el contexto interoperable les da a los clientes la libertad de compartir su información entre las herramientas de IA que elijan; pone como ejemplos complementos, habilidades e instrucciones reutilizados desde una sola fuente en cualquier agente. Se apoya en especificaciones existentes (Model Context Protocol, AGENTS.md, Agent Skills y Agent Plugins) y abre un grupo de trabajo al que otras empresas pueden unirse por correo.',
+            'La carta también traza una línea. Los historiales de conversación, las memorias, la personalización y otros estados internos pueden quedarse razonablemente privados dentro de un agente o una plataforma. La cobertura de CIO y Unite.ai señala que no hay especificación técnica, ni calendario, ni lista de qué tipos de contexto van primero. UC Today apunta que Anthropic y Google no están entre los firmantes, aunque Anthropic creó MCP y Agent Skills, dos de los estándares que la carta nombra. En resumen: lo que usted escribe como instrucción va camino a ser portable; lo que la herramienta aprende sola en el camino, probablemente no.',
+            'Por qué importa ahora: el informe State of AI 2026 de OpenRouter, publicado el 8 de diciembre con datos de una sola plataforma, dice que las claves que se comportan como agentes enviaron el 79 % de los tokens en noviembre, frente al 19 % en diciembre de 2025, aunque hicieron solo el 21 % de las solicitudes y el 54 % del gasto. El informe advierte que la etiqueta describe cómo se comporta una clave, no quién está detrás. Los agentes leen mucho contexto en cada llamada. Ese contexto es su negocio puesto por escrito, o debería serlo. En Costa Rica no encontramos noticias con fecha de este mes sobre Lean Six Sigma, mejora continua o automatización, ni resultados publicados todavía del PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: un estándar que vive en una memoria no es un estándar',
+          paragraphs: [
+            'El Lean Enterprise Institute define el trabajo estandarizado como procedimientos precisos para el trabajo de cada persona, construidos sobre tres elementos: el takt time, la secuencia de trabajo y el inventario estándar necesario para que el proceso fluya. LEI insiste en que el estándar debe estar visible y escrito, porque es la línea base contra la que se mide cualquier mejora. Si la forma de hacer un trabajo vive solo en la cabeza de un empleado veterano, no hay línea base: hay una persona, y cuando esa persona se va, el método se va con ella.',
+            'La memoria de un agente funciona igual. Semana a semana acumula correcciones: a este cliente se le factura el 15, ese proveedor siempre manda la factura sin orden de compra, este tipo de correo no se contesta. Son útiles, y son justo el tipo de contexto que la carta dice que puede quedarse dentro de la plataforma. Si esas correcciones nunca se escriben fuera de la herramienta, el negocio tiene un nuevo empleado veterano cuyo conocimiento no se puede leer, auditar ni llevar a otro lado.',
+            'La solución no es desconfiar del agente. Es tratar lo que aprende como una propuesta de kaizen: cada vez que alguien corrige al agente, la corrección se vuelve una línea del estándar escrito. Así la mejora le pertenece al proceso, no al proveedor, y un cambio de herramienta o de persona cuesta una tarde en vez de meses.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el inventario de contexto y la pregunta de la cancelación',
+          paragraphs: [
+            'Tome una hoja y haga cuatro columnas: "Qué sabe", "Dónde vive", "Dueño" y "Última revisión". En la primera, anote todo lo que el proceso necesita para funcionar: instrucciones escritas, plantillas, listas de precios, excepciones, preferencias de clientes, teléfonos, reglas de "siempre lo hacemos así". En la segunda, escriba solo una de tres respuestas: "en la carpeta" (un ampo o una carpeta compartida que controla el negocio), "solo en la herramienta" (la memoria del agente, un ajuste que nadie anotó) o "solo en la cabeza de alguien". No juzgue todavía; solo cuente cuántas cosas caen en cada columna.',
+            'Cada viernes, escoja una cosa de "solo en la herramienta" o "solo en la cabeza de alguien" y escríbala en la carpeta, en lenguaje sencillo, con las iniciales del dueño y la fecha. Agregue además una regla: toda corrección que se le haga al agente durante la semana lleva una línea en la carpeta antes del viernes. Una vez al mes, haga la pregunta de la cancelación en una reunión de cinco minutos: "Si mañana no tuviéramos esta suscripción o a esta persona, ¿qué perderíamos?". Lo que salga va al inventario.',
+            'Ejemplo sintético: un despacho contable ficticio en Heredia hace su inventario para el agente que clasifica facturas de proveedores. Anota 23 cosas: 9 en la carpeta, 10 solo en la herramienta y 4 solo en la cabeza de dos asistentes. La pregunta de la cancelación revela que la regla para facturas en dólares existe solo en la memoria del agente. En cuatro semanas, la carpeta llega a 18 cosas. Cuando el despacho prueba una segunda herramienta, carga las instrucciones desde la carpeta en una tarde, y la herramienta nueva comete los mismos tres errores que la anterior al principio, pero ahora hay una línea escrita para corregir cada uno.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué sabe su agente, su automatización o su empleado más experimentado que no está escrito en ningún lado?',
+        'Si mañana se cancelara su suscripción principal, ¿qué tendría que reconstruir de memoria?',
+        '¿Quién en su negocio anota las correcciones que se le hacen a una herramienta?'
+      ],
+      sources: [
+        { title: 'Interoperable Context — Carta abierta (diciembre de 2026)', url: 'https://interoperable-context.org/en/letter' },
+        { title: 'CIO — OpenAI, Microsoft y Nvidia impulsan estándares para que las empresas cambien de agente de IA con más facilidad', url: 'https://www.cio.com/article/4257901/openai-microsoft-nvidia-push-standards-to-let-enterprises-switch-ai-agents-more-easily.html' },
+        { title: 'Unite.ai — OpenAI, Microsoft, NVIDIA y Notion se comprometen con el contexto interoperable para agentes', url: 'https://www.unite.ai/openai-commits-to-interoperable-context-standards-for-ai-agents/' },
+        { title: 'UC Today — El club de agentes de Microsoft y OpenAI deja fuera a Anthropic y Google', url: 'https://uctoday.com/microsoft-openai-ai-agent-club-leaves-out-anthropic-google' },
+        { title: 'OpenRouter — State of AI 2026', url: 'https://openrouter.ai/state-of-ai/2026' },
+        { title: 'Decrypt — Los agentes de IA ya generan casi el 80 % del uso de tokens en OpenRouter', url: 'https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter' },
+        { title: 'Lean Enterprise Institute — Trabajo estandarizado (léxico)', url: 'https://www.lean.org/lexicon-terms/standardized-work/' }
+      ]
+    }
   }
 ];
