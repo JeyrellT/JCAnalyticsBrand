@@ -3464,5 +3464,108 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Trabajo estandarizado (léxico)', url: 'https://www.lean.org/lexicon-terms/standardized-work/' }
       ]
     }
+  },
+  {
+    id: 'borrowed-keys-board-ai-attacks-dec-2026',
+    topic: 'operations',
+    image: '/projects/transportesluna/alertas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-14',
+    en: {
+      slug: 'ai-driven-attacks-use-keys-nobody-took-back-hang-a-borrowed-keys-board',
+      title: 'Attacks run by AI agents look for access nobody took back. The FBI recommends keys that expire; on paper, that is a borrowed-keys board with a return date',
+      summary: 'On December 5, the FBI warned that attackers are using AI agents to automate intrusions from reconnaissance to data theft, and that they favor less-watched systems: self-service portals, supplier systems, old applications and tools set up by a single department. One of its recommendations is to replace permanent credentials with short-lived ones that have narrow permissions. A small business can apply the same idea without new software: treat every access it lends like a physical key, on a board where anyone can see who has it and when it comes back.',
+      takeaway: 'Every time the business lends an access (a password to an accountant, a user to a supplier, a connection to an app or an AI tool), write a card: who has it, what it opens, what it can do and the date it comes back. Hang the cards on a board. On Friday, look for the cards past their date: renew them on purpose or take the access back.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What the FBI said: automated attacks, forgotten targets',
+          paragraphs: [
+            'On December 5, 2026, the FBI published a public service announcement on ic3.gov titled "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector". According to the announcement, attackers are using AI agents, including an open-source framework called ARTEX, to automate several phases of an intrusion, from reconnaissance to data exfiltration. It updates an FBI alert from November 13, which described ARTEX as a platform that does not include its own model but connects to external language-model providers.',
+            'The part that matters for a small business is where these attacks go. The announcement says they often target less-watched systems: internet-facing self-service portals, partner and supplier systems, older applications, cloud services and systems set up by individual business units. Its recommendations include automating containment steps such as revoking compromised credentials and isolating affected systems, replacing permanent machine credentials with short-lived tokens with narrow permissions, and preventing internal AI tools that read outside content (emails, invoices, tickets) from making payments or changing records without a person\'s sign-off. Coverage of the FBI\'s 90-day Countershift campaign, which started around December 1, quotes the idea behind it: you cannot defend against machine speed at human speed.',
+            'We read the announcement through search excerpts of ic3.gov, because the page does not load from our environment; the details here match what several outlets report. In Costa Rica, the most recent data we found is from September: the Cámara de Industrias survey says 53 % of manufacturing companies already use AI in their processes. We found no news dated this month about Lean Six Sigma or continuous improvement in the country, and no published results from the PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: an access nobody can see is an abnormality nobody can spot',
+          paragraphs: [
+            'The Lean Enterprise Institute defines visual management as placing tools, parts, activities and performance indicators in plain view, so that anyone can tell at a glance whether things are normal or not. The classic workshop example is the shadow board: each tool has its outline painted on the wall, and an empty outline tells everyone, without asking, that something is missing.',
+            'Access to a business works the other way around: it is invisible by default. Nobody sees the password the accountant still has from last year\'s tax filing, the user a supplier was given for one project, or the app someone connected to the shared mailbox to try it out. These accesses do not expire on their own. They stay open until someone remembers them, and the FBI says automated attackers look precisely for those forgotten corners, because an agent can try them all in minutes.',
+            'A short-lived credential is the software version of a key with a return date. A small business does not need the software to start. It needs to make each loan visible, so that an access past its date stands out as clearly as an empty outline on the wall.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the borrowed-keys board',
+          paragraphs: [
+            'Hang a corkboard or a sheet on the office wall with three columns: "Lent", "Due this week" and "Taken back". Every time the business lends an access, write a card with five lines: who has it (a person, a supplier, an app or an AI tool), what it opens, what it can do ("read only", "can pay", "can change prices"), who authorized it and the return date. No card, no loan. The rule is simple: an access without a return date is not lent, it is given away.',
+            'Every Friday, in five minutes, move to "Due this week" the cards whose date is close. For each one there are only two valid answers: renew it on purpose, with a new date and the authorizer\'s initials, or take the access back (change the password, delete the user, disconnect the app) and move the card to "Taken back". Pay special attention to tools that read email, invoices or messages from outside: following the FBI\'s advice, their card should say "cannot pay or change records without a person\'s signature". When someone leaves the business or a supplier contract ends, the board shows in one glance which cards carry their name.',
+            'Synthetic example: a fictional distributor in Cartago puts up its board and, in the first week, writes 17 cards. Six have no return date and nobody remembers who authorized them, among them a supplier portal user from a contract that ended in 2024 and an app connected to the sales mailbox for a trial. Five are taken back that Friday. Two months later, the board has 12 cards, all with a date, and when the accountant changes firms, the administrator takes back her three accesses the same afternoon instead of discovering them at year end.'
+          ]
+        }
+      ],
+      discussion: [
+        'How many accounts, portals and connected apps does your business have, and who could name them all?',
+        'Which of the accesses you have lent belongs to someone who no longer works with you?',
+        'Which tools that read outside email or invoices can make a payment or change a record without a person\'s signature?'
+      ],
+      sources: [
+        { title: 'FBI IC3 — Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector (PSA, December 5, 2026)', url: 'https://www.ic3.gov/PSA/2026/PSA261205' },
+        { title: 'FBI IC3 — FLASH on ARTEX (November 13, 2026)', url: 'https://www.ic3.gov/CSA/2026/261113.pdf' },
+        { title: 'eSecurity Planet — FBI\'s 90-day Countershift campaign pushes for faster cyber response', url: 'https://www.esecurityplanet.com/threats/news-fbi-countershift-cyber-defense-campaign/' },
+        { title: 'Unite.ai — FBI launches Countershift to defend against automated intrusions', url: 'https://unite.ai/fbi-launches-countershift-to-defend-against-automated-intrusions' },
+        { title: 'Revista EyN — Survey: 53% of manufacturing companies in Costa Rica already use AI', url: 'https://www.revistaeyn.com/empresasymanagement/encuesta-53-de-empresas-manufactureras-en-costa-rica-ya-utiliza-la-ia-CO31951939' },
+        { title: 'Lean Enterprise Institute — Visual Management (lexicon)', url: 'https://www.lean.org/lexicon-terms/visual-management/' }
+      ]
+    },
+    es: {
+      slug: 'ataques-con-agentes-de-ia-usan-accesos-que-nadie-recogio-tablero-de-llaves-prestadas',
+      title: 'Los ataques hechos con agentes de IA buscan los accesos que nadie recogió. El FBI recomienda llaves que vencen; en papel, eso es un tablero de llaves prestadas con fecha de devolución',
+      summary: 'El 5 de diciembre, el FBI advirtió que los atacantes usan agentes de IA para automatizar intrusiones desde el reconocimiento hasta el robo de datos, y que prefieren los sistemas menos vigilados: portales de autoservicio, sistemas de proveedores, aplicaciones viejas y herramientas que montó un solo departamento. Una de sus recomendaciones es cambiar las credenciales permanentes por otras de corta duración y con permisos estrechos. Una pyme puede aplicar la misma idea sin software nuevo: tratar cada acceso que presta como una llave física, en un tablero donde cualquiera vea quién la tiene y cuándo la devuelve.',
+      takeaway: 'Cada vez que el negocio presta un acceso (una contraseña al contador, un usuario a un proveedor, una conexión a una aplicación o a una herramienta de IA), escriba una tarjeta: quién lo tiene, qué abre, qué puede hacer y la fecha en que se devuelve. Cuelgue las tarjetas en un tablero. Cada viernes, busque las tarjetas vencidas: renuévelas a propósito o recoja el acceso.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué dijo el FBI: ataques automatizados, blancos olvidados',
+          paragraphs: [
+            'El 5 de diciembre de 2026, el FBI publicó en ic3.gov un anuncio de servicio público titulado "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector". Según el anuncio, los atacantes usan agentes de IA, entre ellos un marco de código abierto llamado ARTEX, para automatizar varias fases de una intrusión, desde el reconocimiento hasta la extracción de datos. Actualiza una alerta del FBI del 13 de noviembre, que describía ARTEX como una plataforma que no trae modelo propio sino que se conecta a proveedores externos de modelos de lenguaje.',
+            'Lo que le importa a una pyme es hacia dónde van estos ataques. El anuncio dice que suelen apuntar a los sistemas menos vigilados: portales de autoservicio expuestos a internet, sistemas de socios y proveedores, aplicaciones viejas, servicios en la nube y sistemas que montó un área del negocio por su cuenta. Entre sus recomendaciones están automatizar los pasos de contención, como revocar credenciales comprometidas y aislar los sistemas afectados; reemplazar las credenciales permanentes de máquinas por fichas de corta duración con permisos estrechos; e impedir que las herramientas internas de IA que leen contenido externo (correos, facturas, tiquetes) hagan pagos o cambien registros sin la firma de una persona. La cobertura de la campaña Countershift del FBI, de 90 días y que arrancó alrededor del 1 de diciembre, resume la idea detrás: no se puede defender a velocidad humana contra ataques a velocidad de máquina.',
+            'Leímos el anuncio en extractos de búsqueda de ic3.gov, porque la página no carga desde nuestro entorno; los detalles coinciden con lo que reportan varios medios. En Costa Rica, el dato más reciente que encontramos es de septiembre: la encuesta de la Cámara de Industrias dice que el 53 % de las empresas manufactureras ya usa IA en sus procesos. No encontramos noticias fechadas este mes sobre Lean Six Sigma o mejora continua en el país, ni resultados publicados del PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: un acceso que nadie ve es una anormalidad que nadie detecta',
+          paragraphs: [
+            'El Lean Enterprise Institute define la gestión visual como poner a la vista de todos las herramientas, las piezas, las actividades y los indicadores, para que cualquiera sepa de un vistazo si las cosas están normales o no. El ejemplo clásico de taller es el tablero de siluetas: cada herramienta tiene su contorno pintado en la pared, y un contorno vacío le dice a todos, sin preguntar, que algo falta.',
+            'Los accesos de un negocio funcionan al revés: son invisibles por defecto. Nadie ve la contraseña que el contador todavía tiene de la declaración del año pasado, el usuario que se le dio a un proveedor para un solo proyecto o la aplicación que alguien conectó al correo compartido para probarla. Esos accesos no vencen solos. Quedan abiertos hasta que alguien se acuerda, y el FBI dice que los atacantes automatizados buscan justamente esos rincones olvidados, porque un agente puede probarlos todos en minutos.',
+            'Una credencial de corta duración es la versión en software de una llave con fecha de devolución. Una pyme no necesita el software para empezar. Necesita hacer visible cada préstamo, para que un acceso vencido salte a la vista igual que un contorno vacío en la pared.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el tablero de llaves prestadas',
+          paragraphs: [
+            'Cuelgue en la pared de la oficina una pizarra de corcho o una hoja con tres columnas: "Prestado", "Vence esta semana" y "Recogido". Cada vez que el negocio presta un acceso, escriba una tarjeta con cinco líneas: quién lo tiene (una persona, un proveedor, una aplicación o una herramienta de IA), qué abre, qué puede hacer ("solo leer", "puede pagar", "puede cambiar precios"), quién lo autorizó y la fecha de devolución. Sin tarjeta, no hay préstamo. La regla es sencilla: un acceso sin fecha de devolución no está prestado, está regalado.',
+            'Cada viernes, en cinco minutos, pase a "Vence esta semana" las tarjetas con fecha cercana. Para cada una hay solo dos respuestas válidas: renovarla a propósito, con fecha nueva y las iniciales de quien autoriza, o recoger el acceso (cambiar la contraseña, borrar el usuario, desconectar la aplicación) y pasar la tarjeta a "Recogido". Ponga especial atención a las herramientas que leen correos, facturas o mensajes de afuera: siguiendo el consejo del FBI, su tarjeta debe decir "no puede pagar ni cambiar registros sin la firma de una persona". Cuando alguien sale del negocio o termina el contrato con un proveedor, el tablero muestra de un vistazo cuáles tarjetas llevan su nombre.',
+            'Ejemplo sintético: una distribuidora ficticia en Cartago arma su tablero y en la primera semana escribe 17 tarjetas. Seis no tienen fecha de devolución y nadie recuerda quién las autorizó, entre ellas el usuario del portal de un proveedor con un contrato que terminó en 2024 y una aplicación conectada al correo de ventas para una prueba. Cinco se recogen ese mismo viernes. Dos meses después, el tablero tiene 12 tarjetas, todas con fecha, y cuando la contadora cambia de despacho, la administradora recoge sus tres accesos esa misma tarde en vez de descubrirlos al cierre del año.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuántas cuentas, portales y aplicaciones conectadas tiene su negocio, y quién podría nombrarlas todas?',
+        '¿Cuál de los accesos que ha prestado le pertenece a alguien que ya no trabaja con ustedes?',
+        '¿Qué herramientas que leen correos o facturas de afuera pueden hacer un pago o cambiar un registro sin la firma de una persona?'
+      ],
+      sources: [
+        { title: 'FBI IC3 — Actores cibernéticos usan "Super Intelligence" para automatizar ataques contra el gobierno y el sector privado de EE. UU. (PSA, 5 de diciembre de 2026)', url: 'https://www.ic3.gov/PSA/2026/PSA261205' },
+        { title: 'FBI IC3 — Alerta FLASH sobre ARTEX (13 de noviembre de 2026)', url: 'https://www.ic3.gov/CSA/2026/261113.pdf' },
+        { title: 'eSecurity Planet — La campaña Countershift del FBI, de 90 días, busca una respuesta cibernética más rápida', url: 'https://www.esecurityplanet.com/threats/news-fbi-countershift-cyber-defense-campaign/' },
+        { title: 'Unite.ai — El FBI lanza Countershift para defenderse de intrusiones automatizadas', url: 'https://unite.ai/fbi-launches-countershift-to-defend-against-automated-intrusions' },
+        { title: 'Revista EyN — Encuesta: 53 % de empresas manufactureras en Costa Rica ya utiliza la IA', url: 'https://www.revistaeyn.com/empresasymanagement/encuesta-53-de-empresas-manufactureras-en-costa-rica-ya-utiliza-la-ia-CO31951939' },
+        { title: 'Lean Enterprise Institute — Gestión visual (léxico)', url: 'https://www.lean.org/lexicon-terms/visual-management/' }
+      ]
+    }
   }
 ];
