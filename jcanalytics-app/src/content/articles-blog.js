@@ -3567,5 +3567,110 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Gestión visual (léxico)', url: 'https://www.lean.org/lexicon-terms/visual-management/' }
       ]
     }
+  },
+  {
+    id: 'exception-pareto-closing-recipes-dec-2026',
+    topic: 'operations',
+    image: '/projects/crimson/facturas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-15',
+    en: {
+      slug: 'ai-agents-close-only-repeatable-exceptions-count-yours-on-a-pareto-chart',
+      title: 'AI agents now close spending exceptions on their own, but only the repeatable ones. Find yours with a hand-drawn Pareto chart and write a closing recipe for the top two',
+      summary: 'On December 15, Oversight made its Oversight Actions agents generally available. They take spending exceptions that its platform has already flagged, gather the evidence and either close the case or hand a recommendation to an auditor. According to the company, an agent closes a case on its own only for case types the client approved as repeatable, and only when confidence and dollar thresholds are met. The lesson for a small business is not the software: it is that you cannot delegate an exception (to an agent or to a new hire) until you know which exceptions repeat and how they get closed.',
+      takeaway: 'For one month, write every invoice, payment or expense that "does not fit" on a sheet, with its type. At the end of the month, draw a Pareto chart by hand: one bar per type, from most to least frequent. For the two tallest bars, write a closing recipe: what evidence to gather, who can close it, up to what amount, and when it goes to the owner.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What happened: agents that follow through on exceptions, within limits',
+          paragraphs: [
+            'On December 15, 2026, Oversight, a company that sells spend-audit software to finance teams, announced in a press release that Oversight Actions is generally available as an additional licensed capability for new and existing clients. Its platform already flagged risky transactions; the agents now take those flagged exceptions further: they collect evidence, follow up and either resolve the case or escalate it.',
+            'The release describes two modes. In Assist Mode, the agent gathers evidence and recommends a resolution that an auditor finalizes. In Autonomous Mode, it resolves eligible cases within policies the company defines. The product page adds the conditions: the agent closes a case by itself only for specific, repeatable case types the client has approved, only when confidence and dollar thresholds are met, and always with human override available. The client sets the policies, thresholds, exclusions and escalation paths. Oversight says clients using it see a 30 % increase in audit-team productivity and aims to automate more than 80 % of audit review tasks by the end of 2027; both are the vendor\'s own figures, and the company does not publish the threshold values.',
+            'We read the release and the product page through search excerpts, because those sites do not load from our environment. In Costa Rica, the most recent figure we found is from October: according to Delfino, 1,256 businesses took part in the national tour of the Jornada Digital IA PYME on e-commerce and AI. We found no news dated this month about Lean Six Sigma or continuous improvement in the country, and no published results from the PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Six Sigma reading: the vital few come before the automation',
+          paragraphs: [
+            'ASQ lists the Pareto chart among the seven basic quality tools: a bar chart that ranks causes from most to least significant. It rests on the Pareto principle, which ASQ\'s glossary credits to Joseph M. Juran in 1950: most effects come from relatively few causes, often summarized as 80/20. In Six Sigma projects it is one of the first charts drawn, because it tells the team where to start.',
+            'Read the Oversight design with that lens. The agent does not close "exceptions" in general; it closes the case types that someone already identified as repeatable and approved. That is a Pareto decision: first find the few types that account for most of the volume, then write how each one is closed, and only then delegate them. Everything outside that list stays with a person. An agent, an assistant or a new hire all need the same thing: a short list of known exceptions with a known way out.',
+            'Most small businesses skip the first step. Exceptions are handled one by one, from memory, by whoever is on duty, so nobody knows whether the "weird invoice" of this week is the fifth of its kind or the first.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the exception sheet, the hand-drawn Pareto and the closing recipe',
+          paragraphs: [
+            'Put a sheet next to whoever handles invoices, payments or expense reports. Every time something does not fit (a duplicated invoice, an amount that differs from the purchase order, a receipt that is missing, a supplier with new bank details) write one line: date, short type, amount and how long it took to resolve. Use the same words every time; if a new type appears, add it at the bottom. Do not fix the process yet: just count for a month.',
+            'At the end of the month, count the lines per type and draw the bars by hand on graph paper, tallest on the left. Usually two or three bars account for most of the lines. For those two, write a closing recipe on half a page: what evidence to gather (the purchase order, the delivery note, a call to the supplier at the number already on file), who can close it, up to what amount, and the condition that sends it to the owner. That last line is your dollar threshold. Anything that is not on a recipe still goes to the owner, as before. Do not write a recipe for new bank details: following the FBI\'s guidance on payment fraud, those always get verified with a call to a known number.',
+            'Synthetic example: a fictional hardware store in Heredia writes down 64 exceptions in November. Twenty-six are invoices whose price differs from the agreed price list and 17 are deliveries billed before arriving; the other 21 are spread across nine types. The administrator writes two recipes: price differences under ₡25,000 are closed by the assistant with a credit-note request, and anything above goes to the owner; early invoices are held until the delivery note arrives. In December, the owner reviews 23 exceptions instead of 64, and the sheet keeps running to see whether a third bar grows.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which exception does your team handle most often, and could you prove it with a count?',
+        'Which of your exceptions could someone else close if the steps were written on half a page?',
+        'Up to what amount would you let someone (or something) close an exception without asking you?'
+      ],
+      sources: [
+        { title: 'PR Newswire — Oversight Expands Agentic Coverage for Spend Audit, Paves Way for Autonomous Risk Intelligence and Actioning (December 15, 2026)', url: 'https://www.prnewswire.com/news-releases/oversight-expands-agentic-coverage-for-spend-audit-paves-way-for-autonomous-risk-intelligence-and-actioning-302967326.html' },
+        { title: 'Oversight — Oversight Actions (product page)', url: 'https://www.oversight.com/oversight-actions' },
+        { title: 'Oversight — AI Action Layer', url: 'https://www.oversight.com/ai-action-layer' },
+        { title: 'FBI — Business Email Compromise', url: 'https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise' },
+        { title: 'ASQ — Seven basic quality tools', url: 'https://asq.org/quality-resources/seven-basic-quality-tools' },
+        { title: 'ASQ — Quality glossary (letter P: Pareto chart and Pareto principle)', url: 'https://asq.org/quality-resources/quality-glossary/p' },
+        { title: 'Delfino — More than 1,250 businesses took part in the national tour on e-commerce and artificial intelligence', url: 'https://delfino.cr/2026/10/mas-de-1250-empresas-participaron-en-gira-nacional-sobre-comercio-electronico-e-inteligencia-artificial' }
+      ]
+    },
+    es: {
+      slug: 'agentes-de-ia-cierran-solo-excepciones-repetibles-cuente-las-suyas-en-un-pareto',
+      title: 'Los agentes de IA ya cierran solos las excepciones de gasto, pero solo las repetibles. Encuentre las suyas con un Pareto dibujado a mano y escriba una receta de cierre para las dos primeras',
+      summary: 'El 15 de diciembre, Oversight puso en disponibilidad general sus agentes Oversight Actions. Toman las excepciones de gasto que su plataforma ya marcó, reúnen la evidencia y cierran el caso o le pasan una recomendación a un auditor. Según la empresa, el agente cierra un caso por su cuenta solo en tipos de caso que el cliente aprobó como repetibles, y solo cuando se cumplen umbrales de confianza y de monto. La lección para una pyme no es el software: es que no se puede delegar una excepción (a un agente o a una persona nueva) sin saber cuáles se repiten y cómo se cierran.',
+      takeaway: 'Durante un mes, anote en una hoja cada factura, pago o gasto que "no cuadra", con su tipo. Al cierre del mes, dibuje a mano un diagrama de Pareto: una barra por tipo, de la más frecuente a la menos. Para las dos barras más altas, escriba una receta de cierre: qué evidencia reunir, quién puede cerrarla, hasta qué monto y cuándo pasa al dueño.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué pasó: agentes que le dan seguimiento a las excepciones, con límites',
+          paragraphs: [
+            'El 15 de diciembre de 2026, Oversight, una empresa que vende software de auditoría de gastos a equipos de finanzas, anunció en un comunicado que Oversight Actions está en disponibilidad general como capacidad adicional con licencia para clientes nuevos y existentes. Su plataforma ya marcaba transacciones riesgosas; ahora los agentes llevan esas excepciones más allá: reúnen evidencia, dan seguimiento y resuelven el caso o lo escalan.',
+            'El comunicado describe dos modos. En el modo de asistencia, el agente reúne la evidencia y recomienda una resolución que un auditor finaliza. En el modo autónomo, resuelve los casos elegibles dentro de las políticas que define la empresa. La página del producto agrega las condiciones: el agente cierra un caso por sí solo únicamente en tipos de caso específicos y repetibles que el cliente aprobó, solo cuando se cumplen los umbrales de confianza y de monto, y siempre con la posibilidad de que una persona intervenga. El cliente fija las políticas, los umbrales, las exclusiones y las rutas de escalamiento. Oversight dice que sus clientes ven un aumento de 30 % en la productividad del equipo de auditoría y se propone automatizar más del 80 % de las tareas de revisión para finales de 2027; ambas cifras son del propio proveedor, y la empresa no publica los valores de los umbrales.',
+            'Leímos el comunicado y la página del producto en extractos de búsqueda, porque esos sitios no cargan desde nuestro entorno. En Costa Rica, la cifra más reciente que encontramos es de octubre: según Delfino, 1.256 empresas participaron en la gira nacional de la Jornada Digital IA PYME sobre comercio electrónico e IA. No encontramos noticias fechadas este mes sobre Lean Six Sigma o mejora continua en el país, ni resultados publicados del PYME Connect Forum.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Six Sigma: los pocos vitales van antes que la automatización',
+          paragraphs: [
+            'ASQ incluye el diagrama de Pareto entre las siete herramientas básicas de calidad: un gráfico de barras que ordena las causas de la más importante a la menos importante. Se basa en el principio de Pareto, que el glosario de ASQ atribuye a Joseph M. Juran en 1950: la mayoría de los efectos vienen de relativamente pocas causas, lo que suele resumirse como 80/20. En los proyectos Six Sigma es de los primeros gráficos que se dibujan, porque le dice al equipo por dónde empezar.',
+            'Lea el diseño de Oversight con ese lente. El agente no cierra "excepciones" en general; cierra los tipos de caso que alguien ya identificó como repetibles y aprobó. Esa es una decisión de Pareto: primero encontrar los pocos tipos que explican la mayor parte del volumen, después escribir cómo se cierra cada uno, y solo entonces delegarlos. Todo lo que queda fuera de esa lista sigue en manos de una persona. Un agente, un asistente o una persona recién contratada necesitan lo mismo: una lista corta de excepciones conocidas con una salida conocida.',
+            'La mayoría de las pymes se salta el primer paso. Las excepciones se atienden una por una, de memoria, por quien esté de turno, así que nadie sabe si la "factura rara" de esta semana es la quinta de su tipo o la primera.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la hoja de excepciones, el Pareto a mano y la receta de cierre',
+          paragraphs: [
+            'Ponga una hoja junto a quien atiende facturas, pagos o liquidaciones de gastos. Cada vez que algo no cuadre (una factura duplicada, un monto distinto a la orden de compra, un comprobante que falta, un proveedor con cuenta bancaria nueva) anote una línea: fecha, tipo en pocas palabras, monto y cuánto tardó en resolverse. Use siempre las mismas palabras; si aparece un tipo nuevo, agréguelo al final. No arregle el proceso todavía: solo cuente durante un mes.',
+            'Al cierre del mes, cuente las líneas por tipo y dibuje las barras a mano en papel cuadriculado, la más alta a la izquierda. Casi siempre dos o tres barras explican la mayoría de las líneas. Para esas dos, escriba una receta de cierre en media página: qué evidencia reunir (la orden de compra, la guía de entrega, una llamada al proveedor al número que ya está registrado), quién puede cerrarla, hasta qué monto y la condición que la manda al dueño. Esa última línea es su umbral de monto. Lo que no tenga receta sigue yendo al dueño, como antes. No escriba receta para un cambio de cuenta bancaria: siguiendo la guía del FBI sobre fraude en pagos, eso siempre se verifica con una llamada a un número conocido.',
+            'Ejemplo sintético: una ferretería ficticia en Heredia anota 64 excepciones en noviembre. Veintiséis son facturas con un precio distinto a la lista acordada y 17 son entregas facturadas antes de llegar; las otras 21 se reparten en nueve tipos. La administradora escribe dos recetas: las diferencias de precio menores a ₡25.000 las cierra el asistente pidiendo una nota de crédito, y las mayores pasan al dueño; las facturas adelantadas se retienen hasta que llega la guía de entrega. En diciembre, el dueño revisa 23 excepciones en vez de 64, y la hoja sigue corriendo para ver si crece una tercera barra.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué excepción atiende su equipo con más frecuencia, y podría demostrarlo con un conteo?',
+        '¿Cuáles de sus excepciones podría cerrar otra persona si los pasos estuvieran escritos en media página?',
+        '¿Hasta qué monto dejaría que alguien (o algo) cierre una excepción sin preguntarle?'
+      ],
+      sources: [
+        { title: 'PR Newswire — Oversight amplía la cobertura con agentes para la auditoría de gastos (15 de diciembre de 2026)', url: 'https://www.prnewswire.com/news-releases/oversight-expands-agentic-coverage-for-spend-audit-paves-way-for-autonomous-risk-intelligence-and-actioning-302967326.html' },
+        { title: 'Oversight — Oversight Actions (página del producto)', url: 'https://www.oversight.com/oversight-actions' },
+        { title: 'Oversight — AI Action Layer', url: 'https://www.oversight.com/ai-action-layer' },
+        { title: 'FBI — Business Email Compromise (fraude por correo corporativo)', url: 'https://www.fbi.gov/how-we-can-help-you/scams-and-safety/common-frauds-and-scams/business-email-compromise' },
+        { title: 'ASQ — Las siete herramientas básicas de calidad', url: 'https://asq.org/quality-resources/seven-basic-quality-tools' },
+        { title: 'ASQ — Glosario de calidad (letra P: diagrama y principio de Pareto)', url: 'https://asq.org/quality-resources/quality-glossary/p' },
+        { title: 'Delfino — Más de 1.250 empresas participaron en gira nacional sobre comercio electrónico e inteligencia artificial', url: 'https://delfino.cr/2026/10/mas-de-1250-empresas-participaron-en-gira-nacional-sobre-comercio-electronico-e-inteligencia-artificial' }
+      ]
+    }
   }
 ];
