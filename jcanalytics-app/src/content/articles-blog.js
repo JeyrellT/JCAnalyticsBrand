@@ -3698,7 +3698,7 @@ export const blogArticles = [
           id: 'lean',
           heading: 'The safety reading: a near miss is a free lesson',
           paragraphs: [
-            'Occupational safety has a name for what EY counted: the near miss. OSHA\'s guidance describes it as an incident that could have caused damage or injury but did not, often by a small difference in timing or position. Its program guidelines ask employers to set up a way for workers to report close calls and near misses, to encourage them to do so, and to look for root causes instead of someone to blame. The logic is simple: a near miss shows that a hazard is not under control, and it costs nothing because nothing broke.',
+            'Occupational safety has a name for what EY counted: the near miss. OSHA\'s recommended practices describe it as an incident that could have, but did not, result in injury or illness. They ask employers to give workers a simple way to report close calls and near misses, with an anonymous option to reduce fear of reprisal, and to investigate them for root causes instead of someone to blame. They even list the number of near misses reported as a leading indicator. The logic is simple: a near miss shows that a hazard is not under control, and it costs nothing because nothing broke.',
             'Read this way, the 99 % is not only bad news. It means almost every company already has a stock of free lessons about its agents and automations. The problem is that most of them are lost: the person who caught the wrong invoice fixed it, said "that was close" and moved on. Nobody wrote it down, so nobody learned which action keeps almost failing, or whether the business could have undone it if nobody had been looking.',
             'EY\'s chain of control has three links: see what the agent does, detect the problem before it hurts, and undo it. The software for the first two can come later. The habit of writing near misses down and the question "how would we undo this?" can start this week.'
           ]
@@ -3723,8 +3723,8 @@ export const blogArticles = [
         { title: 'EY Newsroom — Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth (December 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth' },
         { title: 'Fortune — 41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes (December 11, 2026)', url: 'https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/' },
         { title: 'TechInformed — EY finds only 6% of orgs have full control of their AI agents', url: 'https://techinformed.com/ey-finds-only-6-of-orgs-have-full-control-of-their-ai-agents/' },
-        { title: 'OSHA — Recommended Practices for Safety and Health Programs', url: 'https://www.osha.gov/sites/default/files/publications/OSHA3885.pdf' },
-        { title: 'OSHA — Near Miss Reporting Policy (template)', url: 'https://www.osha.gov/sites/default/files/2021-07/Template%20for%20Near%20Miss%20Reporting%20Policy.pdf' },
+        { title: 'OSHA — Recommended Practices for Safety and Health Programs', url: 'https://www.osha.gov/safety-management' },
+        { title: 'OSHA — Safety Management: Worker Participation', url: 'https://www.osha.gov/safety-management/worker-participation' },
         { title: 'Infobae — AI, employment and leadership: more than 200 experts meet in Costa Rica (December 5, 2026)', url: 'https://www.infobae.com/costa-rica/2026/12/05/inteligencia-artificial-empleo-y-liderazgo-mas-de-200-expertos-se-reunen-en-costa-rica-para-analizar-el-futuro-de-america-latina/' }
       ]
     },
@@ -3747,7 +3747,7 @@ export const blogArticles = [
           id: 'lean',
           heading: 'La lectura de seguridad laboral: un casi-accidente es una lección gratis',
           paragraphs: [
-            'La seguridad ocupacional tiene nombre para lo que contó EY: el casi-accidente. La guía de OSHA lo describe como un incidente que pudo causar daño o lesiones pero no lo hizo, muchas veces por una pequeña diferencia de tiempo o de posición. Sus lineamientos de programa piden a los empleadores crear una forma para que el personal reporte los casi-accidentes, animarlo a hacerlo y buscar causas raíz en lugar de culpables. La lógica es sencilla: un casi-accidente muestra que un peligro no está controlado, y no cuesta nada porque nada se rompió.',
+            'La seguridad ocupacional tiene nombre para lo que contó EY: el casi-accidente. Las prácticas recomendadas de OSHA lo describen como un incidente que pudo causar lesiones o enfermedad, pero no lo hizo. Piden a los empleadores darle al personal una forma sencilla de reportar los casi-accidentes, con una opción anónima para reducir el miedo a represalias, e investigarlos buscando causas raíz en lugar de culpables. Incluso cuentan el número de casi-accidentes reportados como un indicador adelantado. La lógica es sencilla: un casi-accidente muestra que un peligro no está controlado, y no cuesta nada porque nada se rompió.',
             'Leído así, el 99 % no es solo una mala noticia. Significa que casi todas las empresas ya tienen una reserva de lecciones gratis sobre sus agentes y automatizaciones. El problema es que la mayoría se pierde: quien atrapó la factura equivocada la corrigió, dijo "uy, por poco" y siguió. Nadie lo anotó, así que nadie aprendió cuál acción está a punto de fallar una y otra vez, ni si el negocio habría podido deshacerla si nadie hubiera estado mirando.',
             'La cadena de control de EY tiene tres eslabones: ver lo que hace el agente, detectar el problema antes de que duela y deshacerlo. El software para los dos primeros puede venir después. El hábito de anotar los casi-errores y la pregunta "¿cómo deshacemos esto?" pueden empezar esta semana.'
           ]
@@ -3772,8 +3772,8 @@ export const blogArticles = [
         { title: 'EY Newsroom — Las organizaciones con controles conectados para agentes de IA reportan más ahorros y reinversión (diciembre de 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth' },
         { title: 'Fortune — El 41 % de las empresas deja que agentes de IA aprueben decisiones importantes; solo el 6 % puede detectar y deshacer errores (11 de diciembre de 2026)', url: 'https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/' },
         { title: 'TechInformed — EY: solo el 6 % de las organizaciones controla por completo a sus agentes de IA', url: 'https://techinformed.com/ey-finds-only-6-of-orgs-have-full-control-of-their-ai-agents/' },
-        { title: 'OSHA — Prácticas recomendadas para programas de seguridad y salud', url: 'https://www.osha.gov/sites/default/files/publications/OSHA3885.pdf' },
-        { title: 'OSHA — Política de reporte de casi-accidentes (plantilla)', url: 'https://www.osha.gov/sites/default/files/2021-07/Template%20for%20Near%20Miss%20Reporting%20Policy.pdf' },
+        { title: 'OSHA — Prácticas recomendadas para programas de seguridad y salud', url: 'https://www.osha.gov/safety-management' },
+        { title: 'OSHA — Gestión de la seguridad: participación del personal', url: 'https://www.osha.gov/safety-management/worker-participation' },
         { title: 'Infobae — Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica (5 de diciembre de 2026)', url: 'https://www.infobae.com/costa-rica/2026/12/05/inteligencia-artificial-empleo-y-liderazgo-mas-de-200-expertos-se-reunen-en-costa-rica-para-analizar-el-futuro-de-america-latina/' }
       ]
     }
