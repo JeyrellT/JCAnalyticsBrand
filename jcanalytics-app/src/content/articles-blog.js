@@ -3672,5 +3672,110 @@ export const blogArticles = [
         { title: 'Delfino — Más de 1.250 empresas participaron en gira nacional sobre comercio electrónico e inteligencia artificial', url: 'https://delfino.cr/2026/10/mas-de-1250-empresas-participaron-en-gira-nacional-sobre-comercio-electronico-e-inteligencia-artificial' }
       ]
     }
+  },
+  {
+    id: 'near-miss-log-ai-agents-dec-2026',
+    topic: 'operations',
+    image: '/projects/maison/operacion-desktop.webp',
+    minutes: 5,
+    published: '2026-12-16',
+    en: {
+      slug: 'almost-every-company-had-an-ai-agent-near-miss-keep-a-near-miss-notebook',
+      title: 'Almost every company using AI agents had a near miss this year, and only 6 % can detect and undo the error. Start with a near-miss notebook and a "how do we undo it" line',
+      summary: 'On December 3, EY published a survey of 1,754 leaders at organizations that use AI agents: 99 % reported at least one agent issue or near miss in the past year that needed someone to step in, and 41 % let agents make or approve material business decisions. Yet only 6 % have what EY calls a chain of control: monitoring, detection before harm and the ability to roll back. Safety programs have known for decades that near misses are free warnings. A small business can collect them with a notebook, long before it buys monitoring software.',
+      takeaway: 'Put a near-miss notebook next to every automation or AI tool that acts on its own. Anyone who catches an error before it does damage writes one line: date, what almost happened, who noticed it and how. Once a month, read the notebook together and, for each automated action that appears, write how you would undo it if nobody caught it in time.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What EY found: agents everywhere, few ways to undo them',
+          paragraphs: [
+            'On December 3, 2026, EY released a survey run with Oxford Economics between July 17 and August 19 among 1,754 senior business and government leaders at organizations that use AI agents. According to EY, 99 % reported at least one agent issue or near miss in the past year that required intervention, and 53 % of those involved a potential impact such as data exposure or privacy problems. The figure includes incorrect actions caught before they took effect, and the survey did not measure severity. At the same time, 41 % said they let agents make or approve material business decisions.',
+            'EY then sorted the controls into steps. 65 % can halt an agent or revoke its access. Only 26 % add live monitoring with audit logs, 11 % add detection before financial or operational harm, and 6 % also have recovery, meaning they can roll back agent actions across most or all of their agents. EY calls that complete sequence a chain of control. Among organizations that reported an incorrect action, those with the full chain stopped every one before it took effect 77 % of the time, against 62 % for the rest, and were more likely to report time or cost savings (64 % against 39 %). EY itself warns that the survey cannot show whether controls cause savings or whether companies that already save invest more in controls; the answers are self-reported.',
+            'We read the survey through search excerpts of ey.com and of coverage by Fortune and TechInformed, because those pages do not load from our environment. In Costa Rica, INCAE held its Future Summit 2026 on December 2, with more than 200 business leaders and academics; according to Infobae, the impact of automation and AI on work was one of its central themes. We found no news dated this month about Lean Six Sigma or continuous improvement in the country.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The safety reading: a near miss is a free lesson',
+          paragraphs: [
+            'Occupational safety has a name for what EY counted: the near miss. OSHA\'s guidance describes it as an incident that could have caused damage or injury but did not, often by a small difference in timing or position. Its program guidelines ask employers to set up a way for workers to report close calls and near misses, to encourage them to do so, and to look for root causes instead of someone to blame. The logic is simple: a near miss shows that a hazard is not under control, and it costs nothing because nothing broke.',
+            'Read this way, the 99 % is not only bad news. It means almost every company already has a stock of free lessons about its agents and automations. The problem is that most of them are lost: the person who caught the wrong invoice fixed it, said "that was close" and moved on. Nobody wrote it down, so nobody learned which action keeps almost failing, or whether the business could have undone it if nobody had been looking.',
+            'EY\'s chain of control has three links: see what the agent does, detect the problem before it hurts, and undo it. The software for the first two can come later. The habit of writing near misses down and the question "how would we undo this?" can start this week.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the near-miss notebook and the undo line',
+          paragraphs: [
+            'Place a notebook next to each automation or AI tool that acts without waiting for a person: the one that sends invoices, answers clients, updates prices or books appointments. Anyone who catches an error before it causes harm writes one line with four parts: date, what almost happened, how it was noticed and who noticed it. Make two rules clear from day one: a line in the notebook is a thank-you, not a complaint, and anyone can write anonymously if they prefer. If people fear blame, the notebook stays empty and the lessons get lost again.',
+            'Once a month, read the notebook as a team for fifteen minutes. Group the lines by automated action ("sends invoice", "changes price", "replies to client") and, for each action that appears, answer one question on paper: if nobody had caught it, how would we undo it, and how long would it take? Write the answer as an undo line on a single sheet: "Invoice sent with the wrong amount: issue a credit note and call the client the same day; owner: accounting". If the honest answer is "we could not undo it", that action should not run without a person\'s approval until there is a way.',
+            'Synthetic example: a fictional hardware store in Heredia uses an assistant that answers WhatsApp quotes and a rule that updates prices from the supplier\'s list. In the first month the notebook gets nine lines: five quotes with a discount that no longer applied, three prices loaded without tax and one message sent to the wrong client. In the review, the team discovers that prices could be reverted from the previous list, but quotes already sent could not be taken back. They decide that quotes with a discount wait for a person\'s check, and two months later the notebook shows two lines a month instead of nine.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which error did someone on your team catch this month before it did damage, and where is it written down?',
+        'For each action an automation or AI tool takes on its own, could you undo it if nobody noticed for a week?',
+        'What would make a person on your team hesitate to report a near miss?'
+      ],
+      sources: [
+        { title: 'EY — The agentic AI paradox: control isn\'t a brake, it\'s an accelerator', url: 'https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator' },
+        { title: 'EY Newsroom — Organizations with connected AI agent controls more likely to report greater savings and to reinvest in growth (December 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth' },
+        { title: 'Fortune — 41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes (December 11, 2026)', url: 'https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/' },
+        { title: 'TechInformed — EY finds only 6% of orgs have full control of their AI agents', url: 'https://techinformed.com/ey-finds-only-6-of-orgs-have-full-control-of-their-ai-agents/' },
+        { title: 'OSHA — Recommended Practices for Safety and Health Programs', url: 'https://www.osha.gov/sites/default/files/publications/OSHA3885.pdf' },
+        { title: 'OSHA — Near Miss Reporting Policy (template)', url: 'https://www.osha.gov/sites/default/files/2021-07/Template%20for%20Near%20Miss%20Reporting%20Policy.pdf' },
+        { title: 'Infobae — AI, employment and leadership: more than 200 experts meet in Costa Rica (December 5, 2026)', url: 'https://www.infobae.com/costa-rica/2026/12/05/inteligencia-artificial-empleo-y-liderazgo-mas-de-200-expertos-se-reunen-en-costa-rica-para-analizar-el-futuro-de-america-latina/' }
+      ]
+    },
+    es: {
+      slug: 'casi-todas-las-empresas-tuvieron-un-casi-error-con-agentes-de-ia-cuaderno-de-casi-errores',
+      title: 'Casi todas las empresas que usan agentes de IA tuvieron un casi-error este año, y solo el 6 % puede detectar y deshacer el daño. Empiece con un cuaderno de casi-errores y una línea de "cómo lo deshacemos"',
+      summary: 'El 3 de diciembre, EY publicó una encuesta a 1.754 líderes de organizaciones que usan agentes de IA: el 99 % reportó al menos un problema o casi-error de un agente en el último año que obligó a alguien a intervenir, y el 41 % deja que los agentes tomen o aprueben decisiones de negocio importantes. Pero solo el 6 % tiene lo que EY llama una cadena de control: monitoreo, detección antes del daño y capacidad de revertir. Los programas de seguridad laboral saben desde hace décadas que los casi-accidentes son advertencias gratis. Una pyme puede recogerlos con un cuaderno, mucho antes de comprar software de monitoreo.',
+      takeaway: 'Ponga un cuaderno de casi-errores junto a cada automatización o herramienta de IA que actúa sola. Quien detecte un error antes de que haga daño escribe una línea: fecha, qué casi pasó, quién lo notó y cómo. Una vez al mes, lean el cuaderno juntos y, para cada acción automática que aparezca, escriban cómo la desharían si nadie la hubiera atrapado a tiempo.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué encontró EY: agentes en todas partes, pocas formas de deshacer lo que hacen',
+          paragraphs: [
+            'El 3 de diciembre de 2026, EY publicó una encuesta hecha con Oxford Economics entre el 17 de julio y el 19 de agosto a 1.754 líderes de empresas y gobiernos que usan agentes de IA. Según EY, el 99 % reportó al menos un problema o casi-error de un agente en el último año que requirió intervención, y el 53 % de esos casos implicaba un impacto potencial como exposición de datos o problemas de privacidad. La cifra incluye acciones incorrectas detectadas antes de que surtieran efecto, y la encuesta no midió la gravedad. Al mismo tiempo, el 41 % dijo que deja que los agentes tomen o aprueben decisiones de negocio importantes.',
+            'Luego EY ordenó los controles por escalones. El 65 % puede detener un agente o quitarle el acceso. Solo el 26 % suma monitoreo en vivo con bitácoras de auditoría, el 11 % suma detección antes de que haya daño financiero u operativo y el 6 % además puede recuperarse, es decir, revertir las acciones de la mayoría o de todos sus agentes. EY llama a esa secuencia completa una cadena de control. Entre las organizaciones que reportaron una acción incorrecta, las que tienen la cadena completa la detuvieron antes de que surtiera efecto el 77 % de las veces, frente al 62 % del resto, y reportaron ahorros de tiempo o costo con más frecuencia (64 % frente a 39 %). El mismo EY advierte que la encuesta no permite saber si los controles causan los ahorros o si las empresas que ya ahorran invierten más en controles; las respuestas son autorreportadas.',
+            'Leímos la encuesta en extractos de búsqueda de ey.com y de la cobertura de Fortune y TechInformed, porque esas páginas no cargan desde nuestro entorno. En Costa Rica, INCAE realizó su Future Summit 2026 el 2 de diciembre, con más de 200 líderes empresariales y académicos; según Infobae, el impacto de la automatización y la IA en el trabajo fue uno de sus ejes centrales. No encontramos noticias fechadas este mes sobre Lean Six Sigma o mejora continua en el país.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura de seguridad laboral: un casi-accidente es una lección gratis',
+          paragraphs: [
+            'La seguridad ocupacional tiene nombre para lo que contó EY: el casi-accidente. La guía de OSHA lo describe como un incidente que pudo causar daño o lesiones pero no lo hizo, muchas veces por una pequeña diferencia de tiempo o de posición. Sus lineamientos de programa piden a los empleadores crear una forma para que el personal reporte los casi-accidentes, animarlo a hacerlo y buscar causas raíz en lugar de culpables. La lógica es sencilla: un casi-accidente muestra que un peligro no está controlado, y no cuesta nada porque nada se rompió.',
+            'Leído así, el 99 % no es solo una mala noticia. Significa que casi todas las empresas ya tienen una reserva de lecciones gratis sobre sus agentes y automatizaciones. El problema es que la mayoría se pierde: quien atrapó la factura equivocada la corrigió, dijo "uy, por poco" y siguió. Nadie lo anotó, así que nadie aprendió cuál acción está a punto de fallar una y otra vez, ni si el negocio habría podido deshacerla si nadie hubiera estado mirando.',
+            'La cadena de control de EY tiene tres eslabones: ver lo que hace el agente, detectar el problema antes de que duela y deshacerlo. El software para los dos primeros puede venir después. El hábito de anotar los casi-errores y la pregunta "¿cómo deshacemos esto?" pueden empezar esta semana.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el cuaderno de casi-errores y la línea de deshacer',
+          paragraphs: [
+            'Ponga un cuaderno junto a cada automatización o herramienta de IA que actúa sin esperar a una persona: la que envía facturas, responde a clientes, actualiza precios o agenda citas. Quien detecte un error antes de que cause daño escribe una línea con cuatro partes: fecha, qué casi pasó, cómo se notó y quién lo notó. Deje claras dos reglas desde el primer día: una línea en el cuaderno es un agradecimiento, no una queja, y cualquiera puede escribir de forma anónima si lo prefiere. Si la gente teme que la culpen, el cuaderno queda vacío y las lecciones se vuelven a perder.',
+            'Una vez al mes, lean el cuaderno en equipo durante quince minutos. Agrupen las líneas por acción automática ("envía factura", "cambia precio", "responde al cliente") y, para cada acción que aparezca, respondan una pregunta en papel: si nadie lo hubiera atrapado, ¿cómo lo desharíamos y cuánto tardaríamos? Escriban la respuesta como una línea de deshacer en una sola hoja: "Factura enviada con monto equivocado: emitir nota de crédito y llamar al cliente el mismo día; responsable: contabilidad". Si la respuesta honesta es "no podríamos deshacerlo", esa acción no debería correr sin la aprobación de una persona hasta que exista una forma.',
+            'Ejemplo sintético: una ferretería ficticia en Heredia usa un asistente que responde cotizaciones por WhatsApp y una regla que actualiza precios desde la lista del proveedor. En el primer mes, el cuaderno recibe nueve líneas: cinco cotizaciones con un descuento que ya no aplicaba, tres precios cargados sin impuesto y un mensaje enviado al cliente equivocado. En la revisión, el equipo descubre que los precios se podían revertir desde la lista anterior, pero las cotizaciones ya enviadas no se podían recoger. Deciden que las cotizaciones con descuento esperen la revisión de una persona, y dos meses después el cuaderno muestra dos líneas al mes en lugar de nueve.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué error atrapó alguien de su equipo este mes antes de que hiciera daño, y dónde quedó anotado?',
+        'Para cada acción que una automatización o herramienta de IA hace sola, ¿podría deshacerla si nadie lo notara durante una semana?',
+        '¿Qué haría dudar a una persona de su equipo antes de reportar un casi-error?'
+      ],
+      sources: [
+        { title: 'EY — La paradoja de la IA agéntica: el control no es un freno, es un acelerador', url: 'https://www.ey.com/en_gl/insights/ai/the-agentic-ai-paradox-control-isnt-a-brake-its-an-accelerator' },
+        { title: 'EY Newsroom — Las organizaciones con controles conectados para agentes de IA reportan más ahorros y reinversión (diciembre de 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth' },
+        { title: 'Fortune — El 41 % de las empresas deja que agentes de IA aprueben decisiones importantes; solo el 6 % puede detectar y deshacer errores (11 de diciembre de 2026)', url: 'https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/' },
+        { title: 'TechInformed — EY: solo el 6 % de las organizaciones controla por completo a sus agentes de IA', url: 'https://techinformed.com/ey-finds-only-6-of-orgs-have-full-control-of-their-ai-agents/' },
+        { title: 'OSHA — Prácticas recomendadas para programas de seguridad y salud', url: 'https://www.osha.gov/sites/default/files/publications/OSHA3885.pdf' },
+        { title: 'OSHA — Política de reporte de casi-accidentes (plantilla)', url: 'https://www.osha.gov/sites/default/files/2021-07/Template%20for%20Near%20Miss%20Reporting%20Policy.pdf' },
+        { title: 'Infobae — Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica (5 de diciembre de 2026)', url: 'https://www.infobae.com/costa-rica/2026/12/05/inteligencia-artificial-empleo-y-liderazgo-mas-de-200-expertos-se-reunen-en-costa-rica-para-analizar-el-futuro-de-america-latina/' }
+      ]
+    }
   }
 ];
