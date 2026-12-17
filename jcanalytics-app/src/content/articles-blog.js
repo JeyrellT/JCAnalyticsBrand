@@ -3777,5 +3777,108 @@ export const blogArticles = [
         { title: 'Infobae — Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica (5 de diciembre de 2026)', url: 'https://www.infobae.com/costa-rica/2026/12/05/inteligencia-artificial-empleo-y-liderazgo-mas-de-200-expertos-se-reunen-en-costa-rica-para-analizar-el-futuro-de-america-latina/' }
       ]
     }
+  },
+  {
+    id: 'traveler-card-ai-time-saved-dec-2026',
+    topic: 'operations',
+    image: '/projects/caviq/pulse-desktop.webp',
+    minutes: 5,
+    published: '2026-12-17',
+    en: {
+      slug: 'workers-say-ai-could-do-44-percent-of-their-tasks-follow-one-order-with-a-traveler-card',
+      title: 'Workers say AI could already do 44 % of their tasks, yet productivity moves by a point at most. Follow one order with a traveler card to see where the saved time goes',
+      summary: 'Anthropic\'s December 15 Economic Index report found that workers in AI-exposed jobs feel much more productive and believe AI could do 44 % of their tasks on its own, while the extra productivity growth in the US economy is cautiously estimated at 0.3 to 1 point a year. A week earlier, EY reported that almost every employee uses AI but that value is lost where work has not been redesigned. Lean has a simple explanation: speeding up one step does little when most of the time is spent waiting between steps. A paper card that travels with one order shows where that is happening.',
+      takeaway: 'Pick one real order, request or case and staple a traveler card to it. At every step, the person who receives it writes the time it arrived, the time they started and the time they passed it on. After a week, add up the hands-on minutes and the waiting minutes. Before automating or adding AI to any step, check whether that step is where the order actually waits.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What the new reports say: people feel faster, the economy barely notices',
+          paragraphs: [
+            'On December 15, 2026, Anthropic published the December edition of its Economic Index, titled "Undercurrents". Its survey invites a new random sample of Claude users on personal plans each month; between April and October, the share of workers in more AI-exposed jobs who say AI raises their productivity "a lot" or "enormously" rose from 73 % to 84 %, and workers across all jobs now estimate that AI could do 44 % of their work tasks entirely on its own, up from 36 % in April. Because the respondents already use Claude, they are not a picture of all workers, and Anthropic makes the model it is measuring.',
+            'The economy-wide numbers are much smaller. In the quarter of US industries most exposed to AI, annual labor productivity growth sped up by 6 percentage points more than in other industries, but the report\'s cautious estimate is that AI has added 0.3 to 1 percentage point a year to US productivity growth since 2025, and it found no visible effect on unemployment or wages. Only 25 % of US firms report using AI for work, up from 17 % a year ago. We read the report directly on anthropic.com.',
+            'On December 9, EY released its 2026 Work Reimagined study, based on 21,500 employees surveyed in August and September. According to EY, 95 % use AI at work and 68 % use it daily, and the study\'s own headline is that value is lost where work has not been redesigned. We saw that study only through search excerpts, because ey.com does not load from our environment. In Costa Rica, a recent opinion column in Semanario Universidad makes the same point: adopting AI is not the same as becoming more productive, and automating a broken process only speeds up the inefficiency. We could not confirm its date. We found no news dated this month about Lean Six Sigma or continuous improvement in the country.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: the saved minutes leak into the waiting',
+          paragraphs: [
+            'The Lean Enterprise Institute separates two times. Processing time is the time a person needs to do the work at one step. Lead time is the time one piece takes to move through the whole process, from start to finish, including every wait in between. In LEI\'s value-stream examples the gap is huge: hours of real work inside weeks of lead time. When that is the case, making one step twice as fast barely changes what the client feels, because the order still sits in the same inboxes and queues.',
+            'That is a plausible reading of the two reports together. A person who drafts a quote in ten minutes instead of forty truly is more productive at that step. But if the quote then waits two days for a manager\'s approval and one more day for someone to send it, the client receives it at the same time as before, and the thirty minutes saved turn into more email, more drafts or simply slack. Nobody lost anything, and nobody gained much either.',
+            'The fix is not to stop using AI. It is to look at the whole flow before choosing where to apply it, and to decide on purpose what the freed time will be used for. Both start with knowing where an order actually waits, and that can be measured with paper.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the traveler card',
+          paragraphs: [
+            'Choose one type of work that matters to clients: a quote, a purchase order, a repair, a loan application. Print a half-page card with one row per step and three columns: arrived, started, passed on. Staple it to a real case (or tape it to the folder, or keep it beside the screen for digital work) and ask each person who touches it to write the three times. Run five cases over a week. Nobody needs to change how they work; the card only watches.',
+            'At the end of the week, sit down with the five cards and, for each step, add up two numbers: minutes of work (from started to passed on) and minutes of waiting (from arrived to started, plus the gaps between steps). Circle the step with the most waiting. That is where an order spends its life, and that is where any improvement, with or without AI, will be felt by the client. Then ask a second question for each step where AI already saves time: what are those minutes used for now? Write the answer on the same sheet, and if it is "nothing in particular", decide together where they should go.',
+            'Synthetic example: a fictional air-conditioning installer in Cartago uses AI to draft quotes and cuts that step from 45 to 10 minutes, but clients still complain that quotes take days. Five traveler cards show the real picture: about 1 hour of work across all steps and an average of 3.5 days of waiting, most of it while the quote sits in the owner\'s inbox waiting for a price check. The team agrees that quotes below a set amount, using the standard price list, go out without that check, and the owner reviews the rest at two fixed times a day. The next five cards show an average lead time of one day, with the same AI and no new software.'
+          ]
+        }
+      ],
+      discussion: [
+        'Where did the last order you delivered spend most of its time: being worked on or waiting?',
+        'For each task where AI already saves your team time, what are those minutes used for now?',
+        'Which approval or handoff in your process exists out of habit rather than because it catches real errors?'
+      ],
+      sources: [
+        { title: 'Anthropic — Anthropic Economic Index report: Undercurrents (December 15, 2026)', url: 'https://www.anthropic.com/research/economic-index-december-2026-report' },
+        { title: 'EY Newsroom — EY study finds AI is everywhere, but value is lost where work hasn\'t been redesigned (December 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned' },
+        { title: 'EY — Work Reimagined Survey', url: 'https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey' },
+        { title: 'Lean Enterprise Institute — Value-stream mapping', url: 'https://www.lean.org/lexicon-terms/value-stream-mapping/' },
+        { title: 'Lean Enterprise Institute — Understanding the fundamentals of value-stream mapping', url: 'https://www.lean.org/the-lean-post/articles/understanding-the-fundamentals-of-value-stream-mapping/' },
+        { title: 'Semanario Universidad — Costa Rica and artificial intelligence: adopting technology is not the same as becoming more productive (opinion)', url: 'https://semanariouniversidad.com/opinion/costa-rica-frente-a-la-inteligencia-artificial-adoptar-tecnologia-no-es-lo-mismo-que-ser-mas-productivos/' }
+      ]
+    },
+    es: {
+      slug: 'trabajadores-dicen-que-la-ia-podria-hacer-el-44-por-ciento-de-sus-tareas-tarjeta-viajera',
+      title: 'Los trabajadores dicen que la IA ya podría hacer el 44 % de sus tareas, pero la productividad sube un punto como mucho. Siga una orden con una tarjeta viajera para ver adónde se va el tiempo ahorrado',
+      summary: 'El informe del Índice Económico de Anthropic del 15 de diciembre encontró que quienes trabajan en puestos expuestos a la IA se sienten mucho más productivos y creen que la IA podría hacer sola el 44 % de sus tareas, mientras que el crecimiento adicional de la productividad en la economía de EE. UU. se estima, con cautela, entre 0,3 y 1 punto al año. Una semana antes, EY reportó que casi todo el personal usa IA, pero que el valor se pierde donde el trabajo no se ha rediseñado. Lean tiene una explicación sencilla: acelerar un paso sirve de poco cuando la mayor parte del tiempo se va en esperas entre pasos. Una tarjeta de papel que viaja con una orden muestra dónde pasa eso.',
+      takeaway: 'Escoja una orden, solicitud o caso real y engrápele una tarjeta viajera. En cada paso, quien la recibe anota la hora en que llegó, la hora en que empezó y la hora en que la pasó al siguiente. Después de una semana, sume los minutos de trabajo y los minutos de espera. Antes de automatizar o agregar IA a cualquier paso, confirme que ese paso es donde la orden realmente espera.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué dicen los informes nuevos: la gente se siente más rápida, la economía apenas lo nota',
+          paragraphs: [
+            'El 15 de diciembre de 2026, Anthropic publicó la edición de diciembre de su Índice Económico, titulada "Undercurrents" (corrientes de fondo). Su encuesta invita cada mes a una nueva muestra aleatoria de personas que usan Claude con planes personales; entre abril y octubre, la proporción de quienes trabajan en puestos más expuestos a la IA y dicen que la IA aumenta su productividad "mucho" o "enormemente" subió de 73 % a 84 %, y en todos los puestos la gente estima ahora que la IA podría hacer completamente sola el 44 % de sus tareas, frente al 36 % en abril. Como quienes responden ya usan Claude, no representan a todos los trabajadores, y Anthropic fabrica el modelo que está midiendo.',
+            'Las cifras de toda la economía son mucho más pequeñas. En la cuarta parte de las industrias de EE. UU. más expuestas a la IA, el crecimiento anual de la productividad laboral se aceleró 6 puntos porcentuales más que en las demás, pero la estimación prudente del informe es que la IA ha sumado entre 0,3 y 1 punto porcentual al año al crecimiento de la productividad del país desde 2025, y no encontró un efecto visible sobre el desempleo ni los salarios. Solo el 25 % de las empresas de EE. UU. reporta usar IA en el trabajo, frente al 17 % hace un año. Leímos el informe directamente en anthropic.com.',
+            'El 9 de diciembre, EY publicó su estudio Work Reimagined 2026, basado en 21.500 personas encuestadas en agosto y septiembre. Según EY, el 95 % usa IA en el trabajo y el 68 % la usa a diario, y el titular del propio estudio es que el valor se pierde donde el trabajo no se ha rediseñado. Ese estudio lo vimos solo en extractos de búsqueda, porque ey.com no carga desde nuestro entorno. En Costa Rica, una columna de opinión reciente en Semanario Universidad dice lo mismo: adoptar IA no es lo mismo que ser más productivos, y automatizar un proceso roto solo acelera la ineficiencia. No pudimos confirmar su fecha. No encontramos noticias fechadas este mes sobre Lean Six Sigma o mejora continua en el país.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: los minutos ahorrados se escurren en las esperas',
+          paragraphs: [
+            'El Lean Enterprise Institute distingue dos tiempos. El tiempo de proceso es lo que una persona necesita para hacer el trabajo en un paso. El tiempo de entrega (lead time) es lo que tarda una pieza en recorrer todo el proceso, de principio a fin, incluidas todas las esperas intermedias. En los ejemplos de mapeo de flujo de valor del LEI la diferencia es enorme: horas de trabajo real dentro de semanas de tiempo de entrega. Cuando eso pasa, hacer un paso el doble de rápido casi no cambia lo que siente el cliente, porque la orden sigue detenida en las mismas bandejas y colas.',
+            'Es una lectura razonable de los dos informes juntos. Quien redacta una cotización en diez minutos en vez de cuarenta sí es más productivo en ese paso. Pero si la cotización luego espera dos días la aprobación de una jefatura y un día más a que alguien la envíe, el cliente la recibe igual que antes, y los treinta minutos ahorrados se convierten en más correos, más borradores o simplemente holgura. Nadie perdió nada, pero nadie ganó mucho tampoco.',
+            'La salida no es dejar de usar IA. Es mirar el flujo completo antes de decidir dónde aplicarla, y decidir a propósito en qué se usará el tiempo liberado. Las dos cosas empiezan por saber dónde espera realmente una orden, y eso se puede medir con papel.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la tarjeta viajera',
+          paragraphs: [
+            'Escoja un tipo de trabajo que les importe a los clientes: una cotización, una orden de compra, una reparación, una solicitud de crédito. Imprima una tarjeta de media página con una fila por paso y tres columnas: llegó, empezó, lo pasó. Engrápela a un caso real (o péguela al fólder, o téngala junto a la pantalla si el trabajo es digital) y pida a cada persona que lo toque que anote las tres horas. Haga cinco casos durante una semana. Nadie tiene que cambiar su forma de trabajar; la tarjeta solo observa.',
+            'Al final de la semana, siéntense con las cinco tarjetas y, para cada paso, sumen dos números: minutos de trabajo (de "empezó" a "lo pasó") y minutos de espera (de "llegó" a "empezó", más los huecos entre pasos). Encierren en un círculo el paso con más espera. Ahí es donde la orden pasa su vida, y ahí es donde cualquier mejora, con o sin IA, la va a notar el cliente. Luego hagan una segunda pregunta para cada paso donde la IA ya ahorra tiempo: ¿en qué se usan ahora esos minutos? Anoten la respuesta en la misma hoja y, si es "en nada en particular", decidan juntos adónde deberían ir.',
+            'Ejemplo sintético: una empresa ficticia de instalación de aire acondicionado en Cartago usa IA para redactar cotizaciones y baja ese paso de 45 a 10 minutos, pero los clientes siguen quejándose de que las cotizaciones tardan días. Cinco tarjetas viajeras muestran la imagen real: cerca de 1 hora de trabajo sumando todos los pasos y un promedio de 3,5 días de espera, casi todo mientras la cotización está en la bandeja del dueño esperando una revisión de precio. El equipo acuerda que las cotizaciones por debajo de cierto monto, con la lista de precios estándar, salgan sin esa revisión, y el dueño revisa las demás en dos horarios fijos al día. Las siguientes cinco tarjetas muestran un tiempo de entrega promedio de un día, con la misma IA y sin software nuevo.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Dónde pasó más tiempo la última orden que entregaron: en manos de alguien o esperando?',
+        'Para cada tarea en la que la IA ya le ahorra tiempo a su equipo, ¿en qué se usan ahora esos minutos?',
+        '¿Qué aprobación o traspaso de su proceso existe por costumbre y no porque atrape errores reales?'
+      ],
+      sources: [
+        { title: 'Anthropic — Informe del Índice Económico de Anthropic: Undercurrents (15 de diciembre de 2026)', url: 'https://www.anthropic.com/research/economic-index-december-2026-report' },
+        { title: 'EY Newsroom — Estudio de EY: la IA está en todas partes, pero el valor se pierde donde el trabajo no se ha rediseñado (diciembre de 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned' },
+        { title: 'EY — Encuesta Work Reimagined', url: 'https://www.ey.com/en_gl/insights/workforce/work-reimagined-survey' },
+        { title: 'Lean Enterprise Institute — Mapeo del flujo de valor (value-stream mapping)', url: 'https://www.lean.org/lexicon-terms/value-stream-mapping/' },
+        { title: 'Lean Enterprise Institute — Fundamentos del mapeo del flujo de valor', url: 'https://www.lean.org/the-lean-post/articles/understanding-the-fundamentals-of-value-stream-mapping/' },
+        { title: 'Semanario Universidad — Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos (opinión)', url: 'https://semanariouniversidad.com/opinion/costa-rica-frente-a-la-inteligencia-artificial-adoptar-tecnologia-no-es-lo-mismo-que-ser-mas-productivos/' }
+      ]
+    }
   }
 ];
