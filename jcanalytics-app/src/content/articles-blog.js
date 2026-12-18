@@ -3880,5 +3880,110 @@ export const blogArticles = [
         { title: 'Semanario Universidad — Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos (opinión)', url: 'https://semanariouniversidad.com/opinion/costa-rica-frente-a-la-inteligencia-artificial-adoptar-tecnologia-no-es-lo-mismo-que-ser-mas-productivos/' }
       ]
     }
+  },
+  {
+    id: 'henkaten-board-workspace-agents-feb-2027',
+    topic: 'operations',
+    image: '/projects/caviq/crm-desktop.webp',
+    minutes: 5,
+    published: '2026-12-18',
+    en: {
+      slug: 'google-changes-how-ai-agents-reach-gmail-and-drive-on-february-1-mark-it-on-a-change-point-board',
+      title: 'On February 1, Google changes how outside AI agents reach Gmail and Drive. Treat it like Toyota treats a change on the line: mark it on a change-point board',
+      summary: 'Google has made its Workspace MCP servers and command-line tool generally available and, from February 1, 2027, outside AI agents that read Gmail, Drive or Calendar data will have to go through them instead of calling the APIs directly. A new addendum also limits what those tools can keep and bans training models on that data. For a small business that connected an assistant, a CRM or a scheduler to its email, this is a planned change in a tool it depends on. Lean has a name for that moment, henkaten or change point, and a simple paper board to manage it.',
+      takeaway: 'Draw your main process as boxes on a whiteboard. Put a colored magnet or sticky note on every box where something will change in the next 60 days: a person, a tool, the information it receives or the way it is done. Google\'s February 1 date goes on every box where a tool touches Gmail, Drive or Calendar. For each marked box, write who checks the first results after the change and how.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What Google announced and when it applies',
+          paragraphs: [
+            'In late November 2026, Google\'s Workspace Updates blog announced that its MCP servers for Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat and Tasks, and its official Workspace command-line tool, are generally available. MCP is the open protocol many AI agents use to connect to other systems. In the same announcement and in its developer release notes, Google says that from February 1, 2027, external AI agents or similar tools that obtain data from Workspace APIs must use those MCP servers or the command-line tool. Internal agents, built by an organization for its own use, are not required to use MCP. The change has been widely covered by the tech press this month.',
+            'Google also introduced two usage tiers. The free Standard tier is capped, for the MCP servers, at 5,000 requests per day per project and per product; a paid Scaled tier offers more, with billing starting April 1, 2027. According to the developer notes, external agents that keep calling the REST APIs directly after February 1 fall under Standard limits whatever their tier. Administrators get new controls under Security > API Controls: which external AI tools may connect, rules requiring a person to confirm certain agent actions, and audit logs of what agents did. Existing data-loss-prevention rules also apply when someone uses an agent.',
+            'A new Workspace AI Tools Addendum, effective the same day, forbids those tools from using user data to train, fine-tune or evaluate models, from keeping certain technical information for more than 30 days, and from retaining user data after the tool is disconnected. We read all of this in search excerpts of Google\'s own pages, because Google\'s blog and developer sites do not load from our environment; Google\'s pages do not name specific third-party products, so whether a given tool you use is affected is a question for its vendor. In Costa Rica we found no news dated this month about Lean Six Sigma or continuous improvement.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: a change point is when defects sneak in',
+          paragraphs: [
+            'Toyota calls it henkaten, usually translated as change point management. The idea is simple: when nothing changes, a stable process keeps producing good results, and normal daily management is enough. Problems in safety, quality, speed or cost tend to appear right after something changes in the people, the machines, the materials or the method (the 4Ms, sometimes extended with measurement and environment). So the moment of change deserves extra attention, planned in advance.',
+            'Lean practitioners describe a visual board for this. The process is drawn as boxes, and colored magnets mark the boxes where something changed today or will change soon: a new operator, a repaired machine, a new supplier, a revised instruction. The Lean Enterprise Institute describes change point management as a way to respond to change and escalate unplanned changes in a controlled manner, instead of discovering them through customer complaints.',
+            'An office rarely sees its software as a machine on the line, but it is. If a sales assistant drafts replies from Gmail, or a CRM files attachments from Drive, the way it connects may change on February 1, and its daily request limits may change too. Most likely nothing visible will happen. But "most likely" is exactly the situation henkaten was designed for: the cheap moment to check is the first week, not the month when a client asks why their quote never arrived.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the change-point board',
+          paragraphs: [
+            'Take a whiteboard or a large sheet of paper and draw your main process as five to eight boxes, from "request arrives" to "client receives". Under each box, write the tools it uses. Then, with the team, go box by box and ask four questions about the next 60 days: will a person change (vacation, new hire, rotation)? Will a tool change (an update, a new plan, a provider rule like Google\'s)? Will the information it receives change (a new form, a new supplier)? Will the way of doing it change (a new instruction or approval)? Put a magnet or a colored sticky note on every box with a yes, and write the date next to it.',
+            'For each marked box, add two short lines: who checks the first results after the change, and what they check (for example, "Ana compares the first 20 automatic replies against the client list" or "Luis confirms the CRM filed every attachment that week"). Remove the magnet only when that check is done and nothing odd appeared. Review the board for five minutes in the weekly meeting. For Google\'s change in particular, one useful first step is a list, on the same board, of every outside tool that connects to your company Gmail or Drive, with a box to tick once its vendor has confirmed how it will connect after February 1.',
+            'Synthetic example: a fictional real-estate agency in Heredia uses an AI assistant that reads its shared inbox to draft replies to inquiries, and a CRM that saves contract attachments from Drive. Drawing the board, the team marks three boxes: "inquiry arrives" and "contract filed" for the February 1 change, and "visit scheduled" because the person who coordinates visits starts vacation the same week. They ask both vendors how they will connect after February 1, and the assistant\'s vendor confirms it is moving to Google\'s MCP server in January. They agree that during the first week of February the office manager compares every drafted reply with the original inquiry before sending, and the agent covering visits gets a one-page checklist. On February 6 the checks show two replies with a missing attachment; the vendor fixes a setting the same day, before any client notices.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which outside tools can read your company email, files or calendar today, and who in your team knows the full list?',
+        'What is the last change in a person, tool or instruction that caused a problem nobody saw coming?',
+        'For your most important process, who checks the first results after something changes, and how would they know?'
+      ],
+      sources: [
+        { title: 'Google Workspace Updates — Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies (November 2026)', url: 'https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html' },
+        { title: 'Google for Developers — Google Workspace developer release notes', url: 'https://developers.google.com/workspace/release-notes' },
+        { title: 'Google for Developers — Usage tiers and quotas for Google Workspace APIs and MCP servers', url: 'https://developers.google.com/workspace/guides/quota-usage-tiers' },
+        { title: 'Google Workspace — Workspace AI Tools Addendum', url: 'https://workspace.google.com/terms/ai-tools/' },
+        { title: 'Google Workspace Blog — Built for trust and control: new AI agent protections and developer tools in Google Workspace', url: 'https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace' },
+        { title: 'Lean Enterprise Institute — Getting a jump on unplanned changes', url: 'https://www.lean.org/the-lean-post/articles/getting-a-jump-on-unplanned-changes/' },
+        { title: 'AllAboutLean — Toyota change point management: henkaten', url: 'https://www.allaboutlean.com/henkaten/' }
+      ]
+    },
+    es: {
+      slug: 'google-cambia-como-los-agentes-de-ia-entran-a-gmail-y-drive-el-1-de-febrero-marquelo-en-un-tablero-de-puntos-de-cambio',
+      title: 'El 1 de febrero, Google cambia cómo los agentes de IA externos entran a Gmail y Drive. Trátelo como Toyota trata un cambio en la línea: márquelo en un tablero de puntos de cambio',
+      summary: 'Google puso en disponibilidad general sus servidores MCP y su herramienta de línea de comandos para Workspace y, a partir del 1 de febrero de 2027, los agentes de IA externos que lean datos de Gmail, Drive o Calendar tendrán que pasar por ellos en lugar de llamar directamente a las API. Un anexo nuevo también limita lo que esas herramientas pueden guardar y prohíbe entrenar modelos con esos datos. Para una pyme que conectó un asistente, un CRM o una agenda a su correo, es un cambio planificado en una herramienta de la que depende. Lean tiene un nombre para ese momento, henkaten o punto de cambio, y un tablero de papel sencillo para manejarlo.',
+      takeaway: 'Dibuje su proceso principal como cajas en una pizarra. Ponga un imán o una nota adhesiva de color en cada caja donde algo vaya a cambiar en los próximos 60 días: una persona, una herramienta, la información que recibe o la forma de hacerlo. La fecha del 1 de febrero de Google va en cada caja donde una herramienta toca Gmail, Drive o Calendar. Para cada caja marcada, escriba quién revisa los primeros resultados después del cambio y cómo.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué anunció Google y desde cuándo aplica',
+          paragraphs: [
+            'A finales de noviembre de 2026, el blog Workspace Updates de Google anunció la disponibilidad general de sus servidores MCP para Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat y Tasks, y de su herramienta oficial de línea de comandos para Workspace. MCP es el protocolo abierto que usan muchos agentes de IA para conectarse a otros sistemas. En ese mismo anuncio y en sus notas de versión para desarrolladores, Google indica que, a partir del 1 de febrero de 2027, los agentes de IA externos o herramientas similares que obtengan datos de las API de Workspace deberán usar esos servidores MCP o la herramienta de línea de comandos. Los agentes internos, hechos por una organización para su propio uso, no están obligados a usar MCP. La prensa tecnológica ha cubierto ampliamente el cambio este mes.',
+            'Google también creó dos niveles de uso. El nivel Standard, gratuito, tiene un tope para los servidores MCP de 5.000 solicitudes por día, por proyecto y por producto; un nivel Scaled, de pago, ofrece más, con cobro a partir del 1 de abril de 2027. Según las notas para desarrolladores, los agentes externos que sigan llamando directamente a las API REST después del 1 de febrero quedan con los límites de Standard, sin importar su nivel. Quienes administran Workspace reciben controles nuevos en Seguridad > Controles de API: qué herramientas de IA externas pueden conectarse, reglas que exigen que una persona confirme ciertas acciones del agente y registros de auditoría de lo que hicieron los agentes. Las reglas de prevención de pérdida de datos que ya existen también aplican cuando alguien usa un agente.',
+            'Un nuevo anexo, el Workspace AI Tools Addendum, vigente desde la misma fecha, prohíbe a esas herramientas usar datos de los usuarios para entrenar, ajustar o evaluar modelos, guardar cierta información técnica por más de 30 días y conservar datos de los usuarios después de desconectar la herramienta. Todo esto lo leímos en extractos de búsqueda de las propias páginas de Google, porque su blog y su sitio para desarrolladores no cargan desde nuestro entorno; las páginas de Google no mencionan productos de terceros específicos, así que si una herramienta que usted usa se ve afectada es una pregunta para su proveedor. En Costa Rica no encontramos noticias fechadas este mes sobre Lean Six Sigma o mejora continua.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: los defectos se cuelan en el punto de cambio',
+          paragraphs: [
+            'Toyota lo llama henkaten, que suele traducirse como gestión de puntos de cambio. La idea es sencilla: cuando nada cambia, un proceso estable sigue dando buenos resultados y basta la gestión diaria normal. Los problemas de seguridad, calidad, velocidad o costo tienden a aparecer justo después de que algo cambia en las personas, las máquinas, los materiales o el método (las 4M, a veces ampliadas con medición y entorno). Por eso el momento del cambio merece atención extra, planificada con anticipación.',
+            'Quienes practican Lean describen un tablero visual para esto. El proceso se dibuja como cajas, e imanes de colores marcan las cajas donde algo cambió hoy o va a cambiar pronto: un operario nuevo, una máquina reparada, un proveedor nuevo, una instrucción revisada. El Lean Enterprise Institute describe la gestión de puntos de cambio como una forma de responder al cambio y escalar los cambios no planificados de manera controlada, en lugar de descubrirlos por las quejas de los clientes.',
+            'Una oficina rara vez ve su software como una máquina de la línea, pero lo es. Si un asistente de ventas redacta respuestas desde Gmail, o un CRM archiva adjuntos desde Drive, la forma en que se conecta puede cambiar el 1 de febrero, y también sus límites diarios de solicitudes. Lo más probable es que no pase nada visible. Pero "lo más probable" es justo la situación para la que se diseñó el henkaten: el momento barato para revisar es la primera semana, no el mes en que un cliente pregunta por qué nunca le llegó su cotización.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el tablero de puntos de cambio',
+          paragraphs: [
+            'Tome una pizarra o un pliego de papel grande y dibuje su proceso principal en cinco a ocho cajas, desde "llega la solicitud" hasta "el cliente recibe". Debajo de cada caja, escriba las herramientas que usa. Luego, con el equipo, recorran caja por caja con cuatro preguntas sobre los próximos 60 días: ¿cambiará una persona (vacaciones, ingreso nuevo, rotación)? ¿Cambiará una herramienta (una actualización, un plan nuevo, una regla del proveedor como la de Google)? ¿Cambiará la información que recibe (un formulario nuevo, un proveedor nuevo)? ¿Cambiará la forma de hacerlo (una instrucción o aprobación nueva)? Pongan un imán o una nota adhesiva de color en cada caja con un sí, y anoten la fecha al lado.',
+            'Para cada caja marcada, agreguen dos líneas cortas: quién revisa los primeros resultados después del cambio y qué revisa (por ejemplo, "Ana compara las primeras 20 respuestas automáticas con la lista de clientes" o "Luis confirma que el CRM archivó todos los adjuntos de esa semana"). Quiten el imán solo cuando esa revisión esté hecha y no haya aparecido nada raro. Revisen el tablero cinco minutos en la reunión semanal. Para el cambio de Google en particular, un primer paso útil es una lista, en el mismo tablero, de todas las herramientas externas que se conectan al Gmail o al Drive de la empresa, con una casilla para marcar cuando su proveedor haya confirmado cómo se conectará después del 1 de febrero.',
+            'Ejemplo sintético: una agencia inmobiliaria ficticia en Heredia usa un asistente de IA que lee su bandeja compartida para redactar respuestas a consultas, y un CRM que guarda los adjuntos de contratos desde Drive. Al dibujar el tablero, el equipo marca tres cajas: "llega la consulta" y "contrato archivado" por el cambio del 1 de febrero, y "visita agendada" porque la persona que coordina las visitas sale de vacaciones esa misma semana. Preguntan a ambos proveedores cómo se conectarán después del 1 de febrero, y el del asistente confirma que pasa al servidor MCP de Google en enero. Acuerdan que, durante la primera semana de febrero, la administradora compare cada respuesta redactada con la consulta original antes de enviarla, y quien cubre las visitas recibe una lista de verificación de una página. El 6 de febrero las revisiones muestran dos respuestas sin un adjunto; el proveedor corrige un ajuste ese mismo día, antes de que algún cliente lo note.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué herramientas externas pueden leer hoy el correo, los archivos o el calendario de su empresa, y quién en su equipo conoce la lista completa?',
+        '¿Cuál fue el último cambio en una persona, herramienta o instrucción que causó un problema que nadie vio venir?',
+        'En su proceso más importante, ¿quién revisa los primeros resultados después de un cambio, y cómo se daría cuenta?'
+      ],
+      sources: [
+        { title: 'Google Workspace Updates — Acceso de agentes simplificado y bajo control de la organización: servidores MCP, CLI, niveles de uso estandarizados y políticas de administración (noviembre de 2026)', url: 'https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html' },
+        { title: 'Google for Developers — Notas de versión para desarrolladores de Google Workspace', url: 'https://developers.google.com/workspace/release-notes' },
+        { title: 'Google for Developers — Niveles de uso y cuotas de las API y servidores MCP de Google Workspace', url: 'https://developers.google.com/workspace/guides/quota-usage-tiers' },
+        { title: 'Google Workspace — Workspace AI Tools Addendum (anexo de herramientas de IA)', url: 'https://workspace.google.com/terms/ai-tools/' },
+        { title: 'Blog de Google Workspace — Nuevas protecciones para agentes de IA y herramientas para desarrolladores en Google Workspace', url: 'https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace' },
+        { title: 'Lean Enterprise Institute — Cómo adelantarse a los cambios no planificados', url: 'https://www.lean.org/the-lean-post/articles/getting-a-jump-on-unplanned-changes/' },
+        { title: 'AllAboutLean — Gestión de puntos de cambio de Toyota: henkaten', url: 'https://www.allaboutlean.com/henkaten/' }
+      ]
+    }
   }
 ];
