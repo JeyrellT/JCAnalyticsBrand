@@ -85,7 +85,8 @@ try {
     await page.screenshot({ path: resolve(screenshotDir, `assistant-${language}-${width}.png`) });
     await page.keyboard.press('Escape');
     await page.waitForFunction(() => !document.querySelector('.assistant-dialog').open);
-    assert.equal(await page.$eval('.assistant-launcher', node => node === document.activeElement && node.getAttribute('aria-expanded') === 'false'), true);
+    // El evento close del diálogo es asíncrono: React actualiza el foco y aria-expanded un instante después.
+    await page.waitForFunction(() => { const node = document.querySelector('.assistant-launcher'); return node === document.activeElement && node.getAttribute('aria-expanded') === 'false'; });
     await page.click('.assistant-launcher');
     assert.equal(await page.$$eval('.assistant-message', nodes => nodes.length), 7);
     await page.click('.assistant-header button');
