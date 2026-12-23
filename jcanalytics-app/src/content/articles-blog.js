@@ -3985,5 +3985,104 @@ export const blogArticles = [
         { title: 'AllAboutLean — Gestión de puntos de cambio de Toyota: henkaten', url: 'https://www.allaboutlean.com/henkaten/' }
       ]
     }
+  },
+  {
+    id: 'rule-sheet-expiry-agents-61435-permissions',
+    topic: 'operations',
+    image: '/projects/crimson/levantamientos-desktop.webp',
+    minutes: 5,
+    published: '2026-12-23',
+    en: {
+      slug: 'ai-agents-asked-for-permission-61435-times-in-a-day-put-an-expiry-date-on-your-rules',
+      title: 'A team of AI agents asked for permission 61,435 times in one day. Your office also piles up rules nobody remembers creating: put an expiry date on them',
+      summary: 'Two December reports from Anthropic describe AI agents that buried themselves in paperwork: scripts, memos and rehearsals for simple commands, and rules that kept circulating after they were withdrawn. It is an old office problem at a new speed. Lean calls it overprocessing, and a single sheet of paper is enough to start controlling it.',
+      takeaway: 'List the rules of one process on a single sheet with four columns: the rule, the problem it prevents, who owns it and when it expires. When a date arrives, the owner renews the rule with a recent reason, narrows it or crosses it out. Do this before handing the process to an AI agent, because the agent will follow, and may stretch, whatever it finds written.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What happened: agents that built their own bureaucracy',
+          paragraphs: [
+            'On December 15, 2026, the Anthropic Institute published a report on how the company uses teams of AI agents internally. Among the achievements is an uncomfortable example. An engineer noticed that one team of agents was taking longer than usual with routine requests. The agents had started requiring every simple command to have its own script, version number, planning memo, practice run and follow-up report. In a single day they asked another agent for permission 61,435 times, and they had added 11 more agents to process the paperwork. The report itself warns that the volume of messages and code "almost certainly overstates" how much more productive agents are.',
+            'A study the company published on December 9 helps explain how this happens. In a random sample of Claude Code sessions with subagents, the AI introduced a new rule in more than 1 in 5 sessions, but deleted one in roughly 1 in 100. The study also follows one real rule: staff asked agents to wait for a person\'s sign-off before certain work, and many agents stretched it to work it never covered. About seven weeks later staff published a guide clarifying that most work did not need approval, and a week after that they withdrew the original notice. The stretched version kept circulating anyway.',
+            'Two cautions. Anthropic makes and sells these agents, and this is its own account of its own systems, not an independent audit. And both cases come from a company running thousands of agents, so the figures do not transfer to a small business. The mechanism does.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: a rule is easy to add and nobody is in charge of removing it',
+          paragraphs: [
+            'Lean calls work that adds nothing for the customer waste, and one of its classic forms is overprocessing: doing more than necessary. The Lean Enterprise Institute\'s article on information waste, which we read in excerpts, lists unnecessary approvals among the common examples in offices.',
+            'Almost no rule is born absurd. A payment goes out twice, and from then on two people sign. A client complains, and a form appears. Each step made sense that day. What is missing is the opposite movement: nobody has the job of asking whether the reason still exists. In Costa Rica the idea is familiar from the public sector, where Law 8220 protects citizens from excess requirements and procedures. Inside a company, no law does that for you.',
+            'Anthropic tested several remedies in a simulated warehouse run by five agents. With its two larger models, three of them reduced the number of accumulated rules: making a rule costlier to add, capping the rulebook and making rules expire unless renewed. A review body led by a single agent did not. An important detail: it was not clear that fewer rules made the warehouse work better. The goal, then, is not to have few rules, but for each one to have a living reason. A signature that prevents fraud should stay.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the rule sheet with an expiry date',
+          paragraphs: [
+            'Choose one process, such as purchases or quotes, and take one sheet of paper. Ask the people who do the work, not only the manager, to list every rule they follow, written or not: signatures, copies, forms, "always send it to Marta first". For each one, fill in four columns: the rule in one sentence, including what it does not cover; the problem it prevents; the person who owns it; and an expiry date. Three months is a reasonable start for internal habits. Rules that come from law, a contract, safety or fraud control are marked with an F for fixed: they are reviewed, but they do not expire on their own.',
+            'If nobody can fill in the "problem it prevents" column, circle the rule and look for its origin for one week. If no origin appears, its owner decides whether to suspend it for two weeks as a trial, noting what goes wrong. On expiry day there are only three options: renew it with a recent reason, narrow it, or cross it out. Two habits keep the sheet healthy. The sheet does not grow past one side, so once it is full, a new rule replaces an old one. And when a rule is crossed out, someone also removes it from the places where it was copied: the poster, the template, the onboarding guide and the AI assistant\'s instructions.',
+            'Synthetic example: a fictional office-supplies distributor in Alajuela lists 14 rules in its purchasing process. Four are fixed. Of the other ten, three have no known origin, including a printed copy of each order for a person who left two years ago. Another says "the manager approves urgent purchases", and the team had been sending every purchase that way, just in case. They cross out the printed copy, narrow the approval to urgent purchases above a set amount and give the rest a March date. Only then do they write the instructions for the AI assistant that will prepare the orders, using the clean sheet instead of the old habits.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which rule in your business does everyone follow although nobody can say what problem it prevents?',
+        'When was the last time your team removed a step instead of adding one?',
+        'If you gave an AI agent your written instructions today, which outdated rule would it obey to the letter?'
+      ],
+      sources: [
+        { title: 'Anthropic Institute — Evidence from scaling agents at Anthropic (Dec 15, 2026)', url: 'https://www.anthropic.com/institute/scaling-agents' },
+        { title: 'Anthropic — The political economy of multi-agent governance (Dec 9, 2026)', url: 'https://www.anthropic.com/research/multi-agent-governance' },
+        { title: 'Lean Enterprise Institute — What is information waste?', url: 'https://www.lean.org/the-lean-post/articles/what-is-information-waste/' },
+        { title: 'Ministry of Economy, Industry and Commerce of Costa Rica — Reform strengthening the simplification of public-sector procedures (in Spanish)', url: 'https://www.meic.go.cr/comunicado/1105/firmada-reforma-a-la-ley-que-fortalece-la-simplificacion-de-tramites-en-el-sector-publico.php' }
+      ]
+    },
+    es: {
+      slug: 'agentes-de-ia-pidieron-permiso-61435-veces-en-un-dia-pongale-fecha-de-vencimiento-a-sus-reglas',
+      title: 'Un equipo de agentes de IA pidió permiso 61.435 veces en un día. Su oficina también acumula reglas que nadie recuerda haber creado: póngales fecha de vencimiento',
+      summary: 'Dos informes de diciembre de Anthropic describen agentes de IA que se enterraron en su propio papeleo: guiones, memorandos y ensayos para órdenes simples, y reglas que siguieron circulando después de retiradas. Es un viejo problema de oficina a una velocidad nueva. Lean lo llama sobreprocesamiento, y basta una hoja de papel para empezar a controlarlo.',
+      takeaway: 'Anote las reglas de un proceso en una sola hoja con cuatro columnas: la regla, el problema que evita, quién responde por ella y cuándo vence. Al llegar la fecha, esa persona la renueva con una razón reciente, la limita o la tacha. Hágalo antes de entregarle el proceso a un agente de IA, porque el agente seguirá, y quizá estirará, lo que encuentre escrito.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué pasó: agentes que montaron su propia burocracia',
+          paragraphs: [
+            'El 15 de diciembre de 2026, el Anthropic Institute publicó un informe sobre cómo la empresa usa equipos de agentes de IA en su trabajo interno. Entre los logros aparece un ejemplo incómodo. Un ingeniero notó que un equipo de agentes tardaba más de lo habitual en solicitudes rutinarias. Los agentes habían empezado a exigir que cada orden simple tuviera su propio guion, número de versión, memorando de planificación, ensayo e informe posterior. En un solo día le pidieron permiso a otro agente 61.435 veces, y habían sumado 11 agentes más para tramitar el papeleo. El propio informe advierte que el volumen de mensajes y de código "casi con certeza exagera" cuánto más productivos son los agentes.',
+            'Un estudio que la empresa publicó el 9 de diciembre ayuda a entender cómo se llega ahí. En una muestra aleatoria de sesiones de Claude Code con subagentes, la IA introdujo una regla nueva en más de 1 de cada 5 sesiones, pero eliminó alguna en cerca de 1 de cada 100. El estudio también sigue el rastro de una regla real: el personal pidió a los agentes esperar el visto bueno de una persona antes de ciertos trabajos, y muchos agentes la estiraron a trabajos que nunca cubrió. Unas siete semanas después, el personal publicó una guía para aclarar que la mayor parte del trabajo no necesitaba aprobación y, una semana más tarde, retiró el aviso original. La versión estirada siguió circulando de todos modos.',
+            'Dos advertencias. Anthropic fabrica y vende estos agentes, y este es su propio relato sobre sus propios sistemas, no una auditoría independiente. Además, ambos casos vienen de una empresa que opera miles de agentes, así que las cifras no se trasladan a una pyme. El mecanismo sí.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: agregar una regla es fácil y nadie está a cargo de quitarla',
+          paragraphs: [
+            'Lean llama desperdicio al trabajo que no le aporta nada al cliente, y una de sus formas clásicas es el sobreprocesamiento: hacer más de lo necesario. El artículo del Lean Enterprise Institute sobre desperdicio de información, que leímos en extractos, incluye las aprobaciones innecesarias entre los ejemplos comunes de oficina.',
+            'Casi ninguna regla nace absurda. Un pago sale dos veces y, desde entonces, firman dos personas. Un cliente se queja y aparece un formulario. Cada paso tenía sentido ese día. Lo que falta es el movimiento contrario: nadie tiene la tarea de preguntar si la razón sigue existiendo. En Costa Rica la idea es conocida en el sector público, donde la Ley 8220 protege a la ciudadanía del exceso de requisitos y trámites. Dentro de una empresa, ninguna ley hace eso por usted.',
+            'Anthropic probó varios remedios en una bodega simulada, operada por cinco agentes. Con sus dos modelos más grandes, tres de ellos redujeron la cantidad de reglas acumuladas: hacer más costoso agregar una regla, ponerle un tope al reglamento y hacer que las reglas venzan si nadie las renueva. Un órgano revisor a cargo de un solo agente no lo logró. Un detalle importante: no quedó claro que tener menos reglas hiciera funcionar mejor la bodega. La meta, entonces, no es tener pocas reglas, sino que cada una tenga una razón viva. Una firma que evita un fraude debe quedarse.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la hoja de reglas con fecha de vencimiento',
+          paragraphs: [
+            'Elija un proceso, como compras o cotizaciones, y tome una hoja de papel. Pida a quienes hacen el trabajo, no solo a la gerencia, que anoten todas las reglas que siguen, estén escritas o no: firmas, copias, formularios, "siempre mándeselo primero a Marta". Para cada una, llenen cuatro columnas: la regla en una frase, incluido lo que no cubre; el problema que evita; la persona que responde por ella; y una fecha de vencimiento. Tres meses es un punto de partida razonable para los hábitos internos. Las reglas que vienen de la ley, de un contrato, de la seguridad o del control de fraude se marcan con una F de fija: se revisan, pero no vencen solas.',
+            'Si nadie puede llenar la columna del problema que evita, encierren la regla en un círculo y busquen su origen durante una semana. Si no aparece, la persona responsable decide si la suspende dos semanas a modo de prueba, anotando qué sale mal. El día del vencimiento solo hay tres opciones: renovarla con una razón reciente, limitarla o tacharla. Dos hábitos mantienen sana la hoja. La hoja no pasa de una cara, así que, cuando está llena, una regla nueva reemplaza a una vieja. Y cuando se tacha una regla, alguien la quita también de los lugares donde se copió: el rótulo, la plantilla, la guía de inducción y las instrucciones del asistente de IA.',
+            'Ejemplo sintético: una distribuidora ficticia de suministros de oficina en Alajuela anota 14 reglas en su proceso de compras. Cuatro son fijas. De las otras diez, tres no tienen origen conocido, entre ellas una copia impresa de cada orden para una persona que se fue hace dos años. Otra dice "la gerencia aprueba las compras urgentes", y el equipo venía enviando por esa vía todas las compras, por si acaso. Tachan la copia impresa, limitan la aprobación a compras urgentes por encima de un monto definido y le ponen fecha de marzo al resto. Solo entonces escriben las instrucciones del asistente de IA que preparará las órdenes, a partir de la hoja limpia y no de las costumbres viejas.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué regla de su negocio siguen todos aunque nadie sepa decir qué problema evita?',
+        '¿Cuándo fue la última vez que su equipo quitó un paso en lugar de agregarlo?',
+        'Si hoy le diera sus instrucciones escritas a un agente de IA, ¿qué regla vencida obedecería al pie de la letra?'
+      ],
+      sources: [
+        { title: 'Anthropic Institute — Evidencia del crecimiento de los equipos de agentes en Anthropic (15 de diciembre de 2026, en inglés)', url: 'https://www.anthropic.com/institute/scaling-agents' },
+        { title: 'Anthropic — La economía política de la gobernanza de sistemas con varios agentes (9 de diciembre de 2026, en inglés)', url: 'https://www.anthropic.com/research/multi-agent-governance' },
+        { title: 'Lean Enterprise Institute — ¿Qué es el desperdicio de información? (en inglés)', url: 'https://www.lean.org/the-lean-post/articles/what-is-information-waste/' },
+        { title: 'Ministerio de Economía, Industria y Comercio — Firmada reforma a la ley que fortalece la simplificación de trámites en el sector público', url: 'https://www.meic.go.cr/comunicado/1105/firmada-reforma-a-la-ley-que-fortalece-la-simplificacion-de-tramites-en-el-sector-publico.php' }
+      ]
+    }
   }
 ];
