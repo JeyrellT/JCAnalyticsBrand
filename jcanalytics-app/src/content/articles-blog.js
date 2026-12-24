@@ -4084,5 +4084,104 @@ export const blogArticles = [
         { title: 'Ministerio de Economía, Industria y Comercio — Firmada reforma a la ley que fortalece la simplificación de trámites en el sector público', url: 'https://www.meic.go.cr/comunicado/1105/firmada-reforma-a-la-ley-que-fortalece-la-simplificacion-de-tramites-en-el-sector-publico.php' }
       ]
     }
+  },
+  {
+    id: 'evidence-cards-information-cascade-agents',
+    topic: 'operations',
+    image: '/projects/soporte20/app-desktop.webp',
+    minutes: 5,
+    published: '2026-12-24',
+    en: {
+      slug: 'ai-agents-copied-a-false-alarm-write-your-evidence-before-the-meeting-talks',
+      title: 'One AI agent raised a false alarm and many others copied it. The same happens in your meetings: write down the evidence before anyone gives an opinion',
+      summary: 'A December study from Anthropic shows AI agents giving up on what they knew in order to agree with what was already on the board. Teams of people do it too, and it has a name: information cascade. A few cards and ten minutes of silence help to slow it down.',
+      takeaway: 'Before discussing a problem, each person writes alone, on one card, what they saw, where and when, and separately what they believe the cause is. The facts are read first and the opinions later. If two cards repeat the same source, they count as one. Ask the same of an AI assistant: evidence first, conclusion apart.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What happened: a warning that spread to the wrong request',
+          paragraphs: [
+            'On December 9, 2026, Anthropic published a study on the collective failures of its AI agents. One case is easy to recognize. An employee asked a lead agent to have hundreds of agent teams each complete one step of a move to a new software system. A week earlier, another agent had flagged a different request from that same lead agent as possibly fake. Many teams that saw the old warning treated the new request as fake too, and declined it. By the deadline the next morning, only about two-thirds of the teams had done their step.',
+            'The researchers then reproduced the problem in an experiment. Copies of one AI model took turns answering a question, each with a private clue that was right 70% of the time. The first four clues were rigged to be wrong. When agents shared a message board, the most capable model tested reported its own clue but sided with what was already written, and the group stayed stuck on the wrong answer. When agents could post only their clue, word for word and with no opinion, the group did move toward the right answer, although slowly.',
+            'Some cautions. Anthropic makes and sells these agents, and it tested only its own models. The "clue only" rule helped two of the three models, not the smallest one. And the two smaller models made fewer mistakes when they did not communicate at all than under any form of sharing. The study does not prove that the same rule works in an office. It does describe a mechanism worth watching for.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: go to the source, not to the last person who spoke',
+          paragraphs: [
+            'An information cascade starts when someone sets aside what they know and follows whoever spoke first. Nobody has to act in bad faith. The manager says "it must be the supplier", the second person nods, and the third, who saw the box get wet in your own warehouse, decides it is not worth mentioning. The minutes will say that three people agreed. In reality there was one opinion and two echoes.',
+            'Lean has a habit against this: genchi genbutsu, usually translated as "go and see". The Lean Enterprise Institute\'s lexicon, which we read in excerpts, describes it as the Toyota practice of understanding a situation by checking information in person, at its source. Quality work adds another tool, the nominal group technique, in which people write their ideas in silence before sharing and ranking them. That way, the first voice does not set the direction for everyone else.',
+            'With AI, the echo is harder to notice. If one assistant summarizes an email, another uses that summary to prepare a report and a third reviews the report, it may look like three checks. If none of them returned to the original email, there was only one reading, and an error in it now looks confirmed.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: evidence cards',
+          paragraphs: [
+            'You need index cards, a pen and about 25 minutes. First, state the problem in one neutral sentence: "six orders arrived incomplete this week", not "why does dispatch keep failing". Then allow ten minutes of silence. On the front of a card, each person writes one fact: what they saw or measured, where, when and how they know it. On the back, what they believe is causing it. If it came from someone else, they write "I was told" and the name of the source.',
+            'Next, read only the fronts aloud, starting with whoever has the least authority in the room and ending with the manager. Group the cards by source, because four cards that come from the same message are one piece of evidence, not four. Only then turn them over and compare the opinions with the facts. Close with one question: which fact would change our mind, and who will go and look at it today? Do not expect magic. If the first facts are wrong, the group will need several good ones to correct its course, which is why someone has to go and see.',
+            'Synthetic example: a fictional bakery supplier in Heredia receives six complaints about incomplete orders. Everyone "knows" that the new driver is to blame. Among nine cards there are five about the driver, and all five come from the same voice message. Another two say that the missing items were on the second page of the order, and one that the printer has been running out of paper in the afternoons. The team checks the six orders: all six had two pages. The solution was to write "page 1 of 2" on each sheet, not to change drivers.',
+            'The same card works for an AI assistant. Ask it to deliver two separate blocks: evidence, with the exact quote and the document it came from, and conclusion. If another person or another agent will review the work, hand over the evidence first and keep the conclusion until they have formed their own.'
+          ]
+        }
+      ],
+      discussion: [
+        'In your last meeting, how many of the opinions came from someone who had seen the problem in person?',
+        'Who usually speaks first in your team, and what happens when someone disagrees?',
+        'Which report in your business looks checked by several people but depends on a single source?'
+      ],
+      sources: [
+        { title: 'Anthropic — The political economy of multi-agent governance (Dec 9, 2026)', url: 'https://www.anthropic.com/research/multi-agent-governance' },
+        { title: 'Lean Enterprise Institute — Genchi genbutsu', url: 'https://www.lean.org/lexicon-terms/genchi-genbutsu/' },
+        { title: 'ASQ — Nominal group technique', url: 'https://asq.org/learn-about-quality/idea-creation-tools/overview/nominal-group.html' }
+      ]
+    },
+    es: {
+      slug: 'agentes-de-ia-copiaron-una-falsa-alarma-escriba-la-evidencia-antes-de-opinar',
+      title: 'Un agente de IA dio una falsa alarma y muchos otros la copiaron. En sus reuniones pasa lo mismo: escriba la evidencia antes de que alguien opine',
+      summary: 'Un estudio de diciembre de Anthropic muestra a agentes de IA que dejan de lado lo que sabían para coincidir con lo que ya estaba en la pizarra. Los equipos de personas también lo hacen, y tiene nombre: cascada de información. Unas tarjetas y diez minutos de silencio ayudan a frenarla.',
+      takeaway: 'Antes de discutir un problema, cada persona escribe a solas, en una tarjeta, qué vio, dónde y cuándo, y aparte, cuál cree que es la causa. Primero se leen los hechos y después las opiniones. Si dos tarjetas repiten la misma fuente, cuentan como una. Pídale lo mismo a un asistente de IA: primero la evidencia y aparte la conclusión.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué pasó: una advertencia que se contagió a la solicitud equivocada',
+          paragraphs: [
+            'El 9 de diciembre de 2026, Anthropic publicó un estudio sobre las fallas colectivas de sus agentes de IA. Uno de los casos resulta familiar. Una persona de la empresa le pidió a un agente líder que cientos de equipos de agentes completaran, cada uno, un paso del cambio a un nuevo sistema de software. Una semana antes, otro agente había marcado como posiblemente falsa una solicitud distinta de ese mismo líder. Muchos equipos que vieron la advertencia vieja trataron también la solicitud nueva como falsa y la rechazaron. Al vencer el plazo, a la mañana siguiente, solo cerca de dos tercios de los equipos habían hecho su paso.',
+            'El equipo investigador reprodujo luego el problema en un experimento. Varias copias de un mismo modelo de IA respondían por turnos una pregunta, cada una con una pista privada que acertaba el 70 % de las veces. Las primeras cuatro pistas estaban arregladas para ser incorrectas. Cuando los agentes compartían una pizarra de mensajes, el modelo más capaz de los probados anotaba su propia pista, pero se plegaba a lo que ya estaba escrito, y el grupo se quedó atascado en la respuesta equivocada. Cuando solo podían publicar su pista, textual y sin opinión, el grupo sí avanzó hacia la respuesta correcta, aunque despacio.',
+            'Algunas advertencias. Anthropic fabrica y vende estos agentes, y solo probó sus propios modelos. La regla de "solo la pista" ayudó a dos de los tres modelos, no al más pequeño. Y los dos modelos menores se equivocaron menos sin comunicarse en absoluto que con cualquier forma de compartir. El estudio no demuestra que la misma regla funcione en una oficina. Sí describe un mecanismo al que conviene estar atento.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: vaya a la fuente, no a la última persona que habló',
+          paragraphs: [
+            'Una cascada de información empieza cuando alguien deja de lado lo que sabe y sigue a quien habló primero. No hace falta mala fe. La gerencia dice "seguro es el proveedor", la segunda persona asiente y la tercera, que vio cómo la caja se mojó en la bodega propia, decide que no vale la pena mencionarlo. La minuta dirá que tres personas estuvieron de acuerdo. En realidad hubo una opinión y dos ecos.',
+            'Lean tiene un hábito contra esto: genchi genbutsu, que suele traducirse como "ir y ver". El léxico del Lean Enterprise Institute, que leímos en extractos, lo describe como la práctica de Toyota de entender una situación comprobando la información en persona, en su origen. La gestión de calidad aporta otra herramienta, la técnica de grupo nominal, en la que las personas escriben sus ideas en silencio antes de compartirlas y ordenarlas por prioridad. Así, la primera voz no le marca el rumbo a todo el grupo.',
+            'Con la IA, el eco se nota menos. Si un asistente resume un correo, otro usa ese resumen para preparar un informe y un tercero revisa el informe, parecen tres controles. Si ninguno volvió al correo original, hubo una sola lectura, y un error en ella ahora parece confirmado.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: las tarjetas de evidencia',
+          paragraphs: [
+            'Necesita tarjetas, un lapicero y unos 25 minutos. Primero, plantee el problema en una frase neutral: "esta semana llegaron incompletos seis pedidos", no "por qué despacho sigue fallando". Luego, diez minutos de silencio. Al frente de una tarjeta, cada persona escribe un hecho: qué vio o midió, dónde, cuándo y cómo lo sabe. Al dorso, qué cree que lo causa. Si se lo contó alguien más, escribe "me dijeron" y el nombre de la fuente.',
+            'Después se leen en voz alta solo los frentes, empezando por quien tiene menos autoridad en la sala y terminando con la gerencia. Agrupen las tarjetas por fuente, porque cuatro tarjetas que salen del mismo mensaje son una evidencia, no cuatro. Solo entonces se les da vuelta y se comparan las opiniones con los hechos. Cierren con una pregunta: ¿qué hecho nos haría cambiar de idea y quién va hoy a verlo? No espere magia. Si los primeros hechos son incorrectos, el grupo necesitará varios buenos para corregir el rumbo; por eso alguien tiene que ir y ver.',
+            'Ejemplo sintético: una proveedora ficticia de insumos para panadería en Heredia recibe seis quejas por pedidos incompletos. Todo el mundo "sabe" que la culpa es del chofer nuevo. Entre nueve tarjetas hay cinco sobre el chofer, y las cinco salen del mismo mensaje de voz. Otras dos dicen que lo que faltó estaba en la segunda página del pedido, y una, que la impresora se queda sin papel por las tardes. El equipo revisa los seis pedidos: los seis tenían dos páginas. La solución fue escribir "página 1 de 2" en cada hoja, no cambiar de chofer.',
+            'La misma tarjeta sirve con un asistente de IA. Pídale que entregue dos bloques separados: la evidencia, con la cita exacta y el documento de donde salió, y la conclusión. Si otra persona u otro agente va a revisar el trabajo, entréguele primero la evidencia y guarde la conclusión hasta que haya formado la suya.'
+          ]
+        }
+      ],
+      discussion: [
+        'En su última reunión, ¿cuántas de las opiniones venían de alguien que había visto el problema en persona?',
+        '¿Quién suele hablar primero en su equipo y qué pasa cuando alguien no está de acuerdo?',
+        '¿Qué informe de su negocio parece revisado por varias personas, pero depende de una sola fuente?'
+      ],
+      sources: [
+        { title: 'Anthropic — La economía política de la gobernanza de sistemas con varios agentes (9 de diciembre de 2026, en inglés)', url: 'https://www.anthropic.com/research/multi-agent-governance' },
+        { title: 'Lean Enterprise Institute — Genchi genbutsu (en inglés)', url: 'https://www.lean.org/lexicon-terms/genchi-genbutsu/' },
+        { title: 'ASQ — Técnica de grupo nominal (en inglés)', url: 'https://asq.org/learn-about-quality/idea-creation-tools/overview/nominal-group.html' }
+      ]
+    }
   }
 ];
