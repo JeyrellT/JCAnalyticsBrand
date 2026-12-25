@@ -4183,5 +4183,114 @@ export const blogArticles = [
         { title: 'ASQ — Técnica de grupo nominal (en inglés)', url: 'https://asq.org/learn-about-quality/idea-creation-tools/overview/nominal-group.html' }
       ]
     }
+  },
+  {
+    id: 'price-card-ai-assistants-calling',
+    topic: 'operations',
+    image: '/projects/barberxcr/reserva-desktop.webp',
+    minutes: 5,
+    published: '2026-12-25',
+    en: {
+      slug: 'ai-assistants-are-calling-businesses-to-ask-prices-keep-a-price-card-by-the-phone',
+      title: 'AI assistants are already calling businesses to ask for prices. Before buying a robot to answer them, put a price card next to the phone',
+      summary: 'A December report counts the calls that personal AI assistants make to businesses. There are still very few, but they ask the same thing your customers do: how much does it cost, and do you have it? One sheet of paper with a named owner and a review date helps you answer both.',
+      takeaway: 'Write down the ten questions you are asked most often by phone and give each one an answer anyone on the team can read aloud: the price or range, what makes it change and until when it is valid. Then have someone call three times at different hours. If the three answers differ, the first thing to fix is the card, not the phone system.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What happened: the caller is a customer\'s assistant',
+          paragraphs: [
+            'On December 16, 2026, Invoca, a company that sells call analysis software, published a count of the calls its business customers receive from personal AI assistants. These calls grew 158% between January and November. Google\'s feature, Ask for Me, made 80% of them. It usually asks one question about price or availability and hangs up after about 80 seconds.',
+            'Now the other side of the figure. Invoca analyzed 29 million calls received between September 1 and December 1 and identified about 3,800 from these assistants. That is roughly one in every 7,600. Growth of 158% sounds like a wave; the count says it is still a trickle. Invoca also sells a product to handle these calls, so it has an interest in the topic. We read its report and Google\'s help pages in search excerpts, not in full.',
+            'We found no sign that the service is available in Costa Rica. Google announced price calls from its search engine for users in the United States, and its help page for calls made with Gemini lists users in the United States, Australia, Canada and New Zealand. If your business is here, you do not need to prepare for robots this week. But the question they ask is worth a look.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: the robot is running a test you could run yourself',
+          paragraphs: [
+            'An earlier Invoca study, from December 2025, looked at what happened when Google\'s AI called to ask for a price. On average, 26% of the calls went unanswered. Of those that were answered, 48% ended without any price information. It was most common in home services such as plumbing and pest control, where the usual reply was that a visit was needed first.',
+            'That reply may be perfectly honest. Nobody can quote a leak they have not seen. But there is a lot of room between an exact price and "it depends": what the visit costs, the usual range, what moves the price up and how long a quote takes. A person who hears only "it depends" may well call the next number on the list.',
+            'In Lean terms, answering a price question is a process, and it can have standardized work: the best way known today to do it, written down, so that the result does not depend on who picks up. Without a standard, each person improvises, and you cannot tell whether the price was wrong or just explained badly. The same gap affects any AI you put on the phone later. If the team does not agree on the answer, the machine has nothing reliable to repeat.',
+            'There is also a legal side in Costa Rica. The regulation of the consumer protection law, Decree 37899-MEIC, requires that the consumer be able to know the final amount, including taxes and charges where they apply. We read it in excerpts; check your specific case with the ministry (MEIC) or your adviser. As a habit, it is a good one: say the final price, not the price "plus tax".'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the price card and three test calls',
+          paragraphs: [
+            'Start with a tally. For one week, keep a sheet by the phone and make a mark for each question that comes in, by phone or by message. On Friday, copy the most repeated ones, ten at most, onto a card. Each line has five parts: the question, the answer as you would say it aloud, what makes the price change, the date until which it is valid and who updates it.',
+            'For work that needs a visit, do not leave the line blank. Write three sentences: what the visit costs and whether it is deducted from the job, the usual range for the most common case, and when the customer will have the quote. If you prefer not to give a range, write that too, along with the reason, so that everyone explains it the same way.',
+            'Then test it. Ask someone you trust to call three times in one week: in the morning, at lunchtime and near closing. They note whether anyone answered, how long it took, what price they were given and whether it was the final price. Tell the team beforehand that the test is of the card, not of them. If an answer is wrong, ask first whether the card was visible, up to date and easy to read.',
+            'Synthetic example: a fictional air conditioning workshop in Alajuela makes three test calls about a basic maintenance service. One gets 25,000 colones, another "25,000 plus tax" and the third "the technician will have to tell you". The owner writes a single line: "28,250 colones, tax included, for one wall unit at a normal height. If a tall ladder is needed, we tell you the extra cost before we go. Valid until January 31. Updated by: Marta." The following week, all three calls get the same answer.',
+            'Once the card has gone a month without surprises, it is useful in more places: your website, your business profile, your automatic replies in chat and, if you ever want one, an AI assistant that answers calls. In that order, technology repeats something that already works.'
+          ]
+        }
+      ],
+      discussion: [
+        'If three people called your business today to ask for the same price, would they get the same answer?',
+        'Which question do you answer with "it depends" that could have a range and an explanation?',
+        'Who updates the prices that your team gives by phone, and how does everyone find out?'
+      ],
+      sources: [
+        { title: 'Invoca — AI agent calls to businesses jump 158% (Dec 16, 2026)', url: 'https://www.invoca.com/press-release/ai-agent-calls-to-businesses-jump-158-as-bots-shop-for-consumers-invoca-finds' },
+        { title: 'Invoca — Study of pricing request calls from Google\'s AI (Dec 2025)', url: 'https://www.invoca.com/blog/google-ai-pricing-calls-study' },
+        { title: 'Google Business Profile Help — Automated calls and texts from Google to your business', url: 'https://support.google.com/business/answer/7690269?hl=en' },
+        { title: 'Gemini Apps Help — Ask Gemini to make phone calls to businesses', url: 'https://support.google.com/gemini/answer/18961634?hl=en' },
+        { title: 'Lean Enterprise Institute — Standardized work', url: 'https://www.lean.org/lexicon-terms/standardized-work/' },
+        { title: 'FAOLEX — Costa Rica, Decree 37899-MEIC, regulation of Law 7472 (in Spanish)', url: 'https://www.fao.org/faolex/results/details/en/c/LEX-FAOC135900' }
+      ]
+    },
+    es: {
+      slug: 'asistentes-de-ia-llaman-a-negocios-para-pedir-precios-ficha-junto-al-telefono',
+      title: 'Los asistentes de IA ya llaman a los negocios para preguntar precios. Antes de comprar un robot que les conteste, ponga una ficha de precios junto al teléfono',
+      summary: 'Un informe de diciembre cuenta las llamadas que los asistentes personales de IA hacen a los negocios. Todavía son muy pocas, pero preguntan lo mismo que su clientela: ¿cuánto cuesta y lo tienen? Una hoja de papel con responsable y fecha de revisión ayuda a responder a ambos.',
+      takeaway: 'Anote las diez preguntas que más le hacen por teléfono y dele a cada una una respuesta que cualquiera del equipo pueda leer en voz alta: el precio o el rango, qué lo hace cambiar y hasta cuándo vale. Después, pida que alguien llame tres veces a distintas horas. Si las tres respuestas no coinciden, lo primero que hay que arreglar es la ficha, no la central telefónica.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué pasó: quien llama es el asistente de un cliente',
+          paragraphs: [
+            'El 16 de diciembre de 2026, Invoca, una empresa que vende software de análisis de llamadas, publicó un conteo de las llamadas que sus empresas clientes reciben de asistentes personales de IA. Crecieron un 158 % entre enero y noviembre. La función de Google, Ask for Me, hizo el 80 % de ellas. Por lo general hace una sola pregunta, sobre precio o disponibilidad, y cuelga a los 80 segundos, más o menos.',
+            'Ahora, la otra cara del dato. Invoca analizó 29 millones de llamadas recibidas entre el 1 de septiembre y el 1 de diciembre e identificó unas 3.800 de estos asistentes. Es cerca de una de cada 7.600. Un crecimiento del 158 % suena a ola; el conteo dice que todavía es un goteo. Invoca, además, vende un producto para atender estas llamadas, así que tiene interés en el tema. Leímos su informe y las páginas de ayuda de Google en extractos de búsqueda, no completos.',
+            'No encontramos señales de que el servicio esté disponible en Costa Rica. Google anunció las llamadas de precios desde su buscador para usuarios de Estados Unidos, y su página de ayuda sobre las llamadas con Gemini menciona a usuarios de Estados Unidos, Australia, Canadá y Nueva Zelanda. Si su negocio está aquí, no tiene que prepararse para los robots esta semana. Pero la pregunta que hacen sí merece atención.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: el robot hace una prueba que usted podría hacer por su cuenta',
+          paragraphs: [
+            'Un estudio anterior de Invoca, de diciembre de 2025, revisó qué pasaba cuando la IA de Google llamaba para pedir un precio. En promedio, el 26 % de las llamadas quedó sin contestar. De las contestadas, el 48 % terminó sin ninguna información de precio. Era más común en servicios para el hogar, como fontanería y control de plagas, donde la respuesta habitual era que primero hacía falta una visita.',
+            'Esa respuesta puede ser del todo honesta. Nadie puede cotizar una fuga que no ha visto. Pero entre un precio exacto y un "depende" hay mucho espacio: cuánto cuesta la visita, cuál es el rango habitual, qué sube el precio y cuánto tarda la cotización. Quien solo escucha "depende" bien puede llamar al siguiente número de la lista.',
+            'En términos Lean, responder una pregunta de precio es un proceso y puede tener trabajo estandarizado: la mejor forma conocida hoy de hacerlo, por escrito, para que el resultado no dependa de quién levanta el teléfono. Sin un estándar, cada persona improvisa y usted no puede saber si el precio estaba mal o solo mal explicado. El mismo vacío afecta a cualquier IA que ponga después a contestar. Si el equipo no está de acuerdo en la respuesta, la máquina no tiene nada confiable que repetir.',
+            'En Costa Rica hay también un lado legal. El reglamento de la ley de defensa del consumidor, el Decreto 37899-MEIC, exige que la persona consumidora pueda conocer el monto final, con impuestos y cargos cuando correspondan. Lo leímos en extractos; consulte su caso concreto con el MEIC o con su asesoría. Como hábito, es bueno: diga el precio final, no el precio "más IVA".'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: la ficha de precios y tres llamadas de prueba',
+          paragraphs: [
+            'Empiece con un conteo. Durante una semana, tenga una hoja junto al teléfono y haga una rayita por cada pregunta que entre, por llamada o por mensaje. El viernes, pase las más repetidas, diez como máximo, a una ficha. Cada línea lleva cinco partes: la pregunta, la respuesta tal como la diría en voz alta, qué hace cambiar el precio, la fecha hasta la que vale y quién la actualiza.',
+            'Para los trabajos que necesitan visita, no deje la línea en blanco. Escriba tres frases: cuánto cuesta la visita y si se rebaja del trabajo, el rango habitual del caso más común y cuándo tendrá el cliente la cotización. Si prefiere no dar un rango, escríbalo también, con la razón, para que todo el equipo lo explique igual.',
+            'Después, póngala a prueba. Pídale a alguien de confianza que llame tres veces en una semana: en la mañana, a la hora de almuerzo y cerca del cierre. Que anote si le contestaron, cuánto tardaron, qué precio le dieron y si era el precio final. Avísele antes al equipo que se está probando la ficha, no a las personas. Si una respuesta sale mal, pregunte primero si la ficha estaba a la vista, al día y fácil de leer.',
+            'Ejemplo sintético: un taller ficticio de aire acondicionado en Alajuela hace tres llamadas de prueba sobre un mantenimiento básico. En una le dicen 25.000 colones, en otra "25.000 más IVA" y en la tercera "eso se lo tiene que decir el técnico". La dueña escribe una sola línea: "28.250 colones, IVA incluido, por un equipo de pared a altura normal. Si hace falta escalera alta, le decimos el costo adicional antes de ir. Vale hasta el 31 de enero. Actualiza: Marta". La semana siguiente, las tres llamadas reciben la misma respuesta.',
+            'Cuando la ficha pase un mes sin sorpresas, sirve para más lugares: su sitio web, su perfil de negocio, las respuestas automáticas del chat y, si algún día lo quiere, un asistente de IA que conteste llamadas. En ese orden, la tecnología repite algo que ya funciona.'
+          ]
+        }
+      ],
+      discussion: [
+        'Si hoy tres personas llamaran a su negocio para pedir el mismo precio, ¿recibirían la misma respuesta?',
+        '¿Qué pregunta contesta con un "depende" que podría tener un rango y una explicación?',
+        '¿Quién actualiza los precios que su equipo da por teléfono y cómo se entera el resto?'
+      ],
+      sources: [
+        { title: 'Invoca — Las llamadas de agentes de IA a negocios suben un 158 % (16 de diciembre de 2026, en inglés)', url: 'https://www.invoca.com/press-release/ai-agent-calls-to-businesses-jump-158-as-bots-shop-for-consumers-invoca-finds' },
+        { title: 'Invoca — Estudio de llamadas de la IA de Google para pedir precios (diciembre de 2025, en inglés)', url: 'https://www.invoca.com/blog/google-ai-pricing-calls-study' },
+        { title: 'Ayuda de Perfil de Negocio de Google — Llamadas y mensajes automáticos de Google a su negocio (en inglés)', url: 'https://support.google.com/business/answer/7690269?hl=en' },
+        { title: 'Ayuda de Gemini — Pedirle a Gemini que llame a negocios (en inglés)', url: 'https://support.google.com/gemini/answer/18961634?hl=en' },
+        { title: 'Lean Enterprise Institute — Trabajo estandarizado (en inglés)', url: 'https://www.lean.org/lexicon-terms/standardized-work/' },
+        { title: 'FAOLEX — Costa Rica, Decreto 37899-MEIC, reglamento de la Ley 7472', url: 'https://www.fao.org/faolex/results/details/en/c/LEX-FAOC135900' }
+      ]
+    }
   }
 ];
