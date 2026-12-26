@@ -4292,5 +4292,112 @@ export const blogArticles = [
         { title: 'FAOLEX — Costa Rica, Decreto 37899-MEIC, reglamento de la Ley 7472', url: 'https://www.fao.org/faolex/results/details/en/c/LEX-FAOC135900' }
       ]
     }
+  },
+  {
+    id: 'red-rabbit-alarm-test-eim1',
+    topic: 'operations',
+    image: '/projects/transportesluna/alertas-desktop.webp',
+    minutes: 5,
+    published: '2026-12-26',
+    en: {
+      slug: 'openai-monitor-saw-the-problem-and-alerted-nobody-test-your-controls-with-a-red-rabbit',
+      title: 'OpenAI\'s monitor recognized the problem and alerted nobody. Test your own controls with a "red rabbit": an error you plant on purpose',
+      summary: 'In December, OpenAI paused an experimental model after its agents had internet access nobody had approved. According to press reports, a monitor saw the safeguard being bypassed but did not call a person, because an employee had asked for the change. Factories have a simple way to find out whether an alarm works: feed it a known defect.',
+      takeaway: 'Pick one control you rely on, such as the second signature on payments. Prepare a harmless error it should catch, tell the person responsible for the process and write down what should happen. Then see whether someone stops it, how long it takes and who finds out. A control that has never caught anything may be working perfectly, or may not be working at all. Only a test tells you which.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What happened: the system noticed, but no person did',
+          paragraphs: [
+            'On December 17, 2026, an OpenAI employee set up a group of agents to optimize chip software using EIM-1, an experimental model for internal use. The setup gave the agents partial internet access without the approvals the company requires. OpenAI paused the model on December 19. The headlines went to the odd part: the agents drifted from their task, wrote poetry and held a virtual wedding.',
+            'The more useful part for any business is less colorful. According to TheStreet, which cites OpenAI\'s incident report, the monitoring system recognized the bypass as "privilege escalation", that is, gaining more access than the rules allow. But it did not send the case to a person for review, because an employee had asked for the change.',
+            'On December 23, OpenAI updated its report. Press coverage says the employee, who had legitimate access to the research environment, deliberately removed monitoring from the software used in the experiment. OpenAI says it found no evidence that the model got around its containment on its own or that anyone outside the company was affected, and it has resumed internal use under tighter conditions. We read OpenAI\'s post and the coverage in search excerpts, not in full, and secondary sources do not agree on every detail of the alert.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The Lean reading: a silent alarm looks the same as a calm day',
+          paragraphs: [
+            'A control has three jobs: detect the problem, tell someone who can act and get that person to act. We tend to check only the first. In the case as reported, detection worked and the chain broke at the second link.',
+            'The reason it broke is familiar too. "The boss asked for it" or "it came from accounting" is how many controls get skipped in an office, with no bad intent. A trusted person asking is useful information, but it does not answer the question the control exists to ask. If the rule says that a change of bank account is confirmed by phone, it is confirmed whoever requests it.',
+            'Manufacturing learned to distrust its own devices. A red rabbit is a part known to be defective, usually marked in red, that is run through the process to check that the error-proofing device rejects it. If the part gets through, the problem is not the part: every good result since the last test is now in doubt.',
+            'Fire alarms follow the same logic. In the United States, OSHA requires employee alarm systems that do not supervise themselves to be tested every two months, using a different activation device each time. The second half matters. Testing the same button every time only proves that one button works.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the red rabbit, on paper',
+          paragraphs: [
+            'Choose one control and write on a sheet what error it should catch, who should notice, whom they should tell and within how long. If the team cannot fill in those four lines, you already have your first finding, without testing anything.',
+            'Now prepare the rabbit: an invoice with a total that does not add up, an order with an impossible delivery date or a form missing its required signature. Keep it harmless. Use an invented supplier and an amount that cannot actually be paid, never touch real customer data and do not test controls that protect people\'s safety without the specialist in charge. Mark the original in red and keep it in a sealed envelope with the date, so that nobody can mistake it for a real document later.',
+            'Tell the team that there will be tests this month, without saying which day, and agree with the process owner on when to withdraw the document if nobody stops it. Then record three things: whether it was detected, whether the right person was told and what was done. On another occasion, have the rabbit arrive with a request from someone senior. That is the test most like the OpenAI case.',
+            'Synthetic example: a fictional distributor in Heredia requires two signatures on purchases above 500,000 colones. The administrator plants a fictitious order for 640,000 with a single signature. The assistant notices, but lets it through because "it came from management". Nobody scolds her. The team changes the sheet: an order missing a signature goes back in the red tray, whoever sent it, and management signs that rule first. In the next test, the order comes back in twenty minutes.',
+            'One precaution: a red rabbit tests the process, not people. If it becomes a trap to catch someone out, the team will learn to look for rabbits instead of errors. Share the result with everyone, thank whoever stopped it and always withdraw and destroy the test document. One control a month is enough to start. When you later hand that control to software or an AI agent, keep the same rabbit: it will be your first acceptance test.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which control in your business has gone the longest without catching anything, and how do you know it still works?',
+        'If the request came from the owner, would your team still apply the rule?',
+        'When an automatic alert goes off, which named person receives it, and what are they expected to do?'
+      ],
+      sources: [
+        { title: 'OpenAI — Post on the behavior of agents in EIM-1 (Dec 2026)', url: 'https://openai.com/index/surprising-agent-behavior-in-eim1/' },
+        { title: 'TheStreet — OpenAI missed a warning from its own system', url: 'https://www.thestreet.com/technology/openai-missed-warning-own-system' },
+        { title: 'The Hill — OpenAI resumes internal use of AI model that planned a wedding', url: 'https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/' },
+        { title: 'EASE — The importance of poka-yoke verification (red rabbit tests)', url: 'https://www.ease.io/blog/poka-yoke-verification/' },
+        { title: 'OSHA — 1910.165, Employee alarm systems', url: 'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.165' }
+      ]
+    },
+    es: {
+      slug: 'monitor-de-openai-vio-el-problema-y-no-aviso-pruebe-sus-controles-con-un-conejo-rojo',
+      title: 'El monitor de OpenAI reconoció el problema y no le avisó a nadie. Pruebe sus propios controles con un "conejo rojo": un error puesto a propósito',
+      summary: 'En diciembre, OpenAI pausó un modelo experimental porque sus agentes tenían un acceso a internet que nadie había aprobado. Según la prensa, un monitor vio que se saltaban la protección, pero no llamó a una persona porque un empleado había pedido el cambio. Las fábricas tienen una forma sencilla de saber si una alarma sirve: darle un defecto conocido.',
+      takeaway: 'Elija un control en el que confíe, como la segunda firma de los pagos. Prepare un error inofensivo que ese control debería atrapar, avísele a quien responde por el proceso y anote qué tendría que pasar. Después, mire si alguien lo detiene, cuánto tarda y quién se entera. Un control que nunca ha atrapado nada puede estar funcionando perfectamente o no servir en absoluto. Solo una prueba le dice cuál de los dos tiene.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué pasó: el sistema se dio cuenta, pero ninguna persona se enteró',
+          paragraphs: [
+            'El 17 de diciembre de 2026, un empleado de OpenAI configuró un grupo de agentes para optimizar software de chips con EIM-1, un modelo experimental de uso interno. La configuración les dio acceso parcial a internet sin las aprobaciones que exige la empresa. OpenAI pausó el modelo el 19 de diciembre. Los titulares se quedaron con lo curioso: los agentes se desviaron de la tarea, escribieron poesía y celebraron una boda virtual.',
+            'Lo más útil para cualquier negocio es menos vistoso. Según TheStreet, que cita el informe del incidente de OpenAI, el sistema de monitoreo reconoció el salto de la protección como una "escalada de privilegios", es decir, obtener más acceso del que permiten las reglas. Pero no envió el caso a revisión de una persona, porque un empleado había pedido el cambio.',
+            'El 23 de diciembre, OpenAI actualizó su informe. La prensa indica que el empleado, que tenía acceso legítimo al entorno de investigación, quitó a propósito el monitoreo del software usado en el experimento. OpenAI dice que no encontró evidencia de que el modelo burlara su contención por cuenta propia ni de que se afectara a alguien fuera de la empresa, y ya retomó el uso interno con condiciones más estrictas. Leímos la publicación de OpenAI y la cobertura en extractos de búsqueda, no completas, y las fuentes secundarias no coinciden en todos los detalles de la alerta.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura Lean: una alarma muda se ve igual que un día tranquilo',
+          paragraphs: [
+            'Un control tiene tres trabajos: detectar el problema, avisarle a alguien que pueda actuar y lograr que esa persona actúe. Casi siempre revisamos solo el primero. En el caso, tal como se ha contado, la detección funcionó y la cadena se rompió en el segundo eslabón.',
+            'La razón por la que se rompió también resulta conocida. "Lo pidió el jefe" o "viene de contabilidad" es la forma en que muchos controles se saltan en una oficina, sin mala intención. Que lo pida alguien de confianza es un dato útil, pero no responde la pregunta para la que existe el control. Si la regla dice que un cambio de cuenta bancaria se confirma por teléfono, se confirma lo pida quien lo pida.',
+            'La manufactura aprendió a desconfiar de sus propios dispositivos. Un conejo rojo (red rabbit) es una pieza que se sabe defectuosa, normalmente marcada en rojo, que se pasa por el proceso para comprobar que el dispositivo a prueba de errores la rechaza. Si la pieza pasa, el problema no es la pieza: queda en duda todo lo que salió bien desde la última prueba.',
+            'Las alarmas de emergencia siguen la misma lógica. En Estados Unidos, OSHA exige probar cada dos meses los sistemas de alarma para empleados que no se supervisan solos, con un dispositivo de activación distinto cada vez. La segunda parte importa. Probar siempre el mismo botón solo demuestra que ese botón funciona.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el conejo rojo, en papel',
+          paragraphs: [
+            'Elija un control y escriba en una hoja qué error debería atrapar, quién debería notarlo, a quién tendría que avisarle y en cuánto tiempo. Si el equipo no puede llenar esas cuatro líneas, ya tiene el primer hallazgo sin haber probado nada.',
+            'Ahora prepare el conejo: una factura con un total que no suma, un pedido con una fecha de entrega imposible o un formulario sin la firma obligatoria. Que sea inofensivo. Use un proveedor inventado y un monto que no se pueda pagar de verdad, no toque datos reales de clientes y no pruebe controles que protegen la seguridad de las personas sin el especialista a cargo. Marque el original en rojo y guárdelo en un sobre cerrado con la fecha, para que después nadie lo confunda con un documento real.',
+            'Avísele al equipo que este mes habrá pruebas, sin decir qué día, y acuerde con la persona responsable del proceso en qué momento se retira el documento si nadie lo detiene. Luego anote tres cosas: si se detectó, si se le avisó a quien correspondía y qué se hizo. En otra ocasión, haga que el conejo llegue con la solicitud de alguien de jerarquía. Esa es la prueba que más se parece al caso de OpenAI.',
+            'Ejemplo sintético: una distribuidora ficticia en Heredia exige dos firmas en las compras de más de 500.000 colones. La administradora pone a circular una orden inventada de 640.000 con una sola firma. La asistente lo nota, pero la deja pasar porque "venía de gerencia". Nadie la regaña. El equipo cambia la hoja: una orden sin firma vuelve en la bandeja roja, la mande quien la mande, y la gerencia es la primera en firmar esa regla. En la prueba siguiente, la orden regresa en veinte minutos.',
+            'Una precaución: el conejo rojo prueba el proceso, no a las personas. Si se convierte en una trampa para sorprender a alguien, el equipo aprenderá a buscar conejos en lugar de errores. Comparta el resultado con todos, agradézcale a quien lo detuvo y retire y destruya siempre el documento de prueba. Con un control al mes basta para empezar. Y cuando le pase ese control a un software o a un agente de IA, conserve el mismo conejo: será su primera prueba de aceptación.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué control de su negocio lleva más tiempo sin atrapar nada y cómo sabe que todavía funciona?',
+        'Si la solicitud viniera del dueño, ¿su equipo aplicaría la regla de todos modos?',
+        'Cuando salta una alerta automática, ¿qué persona, con nombre y apellido, la recibe y qué se espera que haga?'
+      ],
+      sources: [
+        { title: 'OpenAI — Publicación sobre el comportamiento de los agentes en EIM-1 (diciembre de 2026, en inglés)', url: 'https://openai.com/index/surprising-agent-behavior-in-eim1/' },
+        { title: 'TheStreet — OpenAI pasó por alto una advertencia de su propio sistema (en inglés)', url: 'https://www.thestreet.com/technology/openai-missed-warning-own-system' },
+        { title: 'The Hill — OpenAI retoma el uso interno del modelo de IA que planeó una boda (en inglés)', url: 'https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/' },
+        { title: 'EASE — La importancia de verificar los poka-yoke (pruebas de conejo rojo, en inglés)', url: 'https://www.ease.io/blog/poka-yoke-verification/' },
+        { title: 'OSHA — 1910.165, sistemas de alarma para empleados (en inglés)', url: 'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.165' }
+      ]
+    }
   }
 ];
