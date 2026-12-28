@@ -4506,5 +4506,112 @@ export const blogArticles = [
         { title: 'Lean Enterprise Institute — Los problemas de Toyota: un diálogo con Jeff Liker (en inglés)', url: 'https://www.lean.org/the-lean-post/articles/toyota-trouble-a-dialogue-with-jeff-liker-aka-the-coffee-shop-talks/' }
       ]
     }
+  },
+  {
+    id: 'review-dose-die-board',
+    topic: 'operations',
+    image: '/projects/maison/operacion-desktop.webp',
+    minutes: 6,
+    published: '2026-12-28',
+    en: {
+      slug: 'checking-ai-agents-takes-more-effort-set-the-review-dose-with-a-die',
+      title: 'Six in ten employees expect checking an AI agent to take more effort than doing the work. Decide how much to check with a die and three colors',
+      summary: 'In an EY survey of 21,500 employees, 58% believe reviewing the work of AI agents will take more effort than doing it themselves. Factories faced a similar question long ago and answered it with rules: check more when errors appear and less when the work earns it. You can run a simple version with a sheet of paper and a die.',
+      takeaway: 'Do not choose between checking everything forever and trusting blindly. Give each type of task a color that says how much to check, and write down in advance what moves it up or down. Payments, personal data and anything you cannot undo stay out of the game: a person checks those every time.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What EY found: people expect the review to eat the savings',
+          paragraphs: [
+            'On December 9, 2026, EY published its Work Reimagined study, based on 21,500 employees in more than 70 countries. We cited it here on December 17, but left out a figure that deserves its own article: 58% believe that checking the work of AI agents will take more effort than simply doing the work themselves. According to coverage of the study, only 35% say their workflows have been redesigned around AI.',
+            'Read the 58% carefully. It measures what people expect, not minutes on a clock, so it does not prove that reviewing costs more. It does describe a reasonable worry: if every AI draft needs a full check, the time saved in writing it can disappear in reading it.',
+            'Checking more is not the same as checking well, either. In an experiment published in PNAS Nexus in June, more than 1,300 teachers in Greece saw the same student work with a wrong grade attached. When the grade was unfairly low, they were less likely to correct it if they were told it came from an AI system than if they were told it came from a colleague. The authors warn against generalizing beyond that country and that profession. We read both studies in search excerpts, not in full.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The quality reading: inspection has a dose',
+          paragraphs: [
+            'W. Edwards Deming asked companies to stop depending on inspection to achieve quality. His point was that checking at the end arrives late and costs money, while improving the process prevents the error. That does not mean you stop looking. It means each error you find should change something upstream: the template, the instruction or the data the agent receives.',
+            'While the process improves, how much should you check? Acceptance sampling, used in industry for decades, has switching rules for that. In charts of the MIL-STD-105E standard, two rejected batches out of five in a row lead to tightened inspection, and five accepted batches in a row bring it back to normal. After ten good batches in a row, a reduced inspection becomes possible, and a single rejected batch is enough to lose it.',
+            'What we like about this design is that trust is easy to lose and slow to earn, and nobody has to argue about it. The rule was written before the error appeared, so it does not depend on who made the mistake or on how busy the day is.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: three colors and a die',
+          paragraphs: [
+            'Take a sheet and write one line for each type of task that someone reviews: quotes, delivery notes, replies to customers. Next to each one, put a color. Red means check every item. Yellow means roll a die for each item and check it if the number is even, which is about half. Green means check it only if you roll a six, which is about one in six. The die matters because people tend to pick the easy items, or the ones from the person they already distrust.',
+            'Every task starts on red. At the end of the day, mark it clean if the items you checked had no errors, or not clean if at least one did. Five clean days in a row move red to yellow, and ten more move yellow to green. On green, one bad day returns the task to yellow. On yellow, two bad days out of the last five return it to red. If you handle only a few items a day, count batches of twenty instead of days. This is our simplification of the industrial idea, not the standard itself, and you can adjust the numbers as long as you do it before an error shows up.',
+            'When you do check an item, work out the key figure yourself before looking at the AI\'s answer: the total, the date or the quantity. It takes a little longer, but you compare two answers instead of nodding at one.',
+            'Synthetic example: a fictional distributor in Cartago uses an assistant to prepare 24 delivery notes a day, and each check takes five minutes. On red, that is two hours. On yellow, it is about one hour, and on green about 20 minutes. In the third week, already on yellow, two bad days appear: both times the assistant confused boxes with units. The task goes back to red, and the team adds the unit of measure to the order template. The hours of checking come back for a while, but now they have a cause, a fix and a way out.',
+            'Be clear about the price. On green, a single wrong item has only about one chance in six of being caught, and a clean day does not mean there were no errors. That is acceptable for a mistake you can fix with a phone call. It is not acceptable for payments, personal data, health, safety or anything you cannot undo. Mark those with a black dot: a person checks them every time, whatever the streak.',
+            'After a month, look at the sheet. A task that never leaves red is telling you something useful: either the process needs work, or that task is not worth handing to an agent yet.'
+          ]
+        }
+      ],
+      discussion: [
+        'Which task in your business is checked in full today only because it has always been done that way?',
+        'How many minutes a day does your team spend checking, and has anyone measured it?',
+        'Which tasks would get a black dot on your sheet?'
+      ],
+      sources: [
+        { title: 'EY Newsroom — EY study finds AI is everywhere, but value is lost where work hasn\'t been redesigned (Dec 9, 2026)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned' },
+        { title: 'The Register — AI agents promise less work, but workers beg to differ (Dec 9, 2026)', url: 'https://www.theregister.com/ai-and-ml/2026/12/09/ai-agents-promise-less-work-but-workers-beg-to-differ/5315621' },
+        { title: 'PNAS Nexus — Why do experts miss AI\'s errors? Evidence from a randomized labeling experiment (June 2026)', url: 'https://academic.oup.com/pnasnexus/article/5/6/pgag146/8703788' },
+        { title: 'University of Cambridge, IfM — Deming\'s 14 points', url: 'https://www.ifm.eng.cam.ac.uk/research/dstools/demings-14-points/' },
+        { title: 'SQC Online — Switching rules (MIL-STD-105E, ANSI/ASQ Z1.4)', url: 'https://www.sqconline.com/switching-rules-mil-std-105e-z14' }
+      ]
+    },
+    es: {
+      slug: 'revisar-agentes-de-ia-cuesta-mas-esfuerzo-decida-cuanto-revisar-con-un-dado',
+      title: 'Seis de cada diez empleados creen que revisar a un agente de IA costará más esfuerzo que hacer el trabajo. Decida cuánto revisar con un dado y tres colores',
+      summary: 'En una encuesta de EY a 21.500 empleados, el 58 % cree que revisar el trabajo de los agentes de IA le exigirá más esfuerzo que hacerlo. Las fábricas enfrentaron una pregunta parecida hace mucho y la resolvieron con reglas: revisar más cuando aparecen errores y menos cuando el trabajo se lo gana. Usted puede usar una versión sencilla con una hoja y un dado.',
+      takeaway: 'No tiene que escoger entre revisar todo para siempre y confiar a ciegas. Póngale a cada tipo de tarea un color que diga cuánto se revisa, y escriba de antemano qué la hace subir o bajar. Los pagos, los datos personales y lo que no se pueda deshacer quedan fuera del juego: eso lo revisa una persona siempre.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué encontró EY: la gente espera que la revisión se coma el ahorro',
+          paragraphs: [
+            'El 9 de diciembre de 2026, EY publicó su estudio Work Reimagined, basado en 21.500 empleados de más de 70 países. Lo citamos aquí el 17 de diciembre, pero dejamos por fuera un dato que merece su propio artículo: el 58 % cree que revisar el trabajo de los agentes de IA le exigirá más esfuerzo que hacerlo por su cuenta. Según la cobertura del estudio, solo el 35 % dice que sus flujos de trabajo se rediseñaron en torno a la IA.',
+            'Ese 58 % hay que leerlo con cuidado. Mide lo que la gente espera, no minutos de reloj, así que no demuestra que revisar cueste más. Sí describe una preocupación razonable: si cada borrador de la IA necesita una revisión completa, el tiempo que se ahorró al escribirlo se puede ir en leerlo.',
+            'Revisar más tampoco es lo mismo que revisar bien. En un experimento publicado en junio en PNAS Nexus, más de 1.300 docentes de Grecia vieron el mismo trabajo de un estudiante con una nota equivocada. Cuando la nota era injustamente baja, la corregían menos si les decían que venía de un sistema de IA que si les decían que venía de un colega. Los autores advierten que no se debe generalizar más allá de ese país y esa profesión. Leímos ambos estudios en extractos de búsqueda, no completos.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura desde la calidad: la inspección tiene dosis',
+          paragraphs: [
+            'W. Edwards Deming les pedía a las empresas dejar de depender de la inspección para lograr calidad. Su argumento era que revisar al final llega tarde y cuesta dinero, mientras que mejorar el proceso evita el error. Eso no significa dejar de mirar. Significa que cada error encontrado debería cambiar algo más atrás: la plantilla, la instrucción o los datos que recibe el agente.',
+            'Y mientras el proceso mejora, ¿cuánto se revisa? El muestreo de aceptación, que la industria usa desde hace décadas, tiene reglas de cambio para eso. En los esquemas de la norma MIL-STD-105E, dos lotes rechazados de cinco seguidos llevan a una inspección más estricta, y cinco lotes aceptados seguidos la devuelven a la normal. Tras diez lotes buenos seguidos se puede pasar a una inspección reducida, y basta un lote rechazado para perderla.',
+            'Lo que nos gusta de ese diseño es que la confianza se pierde fácil y se gana despacio, sin que nadie tenga que discutirlo. La regla se escribió antes de que apareciera el error, así que no depende de quién se equivocó ni de lo ocupado que esté el día.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: tres colores y un dado',
+          paragraphs: [
+            'Tome una hoja y escriba una línea por cada tipo de tarea que alguien revisa: cotizaciones, notas de entrega, respuestas a clientes. Al lado de cada una, ponga un color. Rojo significa revisar todo. Amarillo significa tirar un dado por cada caso y revisarlo si sale par, o sea, cerca de la mitad. Verde significa revisarlo solo si sale seis, más o menos uno de cada seis. El dado importa porque las personas tendemos a escoger los casos fáciles, o los de quien ya nos genera desconfianza.',
+            'Toda tarea empieza en rojo. Al final del día, márquela como limpia si los casos revisados no tenían errores, o como no limpia si al menos uno los tenía. Cinco días limpios seguidos la pasan de rojo a amarillo, y diez más, de amarillo a verde. En verde, un día malo la devuelve a amarillo. En amarillo, dos días malos de los últimos cinco la devuelven a rojo. Si maneja pocos casos por día, cuente lotes de veinte en lugar de días. Esta es nuestra simplificación de la idea industrial, no la norma misma, y puede ajustar los números siempre que lo haga antes de que aparezca un error.',
+            'Cuando le toque revisar un caso, calcule usted el dato clave antes de mirar la respuesta de la IA: el total, la fecha o la cantidad. Toma un poco más de tiempo, pero así compara dos respuestas en lugar de asentir ante una.',
+            'Ejemplo sintético: una distribuidora ficticia en Cartago usa un asistente para preparar 24 notas de entrega al día, y revisar cada una toma cinco minutos. En rojo, son dos horas. En amarillo, cerca de una hora, y en verde, unos 20 minutos. En la tercera semana, ya en amarillo, aparecen dos días malos: las dos veces el asistente confundió cajas con unidades. La tarea vuelve a rojo y el equipo agrega la unidad de medida a la plantilla de pedido. Las horas de revisión regresan por un tiempo, pero ahora tienen una causa, un arreglo y una salida.',
+            'Tenga claro el precio. En verde, un caso malo tiene apenas una posibilidad de seis, más o menos, de ser detectado, y un día limpio no significa que no hubo errores. Eso es aceptable en una equivocación que se arregla con una llamada. No lo es en pagos, datos personales, salud, seguridad o cualquier cosa que no se pueda deshacer. Márquelas con un punto negro: las revisa una persona siempre, sin importar la racha.',
+            'Al cabo de un mes, mire la hoja. Una tarea que nunca sale del rojo le está diciendo algo útil: o el proceso necesita trabajo, o todavía no vale la pena dársela a un agente.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué tarea de su negocio se revisa completa hoy solo porque siempre se ha hecho así?',
+        '¿Cuántos minutos al día dedica su equipo a revisar? ¿Alguien lo ha medido?',
+        '¿Qué tareas llevarían un punto negro en su hoja?'
+      ],
+      sources: [
+        { title: 'EY Newsroom — La IA está en todas partes, pero el valor se pierde donde el trabajo no se ha rediseñado (9 de diciembre de 2026, en inglés)', url: 'https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned' },
+        { title: 'The Register — Los agentes de IA prometen menos trabajo; los trabajadores no opinan igual (9 de diciembre de 2026, en inglés)', url: 'https://www.theregister.com/ai-and-ml/2026/12/09/ai-agents-promise-less-work-but-workers-beg-to-differ/5315621' },
+        { title: 'PNAS Nexus — ¿Por qué los expertos no ven los errores de la IA? Evidencia de un experimento aleatorizado (junio de 2026, en inglés)', url: 'https://academic.oup.com/pnasnexus/article/5/6/pgag146/8703788' },
+        { title: 'Universidad de Cambridge, IfM — Los 14 puntos de Deming (en inglés)', url: 'https://www.ifm.eng.cam.ac.uk/research/dstools/demings-14-points/' },
+        { title: 'SQC Online — Reglas de cambio de inspección (MIL-STD-105E, ANSI/ASQ Z1.4, en inglés)', url: 'https://www.sqconline.com/switching-rules-mil-std-105e-z14' }
+      ]
+    }
   }
 ];
