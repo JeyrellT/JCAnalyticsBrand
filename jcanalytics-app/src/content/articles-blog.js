@@ -4613,5 +4613,128 @@ export const blogArticles = [
         { title: 'SQC Online — Reglas de cambio de inspección (MIL-STD-105E, ANSI/ASQ Z1.4, en inglés)', url: 'https://www.sqconline.com/switching-rules-mil-std-105e-z14' }
       ]
     }
+  },
+  {
+    id: 'ai-orders-base-tally',
+    topic: 'data',
+    image: '/projects/caviq/reports-desktop.webp',
+    minutes: 6,
+    published: '2026-12-29',
+    en: {
+      slug: 'ai-orders-grew-6-6-times-and-are-still-tiny-tally-where-your-customers-come-from',
+      title: 'Orders from AI grew 6.6 times on Shopify, yet they remain a tiny share of online sales. Before changing your 2027 plan, tally where your customers come from',
+      summary: 'Shopify reported 6.6 times more orders from AI channels over the Black Friday weekend. Adyen, which processes payments, says purchases made by agents were under 0.5% of its transactions. Both can be true. The difference is the base, and you can find yours with a sheet of paper and one question at the counter.',
+      takeaway: 'When someone tells you something "multiplied", ask two questions: from how much, and out of what total? Then answer them for your own business with four weeks of tally marks, and write down before you start what number would make you act.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was reported: huge growth, tiny share',
+          paragraphs: [
+            'On December 1, 2026, Shopify reported that its merchants sold 18.1 billion US dollars over the Black Friday and Cyber Monday weekend, 24% more than in 2025. Orders from AI channels were 6.6 times those of the previous year. According to coverage by PPC Land, the company did not say how large that channel is or how it defines it.',
+            'Two days later, CNBC published the other side. Adyen said that less than 0.5% of the transactions it processed that weekend were made by agents. Accertify, a fraud prevention firm, detected agent purchases at 55% of the merchants using its tool on Black Friday, but they were under 1% of the orders.',
+            'These figures come from different companies and do not measure the same thing: an order that arrives from an AI chat is not necessarily one that an agent paid for. They cannot be added or subtracted. Together they do suggest a sensible reading: the channel is growing fast and is still small. We read all of this in search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'In Costa Rica, AI weighs more before the purchase than at the checkout',
+          paragraphs: [
+            'Deloitte\'s 2026 year-end shopping study surveyed 1,508 people in Costa Rica, Argentina, Colombia, Mexico and Peru between late October and early November. According to press reports, 93% of respondents in Costa Rica look things up online before buying, and 43% consult generative AI. Yet the online channel averages 21% of their purchases, the lowest of the five countries.',
+            'It is a survey, so it reflects what people say they do. Even so, it points to something useful for a local shop: a customer may ask an AI, compare on social media and then walk through your door. If you only look at online orders, you will never see that path. If you only read headlines, you may think it is everybody\'s path.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The improvement reading: a multiple without a base is not a reason to act',
+          paragraphs: [
+            'Going from 1 order to 6 is growing six times. So is going from 1,000 to 6,000. The multiple is the same, but only one of them justifies hiring someone. That is why a Lean Six Sigma project measures the starting point before it proposes a solution.',
+            'The simplest tool for that is the check sheet, one of the seven basic quality tools. ASQ, the American Society for Quality, describes the steps: decide what event you will observe and define it, decide when and for how long, design a form that is filled in with simple marks, test it briefly, and then record each event as it happens. No system is required, and the definition matters more than the format.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: one question, five columns, four weeks',
+          paragraphs: [
+            'Agree on a single question for whoever serves customers: "How did you find us, or what made you choose us today?" Ask it the same way every time, without suggesting answers. On a sheet, draw five columns: already a customer, recommended by someone, social media or WhatsApp, search engine or map, and asked an AI. Leave a space for "other" and "did not say".',
+            'Use one row per day and make one mark per sale. If the customer names two sources, mark the one they mention first, and write that rule at the top so everyone counts the same way. Add a second, smaller tally for inquiries that did not end in a sale, with one word on why: no stock, price, late reply.',
+            'Before the first mark, write your threshold at the bottom of the sheet. For example: "If AI reaches one in ten sales in a full four-week period, we will spend a day reviewing what assistants say about us." Setting it now keeps you from moving it later because of a headline or a good week.',
+            'Synthetic example: a fictional hardware store in Grecia records 50 sales in its first week, and only one customer mentions an AI. In the fourth week it records 52 sales and three such mentions. The AI channel "tripled", but it went from 2% to about 6%. With numbers this small, two customers more or less change the whole story. The second tally, meanwhile, shows 14 inquiries in one week lost to WhatsApp replies that arrived the next day. The store decides to fix reply times first and to repeat the count in April.',
+            'The method has limits. People forget, simplify or answer out of courtesy, and December is not a normal month, so do not compare it with January as if nothing had changed. You will not get an exact figure. You will get a sense of size, which is what you need to decide what comes first.',
+            'Meanwhile, there is a low-cost step that works for every column: keep your hours, address, phone number and main prices correct and identical wherever they are published. That helps the customer who asks an AI, the one who looks at the map and the one who calls.'
+          ]
+        }
+      ],
+      discussion: [
+        'What was the last decision you made because of a percentage whose base you did not know?',
+        'If you had to guess today, how many of your last 50 customers asked an AI before buying? How would you check?',
+        'What number would make you invest in that channel, and what number would make you wait?'
+      ],
+      sources: [
+        { title: 'Shopify — Merchants power $18.1 billion in sales over Black Friday Cyber Monday (Dec 1, 2026)', url: 'https://www.shopify.com/news/bfcm-data-2026' },
+        { title: 'PPC Land — Shopify merchants sell $18.1bn over Black Friday weekend, up 24%', url: 'https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/' },
+        { title: 'CNBC — AI shopping agents surge in popularity, but Black Friday sales were largely a dud (Dec 3, 2026)', url: 'https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html' },
+        { title: 'CoinDesk — AI shopping agents reached half of Black Friday merchants but handled under 1% of orders (Nov 30, 2026)', url: 'https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders' },
+        { title: 'Infobae Costa Rica — 93% of Costa Ricans go online before their Christmas and year-end shopping (Dec 10, 2026, in Spanish)', url: 'https://www.infobae.com/costa-rica/2026/12/10/el-93-de-los-costarricenses-consulta-internet-antes-de-realizar-sus-compras-de-navidad-y-fin-de-ano/' },
+        { title: 'ASQ — Check sheet', url: 'https://asq.org/quality-resources/check-sheet' }
+      ]
+    },
+    es: {
+      slug: 'pedidos-por-ia-crecieron-6-6-veces-y-siguen-siendo-pocos-cuente-de-donde-llegan-sus-clientes',
+      title: 'Los pedidos que llegan por IA crecieron 6,6 veces en Shopify y siguen siendo una parte mínima de las ventas en línea. Antes de cambiar su plan de 2027, cuente con rayitas de dónde llegan sus clientes',
+      summary: 'Shopify reportó 6,6 veces más pedidos desde canales de IA en el fin de semana del Black Friday. Adyen, que procesa pagos, dice que las compras hechas por agentes fueron menos del 0,5 % de sus transacciones. Las dos cosas pueden ser ciertas. La diferencia está en la base, y usted puede conocer la suya con una hoja y una pregunta en el mostrador.',
+      takeaway: 'Cuando le digan que algo "se multiplicó", haga dos preguntas: ¿desde cuánto?, ¿y de qué total? Después respóndalas para su propio negocio con cuatro semanas de rayitas, y escriba antes de empezar qué número lo haría actuar.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se reportó: un crecimiento enorme, una porción mínima',
+          paragraphs: [
+            'El 1 de diciembre de 2026, Shopify informó que sus comercios vendieron 18.100 millones de dólares en el fin de semana de Black Friday y Cyber Monday, un 24 % más que en 2025. Los pedidos que llegaron por canales de IA fueron 6,6 veces los del año anterior. Según la cobertura de PPC Land, la empresa no dijo qué tan grande es ese canal ni cómo lo define.',
+            'Dos días después, CNBC publicó la otra cara. Adyen dijo que menos del 0,5 % de las transacciones que procesó ese fin de semana las hicieron agentes. Accertify, una empresa de prevención de fraude, detectó compras de agentes en el 55 % de los comercios que usaron su herramienta en Black Friday, pero fueron menos del 1 % de los pedidos.',
+            'Estas cifras son de empresas distintas y no miden lo mismo: un pedido que llega desde un chat de IA no es necesariamente uno que pagó un agente. No se pueden sumar ni restar. Juntas sí sugieren una lectura sensata: el canal crece rápido y todavía es pequeño. Leímos todo esto en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'En Costa Rica, la IA pesa más antes de la compra que en la caja',
+          paragraphs: [
+            'El estudio de compras de fin de año 2026 de Deloitte encuestó a 1.508 personas en Costa Rica, Argentina, Colombia, México y Perú entre finales de octubre e inicios de noviembre. Según la prensa, el 93 % de los encuestados en Costa Rica consulta internet antes de comprar y el 43 % consulta la IA generativa. Sin embargo, el canal en línea representa en promedio el 21 % de sus compras, el valor más bajo de los cinco países.',
+            'Es una encuesta, así que refleja lo que la gente dice que hace. Aun así, muestra algo útil para un comercio local: un cliente puede preguntarle a una IA, comparar en redes sociales y después entrar por su puerta. Si usted solo mira los pedidos en línea, nunca verá ese recorrido. Si solo lee titulares, puede creer que es el recorrido de todos.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura desde la mejora continua: un múltiplo sin base no es razón para actuar',
+          paragraphs: [
+            'Pasar de 1 pedido a 6 es crecer seis veces. Pasar de 1.000 a 6.000, también. El múltiplo es el mismo, pero solo uno de los dos justifica contratar a alguien. Por eso un proyecto de Lean Six Sigma mide el punto de partida antes de proponer una solución.',
+            'La herramienta más sencilla para eso es la hoja de verificación, una de las siete herramientas básicas de calidad. ASQ, la Sociedad Estadounidense para la Calidad, describe los pasos: decidir qué evento se va a observar y definirlo, decidir cuándo y por cuánto tiempo, diseñar un formato que se llene con marcas simples, probarlo un rato y luego anotar cada evento cuando ocurre. No hace falta ningún sistema, y la definición importa más que el formato.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: una pregunta, cinco columnas, cuatro semanas',
+          paragraphs: [
+            'Acuerde una sola pregunta para quien atiende: "¿Cómo nos encontró, o qué lo hizo escogernos hoy?". Hágala siempre igual y sin sugerir respuestas. En una hoja, trace cinco columnas: ya era cliente, lo recomendó alguien, redes sociales o WhatsApp, buscador o mapa, y le preguntó a una IA. Deje un espacio para "otro" y "no dijo".',
+            'Use una fila por día y ponga una rayita por venta. Si el cliente menciona dos fuentes, marque la que diga primero, y escriba esa regla arriba para que todos cuenten igual. Agregue un segundo conteo, más pequeño, para las consultas que no terminaron en venta, con una palabra sobre el motivo: sin inventario, precio, respuesta tardía.',
+            'Antes de la primera rayita, escriba su umbral al pie de la hoja. Por ejemplo: "Si la IA llega a una de cada diez ventas en un período completo de cuatro semanas, dedicamos un día a revisar qué dicen de nosotros los asistentes". Fijarlo ahora evita que lo mueva después por un titular o por una buena semana.',
+            'Ejemplo sintético: una ferretería ficticia en Grecia anota 50 ventas en la primera semana, y solo un cliente menciona una IA. En la cuarta semana anota 52 ventas y tres menciones. El canal de IA "se triplicó", pero pasó del 2 % a cerca del 6 %. Con números tan pequeños, dos clientes más o menos cambian toda la historia. El segundo conteo, en cambio, muestra 14 consultas perdidas en una semana porque la respuesta de WhatsApp llegó al día siguiente. La ferretería decide arreglar primero los tiempos de respuesta y repetir el conteo en abril.',
+            'El método tiene límites. La gente olvida, simplifica o responde por cortesía, y diciembre no es un mes normal, así que no lo compare con enero como si nada hubiera cambiado. No obtendrá una cifra exacta. Obtendrá una idea del tamaño, que es lo que necesita para decidir qué va primero.',
+            'Mientras tanto, hay un paso de bajo costo que sirve para todas las columnas: mantenga correctos e idénticos su horario, dirección, teléfono y precios principales en todos los lugares donde los publica. Eso le ayuda al cliente que le pregunta a una IA, al que mira el mapa y al que llama.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuál fue la última decisión que tomó por un porcentaje cuya base no conocía?',
+        'Si tuviera que adivinar hoy, ¿cuántos de sus últimos 50 clientes le preguntaron a una IA antes de comprar? ¿Cómo lo comprobaría?',
+        '¿Qué número lo haría invertir en ese canal y qué número lo haría esperar?'
+      ],
+      sources: [
+        { title: 'Shopify — Los comercios venden 18.100 millones de dólares en Black Friday y Cyber Monday (1 de diciembre de 2026, en inglés)', url: 'https://www.shopify.com/news/bfcm-data-2026' },
+        { title: 'PPC Land — Los comercios de Shopify venden 18.100 millones de dólares, un 24 % más (en inglés)', url: 'https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/' },
+        { title: 'CNBC — Los agentes de compra con IA ganan popularidad, pero vendieron poco en Black Friday (3 de diciembre de 2026, en inglés)', url: 'https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html' },
+        { title: 'CoinDesk — Los agentes de IA llegaron a la mitad de los comercios en Black Friday, con menos del 1 % de los pedidos (30 de noviembre de 2026, en inglés)', url: 'https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders' },
+        { title: 'Infobae Costa Rica — El 93 % de los costarricenses consulta internet antes de sus compras de Navidad y fin de año (10 de diciembre de 2026)', url: 'https://www.infobae.com/costa-rica/2026/12/10/el-93-de-los-costarricenses-consulta-internet-antes-de-realizar-sus-compras-de-navidad-y-fin-de-ano/' },
+        { title: 'ASQ — Hoja de verificación (en inglés)', url: 'https://asq.org/quality-resources/check-sheet' }
+      ]
+    }
   }
 ];
