@@ -4736,5 +4736,134 @@ export const blogArticles = [
         { title: 'ASQ — Hoja de verificación (en inglés)', url: 'https://asq.org/quality-resources/check-sheet' }
       ]
     }
+  },
+  {
+    id: 'loan-steps-ecrs',
+    topic: 'operations',
+    image: '/projects/maison/precios-desktop.webp',
+    minutes: 6,
+    published: '2026-12-30',
+    en: {
+      slug: 'a-bank-put-ai-agents-in-23-of-37-loan-steps-count-your-steps-and-remove-some-first',
+      title: 'A Korean bank put AI agents in 23 of the 37 steps of a business loan. Before automating yours, count your steps and remove the ones nobody needs',
+      summary: 'Woori Bank expects to go from 10 to 6 business days with AI agents, while its employees keep the final decision. It is a target, not a result. The part any company can copy costs nothing: write down every step and ask four questions, in order, before deciding what to automate.',
+      takeaway: 'Automating a step that should not exist only makes the waste faster. List the steps of one real case, then eliminate, combine, rearrange and simplify, in that order. Whatever survives is your candidate list for automation.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What was reported: 37 steps, 23 with agents, and a person who decides',
+          paragraphs: [
+            'On December 21, 2026, Woori Bank, in South Korea, presented a redesign of its core work around AI agents. According to The Korea Times, the bank reworked 37 steps of its corporate lending process, and agents lead 23 of them. Other outlets say that they lead or support those steps. They range from finding clients to monitoring the loan after it is paid out.',
+            'The bank expects the time from first consultation to disbursement to fall from an average of 10 business days to 6. The Korea Herald reports that employees remain in charge of customer consultations and final lending decisions. Digital Today adds that tasks that could affect a customer need confirmation from an employee.',
+            'Two cautions. The 6 days are a target announced by the bank itself, not a measured result. And the coverage we found does not say how often the agents make mistakes, how unusual cases are handled or whether any step was removed. We read all of this in search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The improvement reading: automation is the last question, not the first',
+          paragraphs: [
+            'The most useful number in the story may be 37. To say "agents work in 23 of 37 steps", someone first had to list the steps. Many companies cannot say how many steps a quote, a purchase or a refund takes, and they discover it only when the software is already bought.',
+            'With the list in hand, there is a classic order of questions. The Job Methods card from the Training Within Industry program, published by the Lean Enterprise Institute, asks people to question every detail of a job and then eliminate, combine, rearrange and simplify. It is known as ECRS. The Lean Enterprise Institute links it to the kaizen course taught at Toyota.',
+            'The order matters. If you simplify first, you may spend an afternoon improving a form that nobody reads. Gemba Academy describes a version with a fifth letter, A for automate, placed at the end.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'In Costa Rica, "eliminate" is already a rule for public procedures',
+          paragraphs: [
+            'MEIC Directive 002, which extends the "Le Dejamos Trabajar" initiative to 2030, reinforces the ban on asking people for documents that are already in public databases. That is how legal publisher Tirant Prime and the construction magazine Construcción describe it; we did not read the official text. If you run into such a request, it is worth asking about the rule.',
+            'The same question works inside a private company, where no directive applies: how many times do you ask a customer for an ID number, an address or a receipt that you already have? We found no December news on Lean Six Sigma projects in the country, so this section offers context rather than a local case.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: one strip of paper per step and four rounds',
+          paragraphs: [
+            'Choose one case that finished last week, not the ideal version. Together with the people who handled it, write each step on its own strip of paper: a verb, who did it and how long it waited before the next one. Waiting, signing, copying and asking again are steps too. Lay the strips on a table in the order they really happened and count them.',
+            'Round one, eliminate: "What would happen if we stopped doing this?" If nobody can name a consequence, set the strip aside. Before removing a control, check with whoever answers for it, because some steps exist due to a law, a contract or a past loss.',
+            'Round two, combine: "Can the same person do these two at once?" Round three, rearrange: "What if we did this earlier?" Checks that often send work back should come before the long tasks. Round four, simplify: "How could it be easier?" A template, a price table or a clear limit for approving without a signature is often enough.',
+            'Only then mark the strips that remain. Use an R for those that follow a fixed rule and a P for those that need a person: judgment, bad news, money or a commitment to the customer. The R strips are your automation candidates. The P strips keep a name written on them.',
+            'Synthetic example: a fictional furniture workshop in Sarchí lays out one quote and counts 16 strips and nine days. It eliminates three: printing the request, asking again for the address and a second signature that repeats the first. It combines four strips into two, because the same data was written in a notebook and then in a spreadsheet. That leaves 11. It moves the check on wood availability before the price calculation, since that was why quotes were redone. And it simplifies the owner\'s approval: below an agreed amount, no signature is needed. Of the 11 strips, six get an R and five a P.',
+            'The workshop has not proved anything yet. It has a proposal, so it tries the new sequence on its next ten quotes and compares days and errors with the ten before. If errors rise, the strip that was removed goes back on the table. Keep the discarded strips in an envelope with the date: they are the record of what you changed and why.'
+          ]
+        }
+      ],
+      discussion: [
+        'How many steps does your most common request take? Write down your guess before counting.',
+        'Which piece of information do you ask customers for more than once?',
+        'Which step would you never hand to an agent, and whose name should be on it?'
+      ],
+      sources: [
+        { title: 'The Korea Times — Woori Bank deploys AI agents across core banking operations (Dec 21, 2026)', url: 'https://www.koreatimes.co.kr/business/banking-finance/20261221/woori-bank-deploys-ai-agents-across-core-banking-operations' },
+        { title: 'The Korea Herald — AI agent deployment expected to cut corporate loan processing from 10 days to 6', url: 'https://www.koreaherald.com/article/10976375' },
+        { title: 'Digital Today — Woori Bank redesigns core work with AI agents', url: 'https://www.digitaltoday.co.kr/en/view/142049/woori-bank-redesigns-core-work-with-ai-agents-aims-to-cut-corporate-loan-time-to-6-days-from-10' },
+        { title: 'Lean Enterprise Institute — TWI Job Methods card (PDF)', url: 'https://www.lean.org/wp-content/uploads/2021/01/TWI-Job-Methods-Card.pdf' },
+        { title: 'Lean Enterprise Institute — The Art of Lean: use these tools to help you improve a process, part 2', url: 'https://www.lean.org/the-lean-post/articles/the-art-of-lean-use-these-tools-to-help-you-improve-a-process-part-2/' },
+        { title: 'Gemba Academy — ECRS and the version that adds "automate"', url: 'https://blog.gembaacademy.com/?p=22165' },
+        { title: 'Tirant Prime — Guidelines to extend the "Le Dejamos Trabajar" initiative (in Spanish)', url: 'https://prime.tirant.com/cr/actualidad-prime/fijan-lineamientos-para-ampliacion-de-la-iniciativa-le-dejamos-trabajar/' },
+        { title: 'Construcción — Government extends "Le Dejamos Trabajar" (in Spanish)', url: 'https://construccion.co.cr/gobierno-amplia-la-iniciativa-le-dejamos-trabajar-para-eliminar-trabas-administrativas/' }
+      ]
+    },
+    es: {
+      slug: 'un-banco-puso-agentes-de-ia-en-23-de-37-pasos-cuente-los-suyos-y-quite-los-que-sobran',
+      title: 'Un banco coreano puso agentes de IA en 23 de los 37 pasos de un crédito empresarial. Antes de automatizar los suyos, cuéntelos y quite los que nadie necesita',
+      summary: 'Woori Bank espera pasar de 10 a 6 días hábiles con agentes de IA, y sus empleados conservan la decisión final. Es una meta, no un resultado. Lo que cualquier empresa puede copiar no cuesta nada: anotar todos los pasos y hacer cuatro preguntas, en orden, antes de decidir qué automatizar.',
+      takeaway: 'Automatizar un paso que no debería existir solo acelera el desperdicio. Anote los pasos de un caso real y luego elimine, combine, reordene y simplifique, en ese orden. Lo que sobreviva es su lista de candidatos para automatizar.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué se reportó: 37 pasos, 23 con agentes y una persona que decide',
+          paragraphs: [
+            'El 21 de diciembre de 2026, Woori Bank, de Corea del Sur, presentó un rediseño de su trabajo central alrededor de agentes de IA. Según The Korea Times, el banco replanteó 37 pasos de su proceso de crédito empresarial, y los agentes dirigen 23 de ellos. Otros medios dicen que los dirigen o los apoyan. Van desde la búsqueda de clientes hasta el seguimiento del crédito ya desembolsado.',
+            'El banco espera que el tiempo entre la primera consulta y el desembolso baje de un promedio de 10 días hábiles a 6. The Korea Herald informa que los empleados siguen a cargo de la atención al cliente y de la decisión final sobre el crédito. Digital Today agrega que las tareas que pueden afectar a un cliente necesitan la confirmación de un empleado.',
+            'Dos advertencias. Los 6 días son una meta anunciada por el propio banco, no un resultado medido. Y la cobertura que encontramos no dice con qué frecuencia se equivocan los agentes, cómo se atienden los casos inusuales ni si se eliminó algún paso. Leímos todo esto en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura desde la mejora continua: automatizar es la última pregunta, no la primera',
+          paragraphs: [
+            'El número más útil de la noticia quizá sea el 37. Para decir "los agentes trabajan en 23 de 37 pasos", alguien tuvo que anotar antes los pasos. Muchas empresas no saben cuántos pasos tiene una cotización, una compra o una devolución, y lo descubren cuando el software ya está comprado.',
+            'Con la lista en la mano, hay un orden clásico de preguntas. La tarjeta de Job Methods (métodos de trabajo) del programa Training Within Industry, publicada por el Lean Enterprise Institute, pide cuestionar cada detalle de un trabajo y luego eliminar, combinar, reordenar y simplificar. Se conoce como ECRS, por sus siglas en inglés. El Lean Enterprise Institute lo relaciona con el curso de kaizen de Toyota.',
+            'El orden importa. Si simplifica primero, puede gastar una tarde mejorando un formulario que nadie lee. Gemba Academy describe una versión con una quinta letra, la A de automatizar, colocada al final.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'En Costa Rica, "eliminar" ya es una regla para los trámites públicos',
+          paragraphs: [
+            'La Directriz 002 del MEIC, que amplía hasta 2030 la iniciativa "Le Dejamos Trabajar", refuerza la prohibición de pedir a las personas documentos que ya están en bases de datos públicas. Así la describen la editorial jurídica Tirant Prime y la revista Construcción; no leímos el texto oficial. Si le piden un documento así, vale la pena preguntar por esa regla.',
+            'La misma pregunta sirve dentro de una empresa privada, donde ninguna directriz lo exige: ¿cuántas veces le pide a un cliente la cédula, la dirección o un comprobante que usted ya tiene? No encontramos noticias de diciembre sobre proyectos Lean Six Sigma en el país, así que esta sección ofrece contexto y no un caso local.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: una tira de papel por paso y cuatro rondas',
+          paragraphs: [
+            'Escoja un caso que terminó la semana pasada, no la versión ideal. Junto a quienes lo atendieron, escriba cada paso en su propia tira de papel: un verbo, quién lo hizo y cuánto esperó antes del siguiente. Esperar, firmar, copiar y volver a preguntar también son pasos. Ponga las tiras sobre una mesa en el orden en que ocurrieron de verdad y cuéntelas.',
+            'Primera ronda, eliminar: "¿Qué pasaría si dejamos de hacer esto?". Si nadie puede nombrar una consecuencia, aparte la tira. Antes de quitar un control, consulte a quien responde por él, porque algunos pasos existen por una ley, un contrato o una pérdida anterior.',
+            'Segunda ronda, combinar: "¿Puede la misma persona hacer estos dos de una vez?". Tercera ronda, reordenar: "¿Y si esto se hiciera antes?". Las revisiones que suelen devolver el trabajo deben ir antes de las tareas largas. Cuarta ronda, simplificar: "¿Cómo sería más fácil?". Muchas veces basta una plantilla, una tabla de precios o un monto claro hasta el cual no hace falta firma.',
+            'Solo entonces marque las tiras que quedan. Ponga una R en las que siguen una regla fija y una P en las que necesitan a una persona: criterio, malas noticias, dinero o un compromiso con el cliente. Las tiras con R son sus candidatas para automatizar. Las tiras con P llevan un nombre escrito.',
+            'Ejemplo sintético: un taller de muebles ficticio en Sarchí extiende una cotización y cuenta 16 tiras y nueve días. Elimina tres: imprimir la solicitud, volver a pedir la dirección y una segunda firma que repite la primera. Combina cuatro tiras en dos, porque los mismos datos se anotaban en un cuaderno y después en una hoja de cálculo. Quedan 11. Pasa la revisión de madera disponible antes del cálculo del precio, porque por eso se rehacían las cotizaciones. Y simplifica la aprobación del dueño: por debajo de un monto acordado, no hace falta firma. De las 11 tiras, seis reciben una R y cinco una P.',
+            'El taller todavía no ha demostrado nada. Tiene una propuesta, así que prueba la nueva secuencia en sus próximas diez cotizaciones y compara días y errores con las diez anteriores. Si los errores suben, la tira que quitó vuelve a la mesa. Guarde las tiras descartadas en un sobre con la fecha: son el registro de qué cambió y por qué.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Cuántos pasos tiene su solicitud más común? Escriba su estimación antes de contarlos.',
+        '¿Qué dato le pide a sus clientes más de una vez?',
+        '¿Qué paso nunca le entregaría a un agente, y qué nombre debería llevar escrito?'
+      ],
+      sources: [
+        { title: 'The Korea Times — Woori Bank despliega agentes de IA en sus operaciones centrales (21 de diciembre de 2026, en inglés)', url: 'https://www.koreatimes.co.kr/business/banking-finance/20261221/woori-bank-deploys-ai-agents-across-core-banking-operations' },
+        { title: 'The Korea Herald — Los agentes de IA reducirían el crédito empresarial de 10 días a 6 (en inglés)', url: 'https://www.koreaherald.com/article/10976375' },
+        { title: 'Digital Today — Woori Bank rediseña su trabajo central con agentes de IA (en inglés)', url: 'https://www.digitaltoday.co.kr/en/view/142049/woori-bank-redesigns-core-work-with-ai-agents-aims-to-cut-corporate-loan-time-to-6-days-from-10' },
+        { title: 'Lean Enterprise Institute — Tarjeta de Job Methods de TWI (PDF, en inglés)', url: 'https://www.lean.org/wp-content/uploads/2021/01/TWI-Job-Methods-Card.pdf' },
+        { title: 'Lean Enterprise Institute — The Art of Lean: herramientas para mejorar un proceso, parte 2 (en inglés)', url: 'https://www.lean.org/the-lean-post/articles/the-art-of-lean-use-these-tools-to-help-you-improve-a-process-part-2/' },
+        { title: 'Gemba Academy — ECRS y la versión que agrega "automatizar" (en inglés)', url: 'https://blog.gembaacademy.com/?p=22165' },
+        { title: 'Tirant Prime — Fijan lineamientos para ampliación de la iniciativa «Le Dejamos Trabajar»', url: 'https://prime.tirant.com/cr/actualidad-prime/fijan-lineamientos-para-ampliacion-de-la-iniciativa-le-dejamos-trabajar/' },
+        { title: 'Construcción — Gobierno amplía la iniciativa "Le Dejamos Trabajar" para eliminar trabas administrativas', url: 'https://construccion.co.cr/gobierno-amplia-la-iniciativa-le-dejamos-trabajar-para-eliminar-trabas-administrativas/' }
+      ]
+    }
   }
 ];
