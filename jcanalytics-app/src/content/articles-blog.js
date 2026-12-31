@@ -4865,5 +4865,134 @@ export const blogArticles = [
         { title: 'Construcción — Gobierno amplía la iniciativa "Le Dejamos Trabajar" para eliminar trabas administrativas', url: 'https://construccion.co.cr/gobierno-amplia-la-iniciativa-le-dejamos-trabajar-para-eliminar-trabas-administrativas/' }
       ]
     }
+  },
+  {
+    id: 'tabletop-exercise-confidence-gap',
+    topic: 'operations',
+    image: '/projects/transportesluna/alertas-desktop.webp',
+    minutes: 6,
+    published: '2026-12-31',
+    en: {
+      slug: 'confident-you-could-recover-from-an-ai-agent-error-test-it-at-a-table-in-40-minutes',
+      title: '93% of IT leaders believe they could recover from an AI agent\'s mistake, but only 38% have a procedure. Test yours at a table, with paper, in 40 minutes',
+      summary: 'An HPE survey found far more confidence than written procedures. Before 2027 begins, you can measure that gap in your own team without buying anything: one invented failure, sealed answers and a list of what nobody knew how to answer.',
+      takeaway: 'Confidence is not a recovery plan. Ask your team to rate its confidence, walk through an invented failure on paper and rate it again. The useful result is the list of questions that had no answer, each with a name and a date.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What the survey says: a lot of confidence, few procedures',
+          paragraphs: [
+            'On December 9, 2026, HPE published its annual study on AI in companies. Sapio Research surveyed 2,450 senior IT decision-makers in September, in organizations with 200 or more employees across North America, Europe and Asia-Pacific. 82% are piloting or deploying AI agents, but only 21% let them take autonomous actions in production workflows.',
+            'The most interesting contrast is another one. According to coverage of the study by ITPro and other outlets, 93% trust their ability to detect, respond to and recover from unintended AI behavior. Only 38% have incident-response procedures in place.',
+            'Three cautions. HPE sells technology for these projects, so it has an interest in the topic. The figures are what leaders say about their own companies, not the result of a test. And the sample leaves out companies with fewer than 200 employees, which are most of the ones around us. We read the study in search excerpts, because the pages did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The improvement reading: confidence drops when you have to explain the steps',
+          paragraphs: [
+            'Having confidence without a procedure is not unique to technology. In 2002, psychologists Leonid Rozenblit and Frank Keil described the "illusion of explanatory depth": we believe we understand how things work much better than we do. In their method, people rate their understanding, write a step-by-step explanation and rate themselves again. Writing exposes the gaps.',
+            'It is the same reason continuous improvement insists on written standards and on going to see the work. "We would sort it out" is an opinion. "Marta calls the bank before 10, using the number on this sheet" is something you can check, correct and teach.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'Costa Rica already lived this: the day the CCSS went back to paper',
+          paragraphs: [
+            'On May 31, 2022, a cyberattack led the Caja Costarricense de Seguro Social (CCSS), the public health system, to shut down its systems, including the EDUS digital health record. Hospitals and clinics went back to paper files. According to press reports from those days, the shutdown also ruled out the backup plan, which was to use EDUS offline.',
+            'A preliminary count in 80 facilities found 4,871 people whose care was postponed in the first two days. It was an attack, not an AI error, and no small company runs at that scale. But the lesson applies to any automation: a backup plan that depends on the same system that failed is not a backup plan.',
+            'We found no December news about Lean Six Sigma or continuous improvement projects in the country, so this section uses a known case and not a recent one.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: the tabletop exercise',
+          paragraphs: [
+            'NIST, the US standards institute, describes the tabletop exercise as a discussion: people with a role in the plan meet, a facilitator presents a scenario and asks questions. No equipment is touched. The following version is our adaptation for a small team; you need four to six people, paper, an envelope and 40 minutes.',
+            'Before starting, each person writes a number from 1 to 10: "How sure am I that we would recover from this without harming a customer?". The papers go into the envelope without comments, so that nobody adjusts their number to match the boss\'s.',
+            'The facilitator reads an invented failure, in two sentences and with a time. Each person writes, in silence, the first thing they would do and whom they would call. Then everyone reads their answer aloud. If two people thought the other one would call, you have already found something.',
+            'Next come four questions, one at a time. How would we find out? Who can stop it, and what if that person is on vacation? How do we work by hand tomorrow morning? How do we find and repair what already went out wrong? Every "I think", "it depends" or "someone must have it" goes on a separate sheet, as a gap. Halfway through, the facilitator adds a complication: the system with the customer list is also down.',
+            'At the end, each person rates their confidence again and the envelope is opened. A drop is good news: it was discovered on a quiet day. Choose the three most serious gaps and give each a name, a date and a physical result, such as a printed phone list or a pad of manual receipts. Repeat in three months with a different failure.',
+            'Synthetic example: a fictional distributor in Grecia uses an agent that confirms orders by message. The invented failure: "It is Monday, 7:40 a.m. Since Saturday, the agent has confirmed orders at last year\'s prices." The average confidence starts at 8 and ends at 5. Three gaps appear: only one person knows how to pause the agent, nobody can say how to list the weekend\'s confirmed orders and there is no agreement on whether to honor the wrong price. The team assigns the first two and the owner decides the third that same day: the price is honored up to a set amount, and above it someone calls the customer.',
+            'An exercise like this does not prove that the plan works; it only shows where there is none. Once the gaps are closed, the next step is a real drill: pausing the automation for an hour and working by hand.'
+          ]
+        }
+      ],
+      discussion: [
+        'What number from 1 to 10 would you write today, and what number would the person who answers the phone write?',
+        'If your main system does not open tomorrow, where is the list of customers you have to call?',
+        'Does your backup plan depend on the same system it is supposed to replace?'
+      ],
+      sources: [
+        { title: 'HPE — Agentic AI deployment is moving faster than enterprise readiness (Dec 9, 2026)', url: 'https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html' },
+        { title: 'ITPro — Enterprises are rolling out agents quicker than they can handle', url: 'https://www.itpro.com/artificial-intelligence/agentic-ai/enterprises-are-rolling-out-agents-quicker-than-they-can-handle' },
+        { title: 'Rozenblit and Keil — The misunderstood limits of folk science: an illusion of explanatory depth (2002)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901' },
+        { title: 'NIST — Glossary: tabletop exercise', url: 'https://csrc.nist.gov/glossary/term/Tabletop_Exercise' },
+        { title: 'CISA — Free tabletop exercise packages', url: 'https://www.cisa.gov/cisa-tabletop-exercises-packages' },
+        { title: 'La Nación — CCSS hospitals go back to paper files (in Spanish)', url: 'https://www.nacion.com/el-pais/salud/hospitales-de-ccss-vuelven-a-usar-expedientes/CVTOIGSHZJGPVKTOBUTJDIYYDI/story/' },
+        { title: 'Teletica — Hospitals return to physical files to get around the hack (in Spanish)', url: 'https://www.teletica.com/sucesos/hospitales-regresan-al-expediente-fisico-para-sortear-efectos-del-hackeo_312494' }
+      ]
+    },
+    es: {
+      slug: 'cree-que-se-recuperaria-de-un-error-de-un-agente-de-ia-pruebelo-en-una-mesa-en-40-minutos',
+      title: 'El 93 % de los líderes de TI cree que se recuperaría de un error de sus agentes de IA, pero solo el 38 % tiene un procedimiento. Pruebe el suyo en una mesa, con papel, en 40 minutos',
+      summary: 'Una encuesta de HPE encontró mucha más confianza que procedimientos escritos. Antes de que empiece 2027, puede medir esa brecha en su propio equipo sin comprar nada: una falla inventada, respuestas en un sobre y una lista de lo que nadie supo contestar.',
+      takeaway: 'La confianza no es un plan de recuperación. Pida a su equipo que califique su confianza, recorran una falla inventada en papel y vuelvan a calificarla. El resultado útil es la lista de preguntas sin respuesta, cada una con un nombre y una fecha.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué dice la encuesta: mucha confianza, pocos procedimientos',
+          paragraphs: [
+            'El 9 de diciembre de 2026, HPE publicó su estudio anual sobre IA en las empresas. Sapio Research encuestó en septiembre a 2.450 responsables de decisiones de TI, en organizaciones de 200 empleados o más de Norteamérica, Europa y Asia-Pacífico. El 82 % prueba o despliega agentes de IA, pero solo el 21 % les permite ejecutar acciones autónomas en procesos en producción.',
+            'El contraste más interesante es otro. Según la cobertura del estudio en ITPro y otros medios, el 93 % confía en su capacidad para detectar un comportamiento no deseado de la IA, responder y recuperarse. Solo el 38 % tiene procedimientos de respuesta a incidentes.',
+            'Tres advertencias. HPE vende tecnología para estos proyectos, así que tiene interés en el tema. Las cifras son lo que los líderes dicen de sus propias empresas, no el resultado de una prueba. Y la muestra deja fuera a las empresas de menos de 200 empleados, que son la mayoría de las que nos rodean. Leímos el estudio en extractos de búsqueda, porque las páginas no abrieron desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura desde la mejora continua: la confianza baja cuando hay que explicar los pasos',
+          paragraphs: [
+            'Tener confianza sin un procedimiento no es exclusivo de la tecnología. En 2002, los psicólogos Leonid Rozenblit y Frank Keil describieron la "ilusión de profundidad explicativa": creemos entender cómo funcionan las cosas mucho mejor de lo que las entendemos. En su método, las personas califican cuánto entienden, escriben una explicación paso a paso y se vuelven a calificar. Escribir deja a la vista los vacíos.',
+            'Es la misma razón por la que la mejora continua insiste en los estándares escritos y en ir a ver el trabajo. "Ahí lo resolvemos" es una opinión. "Marta llama al banco antes de las 10, al número que está en esta hoja" es algo que se puede comprobar, corregir y enseñar.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'Costa Rica ya lo vivió: el día que la CCSS volvió al papel',
+          paragraphs: [
+            'El 31 de mayo de 2022, un ciberataque llevó a la Caja Costarricense de Seguro Social (CCSS) a apagar sus sistemas, incluido el expediente digital EDUS. Hospitales y Ebáis volvieron a los expedientes de papel. Según la prensa de esos días, el apagado también descartó el plan B, que era usar el EDUS sin conexión.',
+            'Un diagnóstico preliminar en 80 establecimientos contó 4.871 personas con la atención pospuesta en los primeros dos días. Fue un ataque y no un error de IA, y ninguna empresa pequeña trabaja a esa escala. Pero la lección sirve para cualquier automatización: un plan B que depende del mismo sistema que falló no es un plan B.',
+            'No encontramos noticias de diciembre sobre proyectos Lean Six Sigma o de mejora continua en el país, así que esta sección usa un caso conocido y no uno reciente.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: el ejercicio de mesa',
+          paragraphs: [
+            'El NIST, el instituto de estándares de Estados Unidos, describe el ejercicio de mesa como una conversación: se reúnen las personas que tienen un papel en el plan, y quien facilita presenta un escenario y hace preguntas. No se toca ningún equipo. La versión que sigue es nuestra adaptación para un equipo pequeño; necesita de cuatro a seis personas, papel, un sobre y 40 minutos.',
+            'Antes de empezar, cada persona escribe un número del 1 al 10: "¿Qué tan seguro estoy de que nos recuperaríamos de esto sin perjudicar a un cliente?". Los papeles van al sobre sin comentarios, para que nadie ajuste su número al del jefe.',
+            'Quien facilita lee una falla inventada, en dos frases y con hora. Cada persona escribe en silencio lo primero que haría y a quién llamaría. Después, todos leen su respuesta en voz alta. Si dos personas pensaban que la otra iba a llamar, ya encontraron algo.',
+            'Luego vienen cuatro preguntas, una por una. ¿Cómo nos daríamos cuenta? ¿Quién puede detenerlo, y qué pasa si está de vacaciones? ¿Cómo trabajamos a mano mañana temprano? ¿Cómo encontramos y reparamos lo que ya salió mal? Cada "creo que", "depende" o "alguien debe tenerlo" se anota en una hoja aparte, como un vacío. A la mitad, quien facilita agrega una complicación: el sistema con la lista de clientes tampoco abre.',
+            'Al final, cada persona vuelve a calificar su confianza y se abre el sobre. Si el número baja, es una buena noticia: se descubrió en un día tranquilo. Escojan los tres vacíos más graves y pónganle a cada uno un nombre, una fecha y un resultado físico, como una lista de teléfonos impresa o un talonario de recibos manuales. Repitan en tres meses con otra falla.',
+            'Ejemplo sintético: una distribuidora ficticia en Grecia usa un agente que confirma pedidos por mensaje. La falla inventada: "Es lunes, 7:40 a. m. Desde el sábado, el agente ha confirmado pedidos con los precios del año pasado". La confianza promedio empieza en 8 y termina en 5. Aparecen tres vacíos: solo una persona sabe pausar el agente, nadie puede decir cómo sacar la lista de pedidos confirmados el fin de semana y no hay acuerdo sobre si se respeta el precio equivocado. El equipo asigna los dos primeros y la dueña decide el tercero ese mismo día: el precio se respeta hasta un monto fijo y, por encima, alguien llama al cliente.',
+            'Un ejercicio así no demuestra que el plan funcione; solo muestra dónde no hay plan. Cuando los vacíos estén cerrados, el siguiente paso es un simulacro real: pausar la automatización durante una hora y trabajar a mano.'
+          ]
+        }
+      ],
+      discussion: [
+        '¿Qué número del 1 al 10 escribiría usted hoy, y cuál escribiría la persona que contesta el teléfono?',
+        'Si mañana no abre su sistema principal, ¿dónde está la lista de clientes a los que tiene que llamar?',
+        '¿Su plan B depende del mismo sistema que debería reemplazar?'
+      ],
+      sources: [
+        { title: 'HPE — El despliegue de agentes de IA avanza más rápido que la preparación de las empresas (9 de diciembre de 2026, en inglés)', url: 'https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-research-highlights-agentic-ai-deployment-is-moving-faster-than-enterprise-readiness.html' },
+        { title: 'ITPro — Las empresas despliegan agentes más rápido de lo que pueden manejar (en inglés)', url: 'https://www.itpro.com/artificial-intelligence/agentic-ai/enterprises-are-rolling-out-agents-quicker-than-they-can-handle' },
+        { title: 'Rozenblit y Keil — The misunderstood limits of folk science: an illusion of explanatory depth (2002, en inglés)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901' },
+        { title: 'NIST — Glosario: ejercicio de mesa (en inglés)', url: 'https://csrc.nist.gov/glossary/term/Tabletop_Exercise' },
+        { title: 'CISA — Paquetes gratuitos de ejercicios de mesa (en inglés)', url: 'https://www.cisa.gov/cisa-tabletop-exercises-packages' },
+        { title: 'La Nación — Hospitales de CCSS vuelven a usar expedientes de papel', url: 'https://www.nacion.com/el-pais/salud/hospitales-de-ccss-vuelven-a-usar-expedientes/CVTOIGSHZJGPVKTOBUTJDIYYDI/story/' },
+        { title: 'Teletica — Hospitales regresan al expediente físico para sortear efectos del "hackeo"', url: 'https://www.teletica.com/sucesos/hospitales-regresan-al-expediente-fisico-para-sortear-efectos-del-hackeo_312494' }
+      ]
+    }
   }
 ];
