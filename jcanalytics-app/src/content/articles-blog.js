@@ -4994,5 +4994,136 @@ export const blogArticles = [
         { title: 'Teletica — Hospitales regresan al expediente físico para sortear efectos del "hackeo"', url: 'https://www.teletica.com/sucesos/hospitales-regresan-al-expediente-fisico-para-sortear-efectos-del-hackeo_312494' }
       ]
     }
+  },
+  {
+    id: 'agent-error-blame-beans',
+    topic: 'operations',
+    image: '/projects/soporte20/reportes-desktop.webp',
+    minutes: 6,
+    published: '2027-01-01',
+    en: {
+      slug: 'who-answers-when-an-ai-agent-makes-a-mistake-settle-it-with-ten-beans',
+      title: 'When an AI agent makes the mistake, blame on the employee falls from 70 to 39 points out of 100. Settle who answers in your company with ten beans, before it happens',
+      summary: 'An Atlassian experiment shows that the same error looks less like anyone\'s fault when an agent sends it. The customer still needs someone to call them. This 20-minute exercise brings out the disagreement in your team and ends with names on a sheet.',
+      takeaway: 'Do not wait for the error to argue about whose fault it is. Agree today, for each automation, who tells the customer, who repairs the damage and who changes the process. An agent can make a mistake, but it cannot take on any of those three tasks.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'What the experiment found: the same error, less and less blame',
+          paragraphs: [
+            'In November 2026, Atlassian\'s Teamwork Lab gave 984 US knowledge workers a fictional case: a client receives a report with outdated figures. Each person split 100 points of blame among those involved. When the employee had made the report alone, they received 70 points on average. When a chatbot supplied the wrong figures, 51. When an agent the employee had set up built and sent the report, 39.',
+            'The manager\'s share did not rise to fill the gap: it went from 15 points with no AI to 9 with the agent. In the agent version, the company received 17, the AI itself 16 and the AI\'s maker 9. What the company says also matters. In the two AI versions, people who first read a memo asking for caution gave the employee 50 points; those who read one asking for speed gave 39.',
+            'In a separate Atlassian survey of 1,059 workers in October, only 41% of AI users said they knew their organization\'s rules on who answers for work done with AI.',
+            'Some cautions. Atlassian sells software for teams and has an interest in the topic. The case was fictional, so it measures opinions and not what happens after a real error. Everyone surveyed works in the United States. We read the study in search excerpts and press coverage, because the original page did not open from our environment.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'The improvement reading: blame looks back, responsibility looks forward',
+          paragraphs: [
+            'Continuous improvement has distrusted blame for decades. W. Edwards Deming, one of its best-known teachers, estimated that around 94% of problems and opportunities for improvement belong to the system, which is management\'s responsibility, and not to the person who was there that day. It was an estimate from his experience, not a measurement, but it points to a better question: what in the process let the error through?',
+            'That does not mean nobody answers. Blame asks who failed; responsibility asks who does what now. If blame is spread thin and nobody has the second part assigned, the customer waits while the team debates.',
+            'Calling the agent an "employee" does not help either. In an experiment by researchers from BCG and Boston University, managers reviewed the same documents with planted errors. In companies that already list agents on the org chart, they caught between 16% and 18% fewer errors, depending on the source, when told an "AI employee" had done the work instead of an AI tool. Across all the managers, the average effect was small.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'In Costa Rica, "it was the system" does not settle it with the customer',
+          paragraphs: [
+            'Article 35 of Law 7472, on consumer protection, makes the producer, the supplier and the merchant answer for harm caused to a consumer by a good or service without the consumer having to prove fault. The business can be released if it shows that it had nothing to do with the harm. Courts have added nuances, and Law 10889 recently amended the article to add rules for financial institutions.',
+            'We found no rulings about AI agents under this article, and this is not legal advice: ask your lawyer about a specific case. The practical point is simpler. How your team splits the blame is an internal matter; the customer has a relationship with your business, not with your software.',
+            'We found no news from recent days about Lean Six Sigma or continuous improvement projects in the country, so this section uses a law already in force.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'A no-technology technique: ten beans and three names',
+          paragraphs: [
+            'This is our own adaptation of the experiment for a small team. You need ten beans per person, paper cups and 20 minutes. Choose one automation you already use, or one that is about to start, and write a believable error on a sheet: what went out wrong, to whom and when.',
+            'Round one, blame. Label one cup for each party: whoever set up the automation, whoever was supposed to review it, the manager, the company and the AI or its vendor. Each person writes down how they would split their ten beans, without showing it. Then everyone places their beans and explains. Do not look for the average; look for the cup where two people differ most. That difference is the argument you were going to have in front of a customer.',
+            'Round two, tasks. Remove the AI\'s cup, because software cannot call anyone to apologize. Put out three new ones: tells the customer, repairs the damage and changes the process. Now there are no beans to split: each cup gets a single slip with one person\'s name and, below it, a backup. "The team" and "sales" are not valid names.',
+            'Write the three names on a sheet, add a deadline for the first call and post it where the automation is used. The person who tells the customer must be able to do it without asking permission. The person who changes the process needs authority to pause the automation; if they lack it, the name is wrong. Review the sheet when someone leaves, changes role or goes on vacation.',
+            'Synthetic example: a fictional auto parts store in Alajuela uses an agent that sends quotes. The invented error: twelve customers received last month\'s prices. In round one, the owner puts eight beans on Luis, who set up the agent. Luis puts two on himself and five on the AI. They had never talked about it. In round two, Luis stays with pausing the agent and changing how the price list is updated, Carolina calls the twelve customers before noon and the owner decides which prices are honored. The split of the blame was never resolved, and it was no longer needed.',
+            'The exercise has limits. It does not prevent errors or replace a contract with your vendor. It also should not be used to look for a culprit after a real failure: do it on a calm day, with an invented case.'
+          ]
+        }
+      ],
+      discussion: [
+        'If an automation sent a wrong price today, who would call the customer, and do they know it is their job?',
+        'How many of your ten beans would you put on yourself, and how many would your team put on you?',
+        'Does your company ask for speed or for caution when it talks about AI, and what does your team understand from that?'
+      ],
+      sources: [
+        { title: 'Atlassian — AI accountability: who is responsible when AI gets it wrong?', url: 'https://www.atlassian.com/blog/ai-at-work/ai-is-making-mistakes-at-work-no-ones-sure-who-is-on-the-hook' },
+        { title: 'Fortune — The AI fear has moved from AI taking your job to an AI agent screwing up your assignment', url: 'https://fortune.com/article/ai-fear-mistakes-at-work-blame-moral-crumple-zone-atlassian/' },
+        { title: 'Emma Wiles and coauthors — Putting AI on the Org Chart (working paper)', url: 'https://www.emmawiles.com/storage/ai_employee.pdf' },
+        { title: 'QI Macros — Deming says 94% of quality depends on the system', url: 'https://www.qimacros.com/lean-six-sigma-blog/deming-says-94-of-quality-depends-on-the-system/' },
+        { title: 'Defensoría de los Habitantes — Law 7472 (in Spanish)', url: 'https://dhr.go.cr/la_defensoria/leyes/ley_7472.pdf' },
+        { title: 'La Nación, "Por tanto" — Filing a claim over a defective product (in Spanish)', url: 'https://www.nacion.com/blogs/por-tanto/presentar-un-demanda-por-un-producto-defectuoso/HUJJLYQDA5HJXIATZJ5C2FQZXM/story/' },
+        { title: 'vLex — Law 10889, amendment to article 35 (in Spanish)', url: 'https://vlex.co.cr/vid/ley-n-10889-proteccion-1118401829' }
+      ]
+    },
+    es: {
+      slug: 'quien-responde-cuando-se-equivoca-un-agente-de-ia-resuelvalo-con-diez-frijoles',
+      title: 'Cuando el error lo comete un agente de IA, la culpa del empleado baja de 70 a 39 puntos de 100. Decida quién responde en su empresa con diez frijoles, antes de que pase',
+      summary: 'Un experimento de Atlassian muestra que el mismo error parece menos culpa de alguien cuando lo envía un agente. El cliente igual necesita que lo llamen. Este ejercicio de 20 minutos saca a la luz el desacuerdo en su equipo y termina con nombres en una hoja.',
+      takeaway: 'No espere al error para discutir de quién es la culpa. Acuerde hoy, para cada automatización, quién le avisa al cliente, quién repara el daño y quién cambia el proceso. Un agente puede equivocarse, pero no puede asumir ninguna de esas tres tareas.',
+      sections: [
+        {
+          id: 'news',
+          heading: 'Qué encontró el experimento: el mismo error, cada vez menos culpa',
+          paragraphs: [
+            'En noviembre de 2026, el Teamwork Lab de Atlassian le presentó un caso ficticio a 984 trabajadores de oficina de Estados Unidos: un cliente recibe un informe con cifras desactualizadas. Cada persona repartió 100 puntos de culpa entre los involucrados. Cuando el empleado había hecho el informe solo, recibió 70 puntos en promedio. Cuando un chatbot dio las cifras equivocadas, 51. Cuando un agente configurado por el empleado armó y envió el informe, 39.',
+            'La parte de la jefatura no subió para llenar el espacio: pasó de 15 puntos sin IA a 9 con el agente. En la versión con agente, la empresa recibió 17, la propia IA 16 y el fabricante de la IA 9. También influye lo que dice la empresa. En las dos versiones con IA, quienes leyeron antes un comunicado que pedía cautela le dieron al empleado 50 puntos; quienes leyeron uno que pedía rapidez, 39.',
+            'En otra encuesta de Atlassian, hecha en octubre a 1.059 trabajadores, solo el 41 % de quienes usan IA dijo conocer las reglas de su organización sobre quién responde por el trabajo hecho con IA.',
+            'Algunas advertencias. Atlassian vende software para equipos y tiene interés en el tema. El caso era ficticio, así que mide opiniones y no lo que pasa después de un error real. Todas las personas encuestadas trabajan en Estados Unidos. Leímos el estudio en extractos de búsqueda y en la prensa, porque la página original no abrió desde nuestro entorno.'
+          ]
+        },
+        {
+          id: 'lean',
+          heading: 'La lectura desde la mejora continua: la culpa mira atrás, la responsabilidad mira adelante',
+          paragraphs: [
+            'La mejora continua desconfía de la culpa desde hace décadas. W. Edwards Deming, uno de sus maestros más conocidos, estimaba que alrededor del 94 % de los problemas y de las oportunidades de mejora pertenece al sistema, que es responsabilidad de la gerencia, y no a la persona que estaba ahí ese día. Era una estimación basada en su experiencia, no una medición, pero lleva a una pregunta mejor: ¿qué parte del proceso dejó pasar el error?',
+            'Eso no significa que nadie responda. La culpa pregunta quién falló; la responsabilidad pregunta quién hace qué ahora. Si la culpa se diluye y nadie tiene asignada la segunda parte, el cliente espera mientras el equipo discute.',
+            'Llamar "empleado" al agente tampoco ayuda. En un experimento de investigadores de BCG y la Universidad de Boston, varios gerentes revisaron los mismos documentos con errores puestos a propósito. En las empresas que ya incluyen agentes en su organigrama, detectaron entre 16 % y 18 % menos errores, según la fuente, cuando se les dijo que el trabajo era de un "empleado de IA" y no de una herramienta de IA. En el conjunto de los gerentes, el efecto promedio fue pequeño.'
+          ]
+        },
+        {
+          id: 'costa-rica',
+          heading: 'En Costa Rica, "fue el sistema" no resuelve el asunto con el cliente',
+          paragraphs: [
+            'El artículo 35 de la Ley 7472, de defensa del consumidor, hace que el productor, el proveedor y el comerciante respondan por el daño que un bien o servicio le cause al consumidor, sin que este tenga que probar la culpa. El negocio puede liberarse si demuestra que fue ajeno al daño. Los tribunales han agregado matices, y la Ley 10889 reformó el artículo para sumar reglas sobre las entidades financieras.',
+            'No encontramos sentencias sobre agentes de IA con base en este artículo, y esto no es asesoría legal: consulte un caso concreto con su abogado. El punto práctico es más sencillo. Cómo se reparte la culpa en su equipo es un asunto interno; el cliente tiene una relación con su negocio, no con su software.',
+            'No encontramos noticias de los últimos días sobre proyectos Lean Six Sigma o de mejora continua en el país, así que esta sección usa una ley ya vigente.'
+          ]
+        },
+        {
+          id: 'no-tech',
+          heading: 'Una técnica sin tecnología: diez frijoles y tres nombres',
+          paragraphs: [
+            'Esta es nuestra propia adaptación del experimento para un equipo pequeño. Necesita diez frijoles por persona, vasos de papel y 20 minutos. Escoja una automatización que ya usa, o una que está por arrancar, y escriba en una hoja un error creíble: qué salió mal, a quién le llegó y cuándo.',
+            'Primera ronda, la culpa. Rotule un vaso para cada parte: quien configuró la automatización, quien debía revisarla, la jefatura, la empresa y la IA o su proveedor. Cada persona anota cómo repartiría sus diez frijoles, sin mostrarlo. Después, todos colocan los frijoles y explican por qué. No busque el promedio; busque el vaso en el que dos personas difieren más. Esa diferencia es la discusión que iban a tener frente a un cliente.',
+            'Segunda ronda, las tareas. Retire el vaso de la IA, porque un software no puede llamar a nadie para disculparse. Ponga tres vasos nuevos: le avisa al cliente, repara el daño y cambia el proceso. Aquí ya no se reparten frijoles: en cada vaso va un solo papelito con el nombre de una persona y, debajo, el de su suplente. "El equipo" y "ventas" no son nombres válidos.',
+            'Escriban los tres nombres en una hoja, agreguen un plazo para la primera llamada y péguenla donde se usa la automatización. Quien avisa al cliente debe poder hacerlo sin pedir permiso. Quien cambia el proceso necesita autoridad para pausar la automatización; si no la tiene, ese no es el nombre correcto. Revisen la hoja cuando alguien se vaya, cambie de puesto o salga de vacaciones.',
+            'Ejemplo sintético: una tienda ficticia de repuestos en Alajuela usa un agente que envía cotizaciones. El error inventado: doce clientes recibieron los precios del mes pasado. En la primera ronda, la dueña le pone ocho frijoles a Luis, que configuró el agente. Luis se pone dos a sí mismo y cinco a la IA. Nunca lo habían hablado. En la segunda ronda, Luis queda a cargo de pausar el agente y cambiar la forma de actualizar la lista de precios, Carolina llama a los doce clientes antes del mediodía y la dueña decide qué precios se respetan. El reparto de la culpa nunca se resolvió, y ya no hacía falta.',
+            'El ejercicio tiene límites. No evita errores ni sustituye el contrato con su proveedor. Tampoco debe usarse para buscar un culpable después de una falla real: hágalo en un día tranquilo, con un caso inventado.'
+          ]
+        }
+      ],
+      discussion: [
+        'Si hoy una automatización enviara un precio equivocado, ¿quién llamaría al cliente, y sabe que le toca?',
+        '¿Cuántos de sus diez frijoles se pondría usted, y cuántos le pondría su equipo?',
+        'Cuando su empresa habla de IA, ¿pide rapidez o cautela, y qué entiende su equipo?'
+      ],
+      sources: [
+        { title: 'Atlassian — ¿Quién responde cuando la IA se equivoca? (en inglés)', url: 'https://www.atlassian.com/blog/ai-at-work/ai-is-making-mistakes-at-work-no-ones-sure-who-is-on-the-hook' },
+        { title: 'Fortune — El temor a la IA pasó de perder el empleo a que un agente arruine su tarea (en inglés)', url: 'https://fortune.com/article/ai-fear-mistakes-at-work-blame-moral-crumple-zone-atlassian/' },
+        { title: 'Emma Wiles y coautores — Putting AI on the Org Chart (documento de trabajo, en inglés)', url: 'https://www.emmawiles.com/storage/ai_employee.pdf' },
+        { title: 'QI Macros — Deming: el 94 % de la calidad depende del sistema (en inglés)', url: 'https://www.qimacros.com/lean-six-sigma-blog/deming-says-94-of-quality-depends-on-the-system/' },
+        { title: 'Defensoría de los Habitantes — Ley 7472', url: 'https://dhr.go.cr/la_defensoria/leyes/ley_7472.pdf' },
+        { title: 'La Nación, "Por tanto" — Presentar una demanda por un producto defectuoso', url: 'https://www.nacion.com/blogs/por-tanto/presentar-un-demanda-por-un-producto-defectuoso/HUJJLYQDA5HJXIATZJ5C2FQZXM/story/' },
+        { title: 'vLex — Ley 10889, reforma del artículo 35', url: 'https://vlex.co.cr/vid/ley-n-10889-proteccion-1118401829' }
+      ]
+    }
   }
 ];
